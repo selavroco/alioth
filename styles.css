@@ -2026,3 +2026,6 @@ body.in-funnel .main-area,body.in-funnel .sidebar-collapsed .main-area{flex:1 1 
 @media(max-width:640px){.sale-boom-text{font-size:54px}.sale-burst::before,.sale-shock{width:150px;height:150px}}
 @media(prefers-reduced-motion:reduce){.sale-burst{display:none}.sale-big,.sale-badge{animation:none!important}}
 
+
+.pricing-back{display:block;margin:14px auto 0;font-size:12.5px}
+.quiz-foot .btn-outline{flex:0 0 auto;min-width:110px}
