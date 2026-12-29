@@ -4,8 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="Alioth — IELTS preparation. Mock tests, AI feedback, study plan, vocabulary and progress tracking.">
-  <title>Alioth — IELTS prep, made personal</title>
+  <meta name="description" content="Alioth by selvaro — original IELTS preparation: timed mock tests, Writing studio, Speaking room, spaced-repetition vocabulary and honest progress tracking.">
+  <title>Alioth by selvaro — IELTS preparation, made personal</title>
+  <link rel="canonical" href="https://selavroco.github.io/fluentpath/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Alioth by selvaro">
+  <meta property="og:title" content="Alioth by selvaro — IELTS preparation, made personal">
+  <meta property="og:description" content="Original IELTS-style mock tests, Writing studio, Speaking practice and spaced-repetition vocabulary. Clear feedback, honest estimates.">
+  <meta property="og:url" content="https://selavroco.github.io/fluentpath/">
+  <meta property="og:image" content="https://selavroco.github.io/fluentpath/assets/alioth-logo.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Alioth by selvaro — IELTS preparation">
+  <meta name="twitter:description" content="Timed IELTS-style mocks, Writing, Speaking and SRS vocabulary.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -14,7 +24,7 @@
   <link rel="icon" type="image/svg+xml" href="logo.svg">
 </head>
 <body>
-  <div class="snow" aria-hidden="true"><span>❄</span><span>❄</span><span>✦</span><span>❄</span><span>❄</span><span>✦</span><span>❄</span><span>❄</span><span>✦</span><span>❄</span><span>❄</span><span>❄</span></div>
+  <div class="ambient" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
   <svg class="journey-line" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><path d="M120 80 C 420 190, 520 260, 760 170 S 1180 250, 1320 190" stroke="rgba(124,58,237,.22)" stroke-width="4" stroke-dasharray="13 11"/><path d="M80 300 C 360 410, 540 350, 820 470 S 1200 560, 1360 470" stroke="rgba(255,77,77,.18)" stroke-width="4" stroke-dasharray="13 11"/><path d="M160 560 C 430 660, 620 600, 900 700 S 1210 780, 1330 720" stroke="rgba(245,158,11,.20)" stroke-width="4" stroke-dasharray="13 11"/><path d="M100 820 C 400 760, 700 860, 1020 800" stroke="rgba(13,148,136,.16)" stroke-width="4" stroke-dasharray="13 11"/></svg>
   <div class="bg-decor" aria-hidden="true"><span class="bd bd1">Band 7.5</span><span class="bd bd2">IELTS</span><span class="bd bd3">Reading</span><span class="bd bd4">Listening</span><span class="bd bd5">Writing</span><span class="bd bd6">Speaking</span><span class="bd bd7">8.0</span><span class="bd bd8">Vocabulary</span></div>
   <div class="app-shell">
@@ -38,18 +48,21 @@
       <p class="nav-heading" data-i18n="nav.yourLearning">YOUR LEARNING</p>
       <nav class="nav-list" aria-label="Main navigation">
         <button data-page="home" class="nav-item active" data-i18n="nav.home"><span class="nav-icon">⌂</span><span>Home</span></button>
-        <button data-page="mocks" class="nav-item" data-i18n="nav.mocks"><span class="nav-icon">▤</span><span>Mock tests</span><span class="nav-count">2</span></button>
+        <button data-page="mocks" class="nav-item" data-i18n="nav.mocks"><span class="nav-icon">▤</span><span>Mock tests</span><span class="nav-count" id="mockCount">11</span></button>
         <button data-page="writing" class="nav-item" data-i18n="nav.writing"><span class="nav-icon">✎</span><span>Writing</span></button>
         <button data-page="speaking" class="nav-item" data-i18n="nav.speaking"><span class="nav-icon">◖</span><span>Speaking</span></button>
-        <button data-page="plan" class="nav-item" data-i18n="nav.plan"><span class="nav-icon">📅</span><span>Study plan</span></button>
         <button data-page="vocab" class="nav-item" data-i18n="nav.vocab"><span class="nav-icon">🗂️</span><span>Vocabulary</span></button>
+        <button data-page="results" class="nav-item" data-i18n="nav.results"><span class="nav-icon">↗</span><span>Results</span></button>
+      </nav>
+      <p class="nav-heading nav-heading-secondary" data-i18n="nav.more">MORE</p>
+      <nav class="nav-list nav-secondary" aria-label="Tools and account">
+        <button data-page="plan" class="nav-item" data-i18n="nav.plan"><span class="nav-icon">📅</span><span>Study plan</span></button>
         <button data-page="games" class="nav-item" data-i18n="nav.games"><span class="nav-icon">🎮</span><span>Games</span></button>
         <button data-page="tools" class="nav-item" data-i18n="nav.tools"><span class="nav-icon">🧮</span><span>Tools</span></button>
-        <button data-page="results" class="nav-item" data-i18n="nav.results"><span class="nav-icon">↗</span><span>Results</span></button>
-        <button data-page="admin" class="nav-item" id="adminNav" hidden><span class="nav-icon">🛡</span><span>Admin</span></button>
       </nav>
       <div class="sidebar-bottom">
         <button class="profile-button" data-page="profile"><span class="avatar" id="avatarInitial">F</span><span class="profile-copy"><b id="sidebarName">Your profile</b><small id="sidebarGoal">Set your IELTS goal</small></span><span class="profile-chevron">···</span></button>
+        <button data-page="profile" class="nav-item settings-link"><span class="nav-icon">👤</span><span data-i18n="nav.profile">Profile</span></button>
         <button data-page="settings" class="nav-item settings-link"><span class="nav-icon">⚙</span><span data-i18n="nav.settings">Settings</span></button>
       </div>
     </aside>
@@ -83,14 +96,13 @@
   <div class="mobile-sheet" id="mobileSheet" hidden aria-label="All sections">
     <div class="mobile-sheet-head"><b>All sections</b><button type="button" id="mobileSheetClose" aria-label="Close">×</button></div>
     <div class="mobile-sheet-grid">
-      <button data-page="plan"><span>📅</span><small data-i18n="nav.plan">Study plan</small></button>
       <button data-page="vocab"><span>🗂️</span><small data-i18n="nav.vocab">Vocabulary</small></button>
+      <button data-page="results"><span>↗</span><small data-i18n="nav.results">Results</small></button>
+      <button data-page="plan"><span>📅</span><small data-i18n="nav.plan">Study plan</small></button>
       <button data-page="games"><span>🎮</span><small data-i18n="nav.games">Games</small></button>
       <button data-page="tools"><span>🧮</span><small data-i18n="nav.tools">Tools</small></button>
-      <button data-page="results"><span>↗</span><small data-i18n="nav.results">Results</small></button>
       <button data-page="profile"><span>👤</span><small>Profile</small></button>
       <button data-page="settings"><span>⚙</span><small data-i18n="nav.settings">Settings</small></button>
-      <button data-page="admin" id="adminSheetLink" hidden><span>🛡</span><small>Admin</small></button>
     </div>
   </div>
 
