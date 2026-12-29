@@ -4,6 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
+  <meta name="application-name" content="Alioth by selvaro">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="application-name" content="Alioth by selvaro">
+  <link rel="manifest" href="manifest.webmanifest">
   <meta name="description" content="Alioth by selvaro — original IELTS preparation: timed mock tests, Writing studio, Speaking room, spaced-repetition vocabulary and honest progress tracking.">
   <title>Alioth by selvaro — IELTS preparation, made personal</title>
   <link rel="canonical" href="https://selavroco.github.io/fluentpath/">
@@ -72,7 +76,7 @@
       <header class="topbar">
         <div class="topbar-left">
           <button class="mobile-brand" data-page="home"><span class="brand-mark mini-mark"><img src="assets/alioth-logo.png" alt="Alioth logo"></span><b>Alioth</b></button>
-          <span class="breadcrumb" id="breadcrumb">Your IELTS practice space</span>
+          <span class="breadcrumb" id="breadcrumb" data-i18n="chrome.breadcrumb">Your IELTS practice space</span>
         </div>
         <div class="topbar-right">
           <span class="today-date" id="todayDate"></span>
@@ -94,7 +98,7 @@
   </nav>
   <div class="mobile-sheet-backdrop" id="mobileSheetBackdrop" hidden></div>
   <div class="mobile-sheet" id="mobileSheet" hidden aria-label="All sections">
-    <div class="mobile-sheet-head"><b>All sections</b><button type="button" id="mobileSheetClose" aria-label="Close">×</button></div>
+    <div class="mobile-sheet-head"><b data-i18n="nav.more">MORE</b><button type="button" id="mobileSheetClose" aria-label="Close">×</button></div>
     <div class="mobile-sheet-grid">
       <button data-page="vocab"><span>🗂️</span><small data-i18n="nav.vocab">Vocabulary</small></button>
       <button data-page="results"><span>↗</span><small data-i18n="nav.results">Results</small></button>

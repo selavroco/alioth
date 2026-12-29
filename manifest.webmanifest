@@ -1,0 +1,16 @@
+{
+  "name": "Alioth by selvaro — IELTS preparation",
+  "short_name": "Alioth",
+  "description": "Original IELTS-style mock tests, Writing, Speaking and spaced-repetition vocabulary.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "assets/alioth-logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
