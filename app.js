@@ -920,8 +920,76 @@ function results(){
   app.innerHTML=heading(t('results.kicker'),t('results.title'),t('results.subtitle'))+'<div class="score-skill-grid">'+cards+'</div>'+certHTML()+nextStepHTML()+'<section class="history-panel surface"><span class="eyebrow">YOUR ATTEMPTS</span><h2>Practice history</h2>'+(rows||'<div class="empty-box">Complete a mock or request AI feedback to see a result.</div>')+'</section><p class="score-disclaimer">All scores are estimates, not official IELTS results.</p>';
 }
 function profile(){
-  var p=S.profile||{name:"",target:"7.0",level:"",date:"",minutes:20};
-  app.innerHTML=heading(t('profile.kicker'),t('profile.title'),t('profile.subtitle'))+'<form id="profileForm" class="profile-form surface"><span class="eyebrow">YOUR IELTS GOAL</span><div class="profile-avatar-row"><span class="avatar avatar-lg" id="profileAvatar">'+avatarInner(p)+'</span><div><b>'+esc(p.name||"Your profile")+(isVerified()?' <span class="verified-tick" title="Verified account">\u2713</span>':"")+'</b><small>'+(isVerified()?"Verified account":"Guest profile \u2014 create an email account to get the verified tick")+'</small><div class="photo-actions"><label class="btn btn-outline btn-sm photo-upload">Upload photo<input id="photoInput" type="file" accept="image/*"></label><button type="button" class="btn btn-outline btn-sm" data-action="remove-photo">Remove</button></div></div></div><div class="form-grid"><label>Your name<input name="name" value="'+esc(p.name)+'"></label><label>Target band<select name="target">'+["6.0","6.5","7.0","7.5","8.0","8.5","9.0"].map(function(x){return '<option '+(p.target===x?"selected":"")+'>'+x+'</option>';}).join("")+'</select></label><label>English level<select name="level">'+["Beginner","Elementary","Intermediate","Upper Intermediate","Advanced"].map(function(x){return '<option '+(p.level===x?"selected":"")+'>'+x+'</option>';}).join("")+'</select></label><label>Exam date<input name="date" type="date" value="'+esc(p.date)+'"></label><label>Daily study time<select name="minutes">'+[20,30,45,60,90,120,150,180].map(function(x){return '<option value="'+x+'" '+(Number(p.minutes)===x?"selected":"")+'>'+x+' min'+(x===60?" (1 hour)":x===120?" (2 hours)":x===180?" (3 hours)":"")+'</option>';}).join("")+'</select></label></div><button class="btn btn-primary">Save profile →</button></form>';
+  var p=S.profile||{name:"",target:"7.0",level:"",date:"",minutes:60};
+  var verified=isVerified();
+  var optsTarget=["5.5","6.0","6.5","7.0","7.5","8.0","8.5","9.0"];
+  var optsLevel=["Beginner","Elementary","Intermediate","Upper Intermediate","Advanced"];
+  var optsMin=[20,30,45,60,90,120,150,180];
+  var daysLeft=function(){
+    if(!p.date)return null;
+    return Math.max(0,Math.ceil((new Date(p.date+"T00:00:00")-new Date())/86400000));
+  };
+  var weekHours=function(m){return (Number(m||60)*7/60).toFixed(1).replace(/\.0$/,"");};
+  var dateHint=function(d){
+    if(d===null)return L("Optional — we count down to your exam.","Необязательно — посчитаем дни до экзамена.");
+    if(d===0)return L("Exam is today — good luck!","Экзамен сегодня — удачи!");
+    return L(d+" days left until your exam.","До экзамена "+d+" дн.");
+  };
+  var d0=daysLeft(),h0=weekHours(p.minutes);
+  var targetOpts=optsTarget.map(function(x){return '<option '+(p.target===x?"selected":"")+'>'+x+'</option>';}).join("");
+  var levelOpts='<option value="">'+L("Choose your level","Выберите уровень")+'</option>'+optsLevel.map(function(x){return '<option '+(p.level===x?"selected":"")+'>'+x+'</option>';}).join("");
+  var minOpts=optsMin.map(function(x){
+    return '<option value="'+x+'" '+(Number(p.minutes)===x?"selected":"")+'>'+x+' '+L("min","мин")+(x===60?" · "+L("1 hour","1 час"):x===120?" · "+L("2 hours","2 часа"):x===180?" · "+L("3 hours","3 часа"):"")+'</option>';
+  }).join("");
+  app.innerHTML=heading(t('profile.kicker'),t('profile.title'),t('profile.subtitle'))
+  +'<form id="profileForm" class="prof-layout">'
+    +'<section class="prof-main surface">'
+      +'<div class="prof-hero">'
+        +'<span class="avatar avatar-lg" id="profileAvatar">'+avatarInner(p)+'</span>'
+        +'<div class="prof-hero-copy"><b id="profNamePreview">'+esc(p.name||L("Your profile","Ваш профиль"))+(verified?' <span class="verified-tick" title="Verified account">✓</span>':'')+'</b>'
+        +'<small>'+(verified?L("Account connected · progress synced","Аккаунт подключён · прогресс синхронизируется"):L("Local profile · sign in from the top bar to sync","Локальный профиль · войдите вверху для синхронизации"))+'</small>'
+        +'<div class="photo-actions"><label class="btn btn-outline btn-sm photo-upload">'+L("Upload photo","Загрузить фото")+'<input id="photoInput" type="file" accept="image/*"></label>'
+        +(p.photo?'<button type="button" class="btn btn-outline btn-sm" data-action="remove-photo">'+L("Remove","Удалить")+'</button>':'')+'</div>'
+      +'</div>'
+      +'<div class="prof-target-chip"><span>'+L("TARGET BAND","ЦЕЛЕВОЙ БАНД")+'</span><b id="profTargetPreview">'+esc(p.target||"—")+'</b></div>'
+    +'</div>'
+    +'<div class="prof-group-title">'+L("Your IELTS goal","Ваша цель IELTS")+'</div>'
+    +'<div class="form-grid">'
+      +'<label class="prof-field"><span>'+L("Your name","Ваше имя")+'</span><input name="name" value="'+esc(p.name)+'" placeholder="'+L("e.g. Ali","например, Али")+'"><small>'+L("Shown on your dashboard and personal plan.","Показывается на главной и в персональном плане.")+'</small></label>'
+      +'<label class="prof-field"><span>'+L("Target band","Целевой банд")+'</span><select name="target">'+targetOpts+'</select><small>'+L("Sets your goal and study plan direction.","Задаёт цель и направление плана.")+'</small></label>'
+      +'<label class="prof-field"><span>'+L("Current level","Текущий уровень")+'</span><select name="level">'+levelOpts+'</select><small>'+L("Where you are starting from.","С какого уровня вы начинаете.")+'</small></label>'
+      +'<label class="prof-field"><span>'+L("Exam date","Дата экзамена")+'</span><input name="date" type="date" value="'+esc(p.date)+'"><small id="profDateHint">'+dateHint(d0)+'</small></label>'
+      +'<label class="prof-field"><span>'+L("Daily study time","Время в день")+'</span><select name="minutes">'+minOpts+'</select><small id="profTimeHint">≈ '+h0+' '+L("hours per week","часов в неделю")+'</small></label>'
+    +'</div>'
+    +'<div class="prof-actions"><button class="btn btn-primary" type="submit">'+L("Save profile →","Сохранить профиль →")+'</button><span class="prof-save-note">'+L("You can change these anytime.","Можно изменить в любое время.")+'</span></div>'
+    +'</section>'
+    +'<aside class="prof-side">'
+      +'<div class="prof-summary surface"><span class="eyebrow">'+L("AT A GLANCE","КОРОТКО О ВАС")+'</span><h3>'+L("Your profile in numbers","Ваш профиль в цифрах")+'</h3>'
+      +'<div class="prof-stat"><span>'+L("Target band","Целевой банд")+'</span><b id="sumTarget">'+esc(p.target||"—")+'</b></div>'
+      +'<div class="prof-stat"><span>'+L("Days until exam","Дней до экзамена")+'</span><b id="sumDays">'+(d0===null?"—":d0)+'</b></div>'
+      +'<div class="prof-stat"><span>'+L("Study per week","Занятий в неделю")+'</span><b id="sumHours">'+h0+' '+L("h","ч")+'</b></div>'
+      +'<div class="prof-stat"><span>'+L("Current level","Уровень")+'</span><b id="sumLevel">'+esc(p.level||"—")+'</b></div>'
+      +'<p class="prof-note">'+L("These details shape your daily plan and mock-test recommendations.","Эти данные используются в ежедневном плане и подборе мок-тестов.")+'</p></div>'
+      +'<div class="prof-account surface"><span class="eyebrow">'+L("ACCOUNT","АККАУНТ")+'</span><p>'+(verified?L("Your results are saved to your account and follow you across devices.","Результаты сохраняются в аккаунте и доступны на других устройствах."):L("Sign in from the top-right corner to keep your progress across devices.","Нажмите «Сохранить и синхронизировать» вверху, чтобы прогресс сохранялся на всех устройствах."))+'</p></div>'
+    +'</aside>'
+  +'</form>';
+  var f=document.getElementById("profileForm");
+  function refresh(){
+    var nm=(f.elements.name.value||"").trim();
+    var tg=f.elements.target.value,mn=Number(f.elements.minutes.value)||60,lv=f.elements.level.value,dt=f.elements.date.value;
+    var d=dt?Math.max(0,Math.ceil((new Date(dt+"T00:00:00")-new Date())/86400000)):null;
+    var h=weekHours(mn);
+    document.getElementById("profTargetPreview").textContent=tg;
+    document.getElementById("sumTarget").textContent=tg;
+    document.getElementById("sumDays").textContent=d===null?"—":d;
+    document.getElementById("sumHours").textContent=h+" "+L("h","ч");
+    document.getElementById("sumLevel").textContent=lv||"—";
+    document.getElementById("profDateHint").textContent=dateHint(d);
+    document.getElementById("profTimeHint").textContent="≈ "+h+" "+L("hours per week","часов в неделю");
+    document.getElementById("profNamePreview").innerHTML=esc(nm||L("Your profile","Ваш профиль"))+(verified?' <span class="verified-tick" title="Verified account">✓</span>':'');
+  }
+  f.addEventListener("input",refresh);
+  f.addEventListener("change",refresh);
 }
 function settings(){
   app.innerHTML=heading(t('settings.kicker'),t('settings.title'),t('settings.subtitle'))+'<section class="settings-card surface"><h2>Accounts server</h2><p>Public site accounts are saved on the Alioth server when it is reachable. Paste your deployed API URL here (for example https://fluentpath-api.onrender.com) so sign-ups and results sync across devices. Leave empty for the built-in local server.</p><label class="ai-key-label">API server URL<input id="apiBaseInput" type="url" autocomplete="off" placeholder="https://fluentpath-api.onrender.com" value="'+esc(localStorage.getItem('fp.apiBase')||"")+'"></label><div class="ai-key-actions"><button class="btn btn-primary btn-sm" data-action="save-api-base">Save server URL</button><button class="btn btn-outline btn-sm" data-action="clear-api-base">Use local server</button></div><p class="fine-print" id="apiBaseStatus">'+(apiBase()?("Using API: "+esc(apiBase())):"Using built-in local server (same origin). Sign in to sync.")+'</p>'+(server?'<p class="fine-print admin-role-line">'+L("Access level:","Уровень доступа:","Kirish darajasi:")+' <b>'+(admin?"Owner / Admin":"Learner")+'</b>'+(admin?' · <button class="text-link" data-page="admin">'+L("Open owner dashboard →","Открыть панель владельца →","Egasi panelini ochish →")+'</button>':"")+'</p>':"")+'</section><section class="settings-card surface"><h2>Colour theme</h2><button class="btn btn-outline" data-action="theme" data-value="light">Light · forest and ivory</button> <button class="btn btn-outline" data-action="theme" data-value="dark">Dark · juniper and moss</button></section><section class="settings-card surface"><h2>Accent colour</h2><div class="accent-row"><button class="accent-swatch" data-action="accent" data-value="coral" title="Coral"><i style="background:#ff4d4d"></i><span>Coral</span></button><button class="accent-swatch" data-action="accent" data-value="violet" title="Violet"><i style="background:#7c3aed"></i><span>Violet</span></button><button class="accent-swatch" data-action="accent" data-value="ocean" title="Ocean"><i style="background:#2563eb"></i><span>Ocean</span></button><button class="accent-swatch" data-action="accent" data-value="teal" title="Teal"><i style="background:#0d9488"></i><span>Teal</span></button><button class="accent-swatch" data-action="accent" data-value="amber" title="Amber"><i style="background:#d97706"></i><span>Amber</span></button><button class="accent-swatch" data-action="accent" data-value="pink" title="Pink"><i style="background:#db2777"></i><span>Pink</span></button></div></section><section class="settings-card surface"><h2>Language</h2><button class="btn btn-outline" data-action="lang" data-value="en">English</button> <button class="btn btn-outline" data-action="lang" data-value="ru">Русский</button> <button class="btn btn-outline" data-action="lang" data-value="uz">O\u2018zbek</button></section><section class="settings-card surface"><h2>AI scoring</h2><p>'+(ai?"Configured on server ✓":"Public site: the built-in checker works instantly. For full AI, add your personal OpenAI key below (stored only in this browser) or run the server with OPENAI_API_KEY.")+'</p><label class="ai-key-label">Personal OpenAI API key<input id="aiKeyInput" type="password" autocomplete="off" placeholder="sk-... (optional)"></label><div class="ai-key-actions"><button class="btn btn-primary btn-sm" data-action="save-ai-key">Save key</button><button class="btn btn-outline btn-sm" data-action="clear-ai-key">Remove key</button></div></section><section class="settings-card surface"><h2>Clear local data</h2><button class="btn btn-danger" data-action="clear-data">Clear this browser\'s profile and attempts</button></section>';
