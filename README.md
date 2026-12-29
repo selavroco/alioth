@@ -1,6 +1,6 @@
-# Alioth by selvaro — IELTS preparation app
+# Alioth (@alioth by selvaro) — IELTS preparation app
 
-Публичный бренд — **Alioth by selvaro**. Внутренние ключи, пути и имя репозитория
+Публичный бренд — **Alioth (@alioth by selvaro)**. Внутренние ключи, пути и имя репозитория
 остаются Fluentpath-based (`fluentpath`, `fluentpath-api.onrender.com`,
 `fluentpath.local.v3`) для совместимости с уже развёрнутой инфраструктурой:
 https://selavroco.github.io/fluentpath/

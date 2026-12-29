@@ -1,7 +1,7 @@
 {
-  "name": "Alioth by selvaro — IELTS preparation",
+  "name": "Alioth (@alioth by selvaro) — IELTS preparation",
   "short_name": "Alioth",
-  "description": "Original IELTS-style mock tests, Writing, Speaking and spaced-repetition vocabulary.",
+  "description": "Alioth (@alioth by selvaro): original IELTS-style mock tests, Writing, Speaking and SRS vocabulary.",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#ffffff",

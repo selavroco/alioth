@@ -1,4 +1,10 @@
-# Alioth by selvaro — Changelog
+# Alioth (@alioth by selvaro) — Changelog
+
+## 2.1 — Public release lock (Dec 2026)
+- Brand locked to **Alioth (@alioth by selvaro)** in title, meta, OG/Twitter, web manifest, footer and docs; `/fluentpath/` kept only as the static hosting base path until the @alioth domain/repo is wired.
+- Explicit storage status pill (`Local-only` vs `Synced`) with last-saved timestamp and a quick data drawer (Export JSON / Import JSON / Account / Reset).
+- Leave guards for active Mock tests, Writing drafts and Speaking recordings (`beforeunload` + in-app navigation).
+- 483 i18n keys in EN / RU / UZ with full parity; Writing Band 6 vs Band 7 sample comparison and deterministic scoring provenance added.
 
 ## 2.0 — Consumer-ready IELTS workspace (Dec 2026)
 
