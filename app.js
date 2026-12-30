@@ -104,6 +104,8 @@ var EXTRA3={"en":{"status":{"localOnly":"Local only","synced":"Synced","localTip
 Object.keys(EXTRA3).forEach(function(lang){Object.keys(EXTRA3[lang]).forEach(function(g){TR[lang][g]=Object.assign(TR[lang][g]||{},EXTRA3[lang][g]);});});
 var EXTRA4={"en":{"data":{"title":"Data & backup","status":"Storage status","account":"Account & sign in","reset":"Reset / clear local data","resetConfirm":"Clear this browser's profile, drafts, attempts and vocabulary? Export a backup first."},"guard":{"writing":"Leave the Writing editor? Your draft is saved locally, but the timer will stop.","speaking":"Leave while a Speaking recording is in progress? The recording will be discarded."},"misc":{"footer":"Alioth (@alioth by selvaro) · Original IELTS-style practice","listen":"Listen to word","dueNow":"due now","newWord":"new","days":"d","day":"Day","min":"min","total":"total","provenanceDet":"Deterministic key-based estimate · not an official IELTS score","provenanceAi":"AI estimate · unofficial, never an official IELTS score","sampleCompare":"Band 6 vs Band 7 — sample comparison","sampleCompareNote":"Illustrative phrasing only, not a model answer to this exact prompt.","sample6":"Band 6: 'Many people think technology is good because it helps people a lot in daily life.' (clear but general)","sample7":"Band 7: 'While digital tools save time in routine tasks, over-reliance can erode face-to-face communication.' (extended, precise, balanced)","backLibrary":"← Mock library","reviewLead":"Review your answers and use the explanations to choose what to practise next."}},"ru":{"data":{"title":"Данные и резервная копия","status":"Статус хранения","account":"Аккаунт и вход","reset":"Сбросить / очистить данные","resetConfirm":"Очистить профиль, черновики, попытки и словарь этого браузера? Сначала экспортируйте копию."},"guard":{"writing":"Выйти из редактора Writing? Черновик сохранён локально, но таймер остановится.","speaking":"Выйти во время записи Speaking? Запись будет удалена."},"misc":{"footer":"Alioth (@alioth by selvaro) · Оригинальная практика в стиле IELTS","listen":"Прослушать слово","dueNow":"повторить","newWord":"новое","days":"д","day":"День","min":"мин","total":"итого","provenanceDet":"Детерминированная оценка по ключам · не официальный балл IELTS","provenanceAi":"AI-оценка · неофициальная, не является официальным баллом IELTS","sampleCompare":"Band 6 vs Band 7 — сравнение образцов","sampleCompareNote":"Иллюстративные формулировки, не образец ответа на это задание.","sample6":"Band 6: «Многие считают технологию полезной, потому что она очень помогает в жизни» (ясно, но обще)","sample7":"Band 7: «Хотя цифровые инструменты экономят время в рутинных задачах, чрезмерная зависимость может ослабить живое общение» (развито, точно, сбалансировано)","backLibrary":"← Библиотека тестов","reviewLead":"Проверьте ответы и используйте объяснения, чтобы выбрать, что практиковать дальше."}},"uz":{"data":{"title":"Maʼlumot va zaxira","status":"Saqlash holati","account":"Hisob va kirish","reset":"Tozalash / qayta boshlash","resetConfirm":"Bu brauzerning profili, qoralamalari, natijalari va lugʼati tozalansinmi? Avval zaxira oling."},"guard":{"writing":"Writing muharriridan chiqishni xohlaysizmi? Qoralama lokal saqlanadi, lekin taymer to‘xtaydi.","speaking":"Speaking yozuvi davomida chiqishni xohlaysizmi? Yozuv o‘chiriladi."},"misc":{"footer":"Alioth (@alioth by selvaro) · Original IELTS uslubidagi mashq","listen":"So‘zni tinglash","dueNow":"takrorlash","newWord":"yangi","days":"к","day":"Kun","min":"daq","total":"jami","provenanceDet":"Kalit asosidagi taxminiy baho · rasmiy IELTS balli emas","provenanceAi":"AI taxmini · norasmiy, rasmiy IELTS balli emas","sampleCompare":"Band 6 vs Band 7 — namuna taqqoslash","sampleCompareNote":"Faqat namunali iboralar, ushbu topshiriqqa tayyor javob emas.","sample6":"Band 6: «Ko‘pchilik texnologiyani foydali deb hisoblaydi, chunki u kundalik hayotda yordam beradi» (aniq, lekin umumiy)","sample7":"Band 7: «Raqamli vositalar kundalik ishlarda vaqtni tejasa-da, ularga haddan tashqari tayanish yuzma-yuz muloqotni zaiflashtirishi mumkin» (kengaytirilgan, aniq, muvozanatli)","backLibrary":"← Mock kutubxonasi","reviewLead":"Javoblaringizni tekshiring va tushuntirishlar asosida keyingi mashqni tanlang."}}};
 Object.keys(EXTRA4).forEach(function(lang){Object.keys(EXTRA4[lang]).forEach(function(g){TR[lang][g]=Object.assign(TR[lang][g]||{},EXTRA4[lang][g]);});});
+var EXTRA5={"en":{"oauth":{"continueGoogle":"Continue with Google","continueApple":"Continue with Apple","or":"or","signingIn":"Connecting…","welcome":"Signed in with {provider} ✓","failed":"Could not sign in with {provider}. Check the provider configuration.","notConfigured":"Google and Apple sign-in need public Client IDs. Add them in Settings → Sign-in providers.","setupTitle":"Sign-in providers (OAuth)","setupText":"Enter the public Client ID from Google Cloud Console and the Services ID from your Apple Developer account. Your account and progress then sync across devices via the Alioth server.","googleId":"Google Client ID","appleId":"Apple Services ID","save":"Save provider IDs","clear":"Remove provider IDs","saved":"Provider IDs saved.","cleared":"Provider IDs removed.","hint":"Google: Authorized JavaScript origin https://selavroco.github.io · Apple: Return URL https://selavroco.github.io/alioth/","googleLabel":"Google","appleLabel":"Apple"}},"ru":{"oauth":{"continueGoogle":"Продолжить через Google","continueApple":"Продолжить через Apple","or":"или","signingIn":"Подключаемся…","welcome":"Вход через {provider} выполнен ✓","failed":"Не удалось войти через {provider}. Проверьте настройки входа.","notConfigured":"Для входа через Google и Apple нужны публичные Client ID. Добавьте их в Настройки → Вход через провайдеров.","setupTitle":"Вход через провайдеров (OAuth)","setupText":"Укажите публичный Client ID из Google Cloud Console и Services ID из Apple Developer. После этого аккаунт и прогресс синхронизируются через сервер Alioth.","googleId":"Google Client ID","appleId":"Apple Services ID","save":"Сохранить ID провайдеров","clear":"Удалить ID провайдеров","saved":"ID провайдеров сохранены.","cleared":"ID провайдеров удалены.","hint":"Google: разрешённый источник https://selavroco.github.io · Apple: Return URL https://selavroco.github.io/alioth/","googleLabel":"Google","appleLabel":"Apple"}},"uz":{"oauth":{"continueGoogle":"Google bilan davom etish","continueApple":"Apple bilan davom etish","or":"yoki","signingIn":"Ulanmoqda…","welcome":"{provider} orqali kirildi ✓","failed":"{provider} orqali kirish muvaffaqiyatsiz. Sozlamalarni tekshiring.","notConfigured":"Google va Apple kirishi uchun ommaviy Client ID kerak. Sozlamalar → Kirish provayderlariga kiriting.","setupTitle":"Kirish provayderlari (OAuth)","setupText":"Google Cloud Console dan ommaviy Client ID va Apple Developer dan Services ID kiriting. Hisob va natijalar Alioth serveri orqali sinxronlanadi.","googleId":"Google Client ID","appleId":"Apple Services ID","save":"Provayder ID larini saqlash","clear":"ID larni o‘chirish","saved":"Provayder ID lari saqlandi.","cleared":"Provayder ID lari o‘chirildi.","hint":"Google: ruxsat etilgan origin https://selavroco.github.io · Apple: Return URL https://selavroco.github.io/alioth/","googleLabel":"Google","appleLabel":"Apple"}}};
+Object.keys(EXTRA5).forEach(function(lang){Object.keys(EXTRA5[lang]).forEach(function(g){TR[lang][g]=Object.assign(TR[lang][g]||{},EXTRA5[lang][g]);});});
 var CURRENT_LANG = localStorage.getItem('fp.lang') || 'en';
 function t(path, vars){
   var parts = path.split('.');
@@ -1083,6 +1085,11 @@ function settings(){
   +'<label class="ai-key-label">'+t('settingsV2.serverUrl')+'<input id="apiBaseInput" type="url" autocomplete="off" placeholder="https://fluentpath-api.onrender.com" value="'+esc(localStorage.getItem('fp.apiBase')||"")+'"></label>'
   +'<div class="ai-key-actions"><button class="btn btn-primary btn-sm" data-action="save-api-base">'+t('settingsV2.saveUrl')+'</button><button class="btn btn-outline btn-sm" data-action="clear-api-base">'+t('settingsV2.useLocal')+'</button></div>'
   +'<p class="fine-print" id="apiBaseStatus">'+(apiBase()?t('settingsV2.usingApi')+': '+esc(apiBase()):t('settingsV2.usingLocal'))+'</p></section>'
+  +'<section class="settings-card surface"><h2>'+t('oauth.setupTitle')+'</h2><p>'+t('oauth.setupText')+'</p>'
+  +'<label class="ai-key-label">'+t('oauth.googleId')+'<input id="oauthGoogleId" type="text" autocomplete="off" placeholder="123456-xxxx.apps.googleusercontent.com" value="'+esc(oauthIds().google||"")+'"></label>'
+  +'<label class="ai-key-label">'+t('oauth.appleId')+'<input id="oauthAppleId" type="text" autocomplete="off" placeholder="co.selvaro.alioth.web" value="'+esc(oauthIds().apple||"")+'"></label>'
+  +'<div class="ai-key-actions"><button class="btn btn-primary btn-sm" data-action="save-oauth">'+t('oauth.save')+'</button><button class="btn btn-outline btn-sm" data-action="clear-oauth">'+t('oauth.clear')+'</button></div>'
+  +'<p class="fine-print">'+t('oauth.hint')+'</p></section>'
   +'<section class="settings-card surface"><h2>'+t('settingsV2.yourData')+'</h2>'
   +'<div class="data-status"><span class="data-chip '+(server?'data-chip-cloud':'data-chip-local')+'">'+(server?t('status.cloudChip'):currentLocalUser()?t('status.localAccChip'):t('status.localChip'))+'</span>'
   +'<small>'+t('status.savedAt')+': <b id="lastSavedText">'+esc(savedLabel())+'</b></small></div>'
@@ -1186,6 +1193,15 @@ document.addEventListener("click",function(e){
   if(a==="print-cert"){window.print();return;}
   if(a==="theme"){S.settings.theme=b.dataset.value;save();render();return;}
   if(a==="lang"){setLang(b.dataset.value);return;}
+  if(a==="oauth-apple"){startApple();return;}
+  if(a==="oauth-google"){startGoogle();return;}
+  if(a==="save-oauth"){
+    var gid=(document.getElementById("oauthGoogleId")||{}).value.trim(),aid=(document.getElementById("oauthAppleId")||{}).value.trim();
+    if(gid)localStorage.setItem('fp.oauthGoogle',gid);else localStorage.removeItem('fp.oauthGoogle');
+    if(aid)localStorage.setItem('fp.oauthApple',aid);else localStorage.removeItem('fp.oauthApple');
+    toast(t('oauth.saved'));settings();return;
+  }
+  if(a==="clear-oauth"){localStorage.removeItem('fp.oauthGoogle');localStorage.removeItem('fp.oauthApple');OAUTH.googleId="";OAUTH.appleId="";toast(t('oauth.cleared'));settings();return;}
   if(a==="setup-ai"){aiHelp();return;}
   if(a==="open-account"){modalRoot.innerHTML="";accountModal();return;}
   if(a==="open-clear"){modalRoot.innerHTML="";if(confirm(t("data.resetConfirm"))){S=fresh();localStorage.removeItem(KEY);save();render();toast(t("settingsV2.cleared"));}return;}
@@ -1303,11 +1319,71 @@ function guardLeave(){
   if(rec&&rec.state==="recording")stopRec();
   return true;
 }
+var OAUTH={googleId:"",appleId:""};
+function oauthIds(){return {google:localStorage.getItem('fp.oauthGoogle')||OAUTH.googleId,apple:localStorage.getItem('fp.oauthApple')||OAUTH.appleId};}
+function loadScriptOnce(url,cb){
+  var old=document.querySelector('script[data-src="'+url+'"]');
+  if(old&&old.dataset.loaded==="1"){cb();return;}
+  if(old){old.addEventListener('load',cb,{once:true});return;}
+  var sc=document.createElement('script');sc.src=url;sc.async=true;sc.dataset.src=url;
+  sc.onload=function(){sc.dataset.loaded="1";cb();};
+  sc.onerror=function(){toast(t('oauth.failed',{provider:"OAuth"}));};
+  document.head.appendChild(sc);
+}
+async function oauthFinish(provider,payload){
+  try{
+    var r=await serverFetch('/api/oauth/'+provider,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+    var x=await r.json().catch(function(){return {};});
+    if(!r.ok)throw new Error(x.error||'Sign-in failed');
+    server=true;csrf=x.csrf;account=x.user.email;admin=!!(x.user&&x.user.admin);ai=!!(x.features&&x.features.aiEvaluation);
+    localStorage.removeItem('fp.session');
+    var local=S;S=Object.assign(fresh(),x.data||{});
+    S.settings=Object.assign({theme:"light",accent:"coral",dailyGoal:20},S.settings||{});
+    var sa=Array.isArray(S.attempts)?S.attempts:[],la=Array.isArray(local.attempts)?local.attempts:[];
+    if(la.length>sa.length)S.attempts=la;
+    if((!S.profile||!S.profile.name)&&local.profile)S.profile=local.profile;
+    save();modalRoot.innerHTML='';render();
+    toast(t('oauth.welcome',{provider:provider==='google'?'Google':'Apple'}));
+  }catch(e){toast(t('oauth.failed',{provider:provider==='google'?'Google':'Apple'}));}
+}
+function renderGoogleButton(){
+  var ids=oauthIds(),el=document.getElementById('googleOauthBtn');
+  if(!ids.google||!el||!window.google||!google.accounts)return;
+  el.innerHTML='';
+  google.accounts.id.initialize({client_id:ids.google,callback:function(resp){oauthFinish('google',{credential:resp.credential,clientId:ids.google});}});
+  google.accounts.id.renderButton(el,{theme:'outline',size:'large',text:'continue_with',width:Math.min(260,el.clientWidth||260)});
+}
+function startGoogle(){
+  var ids=oauthIds();if(!ids.google){toast(t('oauth.notConfigured'));return;}
+  loadScriptOnce('https://accounts.google.com/gsi/client',renderGoogleButton);
+}
+function startApple(){
+  var ids=oauthIds();if(!ids.apple){toast(t('oauth.notConfigured'));return;}
+  loadScriptOnce('https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/en_US/appleid.auth.js',function(){
+    if(!window.AppleID){toast(t('oauth.failed',{provider:'Apple'}));return;}
+    AppleID.auth.init({clientId:ids.apple,scope:'name email',redirectURI:location.origin+location.pathname,state:Math.random().toString(36).slice(2),usePopup:true});
+    AppleID.auth.signIn().then(function(res){
+      if(!res||!res.authorization||!res.authorization.id_token)throw new Error('no token');
+      return oauthFinish('apple',{identityToken:res.authorization.id_token,user:res.user||null,clientId:ids.apple});
+    }).catch(function(){toast(t('oauth.failed',{provider:'Apple'}));});
+  });
+}
+function oauthProvidersHTML(){
+  var ids=oauthIds();
+  var body='';
+  if(ids.google)body+='<div id="googleOauthBtn" class="oauth-btn-wrap"></div>';
+  if(ids.apple)body+='<button type="button" class="btn btn-outline full-width oauth-apple" data-action="oauth-apple">'+t('oauth.continueApple')+'</button>';
+  if(!ids.google&&!ids.apple)body+='<p class="fine-print">'+t('oauth.notConfigured')+'</p>';
+  return body;
+}
+function initOAuthButtons(){
+  if(oauthIds().google)loadScriptOnce('https://accounts.google.com/gsi/client',renderGoogleButton);
+}
 function accountModal(){
   if(server){modal(t('accountV2.connected'),'<p>'+t('accountV2.cloudBody')+' <b>'+esc(account)+'</b>. '+t('accountV2.cloudNote')+'</p><p class="fine-print">'+t('status.savedAt')+': <b>'+esc(savedLabel())+'</b></p><button class="btn btn-outline" data-action="signout">'+t('accountV2.signOut')+'</button>');return;}
   var luAcc=currentLocalUser();
   if(luAcc){modal(t('accountV2.localTitle'),'<p>'+t('accountV2.cloudBody')+' <b>'+esc(luAcc.email)+'</b> <span class="verified-tick">✓</span></p><p class="fine-print">'+t('accountV2.localBody')+'</p><p class="fine-print">'+t('status.savedAt')+': <b>'+esc(savedLabel())+'</b> · <button class="link-button" data-action="export-data">'+t('status.export')+'</button></p><button class="btn btn-outline" data-action="signout-local">'+t('accountV2.signOut')+'</button>');return;}
-  modal(t('accountV2.saveTitle'),'<p class="modal-lead">'+t('accountV2.saveLead')+'</p><div class="data-status"><span class="data-chip data-chip-local">'+t('status.localChip')+'</span><small>'+t('status.savedAt')+': <b>'+esc(savedLabel())+'</b></small></div><div class="account-tabs"><button class="active" data-action="auth-mode" data-value="login">'+t('accountV2.signIn')+'</button><button data-action="auth-mode" data-value="register">'+t('accountV2.createAcc')+'</button></div><form id="accountForm" data-mode="login"><label>'+t('accountV2.email')+'<input name="email" type="email" required></label><label>'+t('accountV2.password')+'<input name="password" type="password" minlength="9" required></label><button class="btn btn-primary full-width" id="authSubmit">'+t('accountV2.signInSync')+'</button></form><div class="ai-key-actions"><button class="link-button" data-action="export-data">'+t('status.export')+'</button><button class="link-button" data-action="import-data">'+t('status.import')+'</button><input id="importFile" type="file" accept="application/json,.json" hidden></div><p class="fine-print">'+t('accountV2.localRemains')+'</p>');
+  modal(t('accountV2.saveTitle'),'<p class="modal-lead">'+t('accountV2.saveLead')+'</p><div class="data-status"><span class="data-chip data-chip-local">'+t('status.localChip')+'</span><small>'+t('status.savedAt')+': <b>'+esc(savedLabel())+'</b></small></div>'+((oauthIds().google||oauthIds().apple)?'<div class="oauth-block">'+oauthProvidersHTML()+'</div><p class="oauth-sep">'+t('oauth.or')+'</p>':'')+'<div class="account-tabs"><button class="active" data-action="auth-mode" data-value="login">'+t('accountV2.signIn')+'</button><button data-action="auth-mode" data-value="register">'+t('accountV2.createAcc')+'</button></div><form id="accountForm" data-mode="login"><label>'+t('accountV2.email')+'<input name="email" type="email" required></label><label>'+t('accountV2.password')+'<input name="password" type="password" minlength="9" required></label><button class="btn btn-primary full-width" id="authSubmit">'+t('accountV2.signInSync')+'</button></form><div class="ai-key-actions"><button class="link-button" data-action="export-data">'+t('status.export')+'</button><button class="link-button" data-action="import-data">'+t('status.import')+'</button><input id="importFile" type="file" accept="application/json,.json" hidden></div><p class="fine-print">'+t('accountV2.localRemains')+'</p>');
 }
 function renderAuthMode(m){authKind=m;var f=document.getElementById("accountForm");if(f)f.dataset.mode=m;var b=document.getElementById("authSubmit");if(b)b.textContent=m==="login"?t('accountV2.signInSync'):t('accountV2.createSync');document.querySelectorAll(".account-tabs button").forEach(function(x){x.classList.toggle("active",x.dataset.value===m);});}
 function saveAccount(form){
@@ -1501,7 +1577,8 @@ async function init(){
   }
   var p=startFresh?"":location.hash.slice(1);
   if(["home","mocks","writing","speaking","plan","vocab","games","tools","results","profile","quiz","pricing","settings"].indexOf(p)>=0)page=p;
-  render();
+  render();initOAuthButtons();
+  if(apiBase()!==null){try{var cfg=await serverFetch('/api/config');if(cfg.ok){var cj=await cfg.json();if(cj&&cj.oauth){OAUTH.googleId=cj.oauth.googleId||"";OAUTH.appleId=cj.oauth.appleId||"";initOAuthButtons();}}}catch(e){}}
 }
 init();
 })();

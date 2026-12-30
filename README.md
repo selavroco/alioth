@@ -21,6 +21,15 @@ https://github.com/selavroco/alioth → https://selavroco.github.io/alioth/
 | `data.js` | Контент: Reading 3 текста / 40 вопросов, Listening 4 секции / 40 вопросов, 40 заданий Writing, 12 карточек Speaking |
 | `server.js` | Необязательный сервер: аккаунты, синхронизация, AI-оценка |
 
+## Вход через Google и Apple (OAuth)
+Публичные Client ID задаются в **Settings → Sign-in providers** (или переменными окружения на сервере `GOOGLE_CLIENT_ID`, `APPLE_CLIENT_ID`). Сервер проверяет подпись ID-токена через JWKS провайдера, аудиторию и срок действия, затем создаёт сессию Alioth.
+
+**Google:** Cloud Console → APIs & Services → Credentials → Create OAuth client ID (Web application) → Authorized JavaScript origins: `https://selavroco.github.io` → скопируйте Client ID (`…apps.googleusercontent.com`).
+
+**Apple:** Apple Developer → Certificates, Identifiers & Profiles → Identifiers → Services ID с «Sign In with Apple» → Return URL: `https://selavroco.github.io/alioth/` → скопируйте Services ID (`co.selvaro.alioth.web`).
+
+Для продакшена задайте `GOOGLE_CLIENT_ID` и `APPLE_CLIENT_ID` в Render Environment и передеплойте `server.js`. Без настроенных ID кнопки скрыты, приложение показывает честное пояснение и не имитирует вход.
+
 ## Админ-панель и данные
 - В learner-приложении нет пунктов Admin и маршрута `#admin` — панель владельца вынесена в отдельную страницу `admin.html` и доступна только после серверной авторизации владельца (`FP_ADMIN_EMAILS`).
 - В Настройках отображается статус хранения (локально / аккаунт), время последнего сохранения и доступны экспорт/импорт резервной копии JSON.

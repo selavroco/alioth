@@ -2140,3 +2140,8 @@ body.theme-dark .band-checklist,body.theme-dark .speaking-checklist,body.theme-d
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 body.theme-dark .data-chip-local{background:#2a2115;border-color:#5c4620;color:#fcd34d}
 body.theme-dark .band-checklist,body.theme-dark .speaking-checklist,body.theme-dark .prof-backup{background:#16263f}
+
+.oauth-block{display:flex;flex-direction:column;gap:8px;margin-bottom:10px}
+.oauth-btn-wrap{min-height:44px}
+.oauth-sep{text-align:center;font-size:11px;color:var(--muted);margin:8px 0 12px;text-transform:uppercase;letter-spacing:1px}
+.oauth-apple{background:#111;color:#fff;border-color:#111}

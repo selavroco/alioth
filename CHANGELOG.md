@@ -1,5 +1,10 @@
 # Alioth (@alioth by selvaro) — Changelog
 
+## 2.2 — Google & Apple sign-in foundation (Dec 2026)
+- Added Google Identity Services and Sign in with Apple JS integration with provider buttons in the account modal and a Settings → Sign-in providers panel for public Client ID / Services ID.
+- Added server endpoints `/api/config`, `/api/oauth/google`, `/api/oauth/apple` with RS256 JWKS signature, issuer, audience and expiry verification, plus session creation and CSP allowances for provider SDKs.
+- Honest unconfigured state: no fake sign-in; setup instructions in `README.md`.
+
 ## 2.1 — Public release lock (Dec 2026)
 - Brand locked to **Alioth (@alioth by selvaro)** in title, meta, OG/Twitter, web manifest, footer, docs and GitHub repository (`selavroco/alioth` → `selavroco.github.io/alioth/`).
 - Explicit storage status pill (`Local-only` vs `Synced`) with last-saved timestamp and a quick data drawer (Export JSON / Import JSON / Account / Reset).
