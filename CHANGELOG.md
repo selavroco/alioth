@@ -1,7 +1,7 @@
 # Alioth (@alioth by selvaro) — Changelog
 
 ## 2.1 — Public release lock (Dec 2026)
-- Brand locked to **Alioth (@alioth by selvaro)** in title, meta, OG/Twitter, web manifest, footer and docs; `/fluentpath/` kept only as the static hosting base path until the @alioth domain/repo is wired.
+- Brand locked to **Alioth (@alioth by selvaro)** in title, meta, OG/Twitter, web manifest, footer, docs and GitHub repository (`selavroco/alioth` → `selavroco.github.io/alioth/`).
 - Explicit storage status pill (`Local-only` vs `Synced`) with last-saved timestamp and a quick data drawer (Export JSON / Import JSON / Account / Reset).
 - Leave guards for active Mock tests, Writing drafts and Speaking recordings (`beforeunload` + in-app navigation).
 - 483 i18n keys in EN / RU / UZ with full parity; Writing Band 6 vs Band 7 sample comparison and deterministic scoring provenance added.
@@ -9,7 +9,7 @@
 ## 2.0 — Consumer-ready IELTS workspace (Dec 2026)
 
 ### Brand & trust
-- Unified public identity: **Alioth by selvaro** in title, OpenGraph/Twitter metadata, canonical URL, modals and docs. Internal paths/hostnames remain Fluentpath-based (`fluentpath`, `fluentpath-api.onrender.com`) for compatibility.
+- Unified public identity: **Alioth by selvaro** in title, OpenGraph/Twitter metadata, canonical URL, modals and docs. Published as `selavroco/alioth`; internal storage keys and the API hostname stay legacy-compatible.
 - Removed admin navigation and the `#admin` route from the learner app; owner controls live only in the separate `admin.html` console behind server authentication.
 - Replaced decorative glyph snow with restrained ambient dots, subtle borders and clear typographic status tokens.
 - Transparent persistence: Local Storage vs Account/Cloud status, last-saved timestamp, JSON export/import backup, and a confirmation before leaving an active mock test.

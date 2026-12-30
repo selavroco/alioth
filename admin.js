@@ -869,7 +869,7 @@
       toast("Using this site's server."); init(); return;
     }
     if (a === "use-prod") {
-      window.open("https://selavroco.github.io/fluentpath/admin.html", "_blank");
+      window.open("https://selavroco.github.io/alioth/admin.html", "_blank");
       toast("Opened the cloud console. Sign in with your site account there."); return;
     }
   }

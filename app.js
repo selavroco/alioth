@@ -1182,7 +1182,7 @@ document.addEventListener("click",function(e){
   if(a==="clear-api-base"){localStorage.removeItem('fp.apiBase');toast("Using the built-in local server.");render();return;}
   if(a==="accent"){S.settings.accent=b.dataset.value;save();render();return;}
   if(a==="vocab-speak"){var vw=S.vocab.find(function(x){return x.id===b.dataset.id;});if(vw)speakWord(vw.word+(vw.example?". "+vw.example:""));return;}
-  if(a==="share-cert"){var ob=overallBand();var txt="Alioth IELTS practice certificate \u00b7 "+certName()+" \u00b7 Overall practice band: "+(ob!==null?ob.toFixed(1):"\u2014")+" \u00b7 https://selavroco.github.io/fluentpath/";if(navigator.share){navigator.share({title:"Alioth certificate",text:txt}).catch(function(){});}else if(navigator.clipboard){navigator.clipboard.writeText(txt).then(function(){toast("Certificate text copied \u2014 paste it anywhere to share.");});}else{toast(txt);}return;}
+  if(a==="share-cert"){var ob=overallBand();var txt="Alioth IELTS practice certificate \u00b7 "+certName()+" \u00b7 Overall practice band: "+(ob!==null?ob.toFixed(1):"\u2014")+" \u00b7 https://selavroco.github.io/alioth/";if(navigator.share){navigator.share({title:"Alioth certificate",text:txt}).catch(function(){});}else if(navigator.clipboard){navigator.clipboard.writeText(txt).then(function(){toast("Certificate text copied \u2014 paste it anywhere to share.");});}else{toast(txt);}return;}
   if(a==="print-cert"){window.print();return;}
   if(a==="theme"){S.settings.theme=b.dataset.value;save();render();return;}
   if(a==="lang"){setLang(b.dataset.value);return;}

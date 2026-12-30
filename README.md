@@ -1,9 +1,10 @@
 # Alioth (@alioth by selvaro) — IELTS preparation app
 
-Публичный бренд — **Alioth (@alioth by selvaro)**. Внутренние ключи, пути и имя репозитория
-остаются Fluentpath-based (`fluentpath`, `fluentpath-api.onrender.com`,
-`fluentpath.local.v3`) для совместимости с уже развёрнутой инфраструктурой:
-https://selavroco.github.io/fluentpath/
+Публичный бренд и репозиторий — **Alioth (@alioth by selvaro)**:
+https://github.com/selavroco/alioth → https://selavroco.github.io/alioth/
+Внутренние служебные ключи (`fluentpath.local.v3`) и хост API
+(`fluentpath-api.onrender.com`) сохранены для совместимости с уже развёрнутой
+инфраструктурой и пользователям не показываются.
 
 Оригинальное приложение для подготовки к IELTS в стиле GoPrep: светлый интерфейс,
 меню слева, четыре навыка, мок-тесты, письмо, говорение, план, словарь, игры и
@@ -54,7 +55,7 @@ node server.js
 Нужны только 4 статических файла: `index.html`, `styles.css`, `app.js`, `data.js`.
 Сервер и аккаунты для публикации не обязательны.
 
-1. Войдите на https://github.com и создайте репозиторий, например `fluentpath`
+1. Войдите на https://github.com и создайте репозиторий, например `alioth`
    (Public).
 2. Нажмите **Add file → Upload files** и перетащите 4 файла:
    `index.html`, `styles.css`, `app.js`, `data.js`.
@@ -65,7 +66,7 @@ node server.js
    - Branch: **main**, папка **/ (root)**
    - **Save**.
 6. Через 1–2 минуты страница будет доступна по адресу:
-   `https://ВАШ-ЛОГИН.github.io/fluentpath/`
+   `https://ВАШ-ЛОГИН.github.io/alioth/`
 
 После этого любые изменения файлов в репозитории автоматически обновят сайт.
 
@@ -79,7 +80,7 @@ node server.js
 
 GitHub Pages — это только статический фронтенд: сервер там не запускается.
 Публичный API уже развёрнут: **https://fluentpath-api.onrender.com**.
-Сайт `selavroco.github.io/fluentpath` подключается к нему автоматически; другой
+Сайт `selavroco.github.io/alioth` подключается к нему автоматически; другой
 адрес можно указать в **Settings → Accounts server**. Свой сервер можно
 развернуть на Render (`render.yaml`) или на любом Node-хостинге с `PORT`.
 
