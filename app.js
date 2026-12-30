@@ -343,8 +343,8 @@ function exam(){
 }
 function band(t,n){for(var i=0;i<t.rawBand.length;i++)if(n>=t.rawBand[i][0])return t.rawBand[i][1];return 1;}
 function finish(auto){if(!run)return;var t=cur(),n=0;run.answers.forEach(function(a,i){if(isCorrect(t.questions[i],a)){n++;}});clearInterval(examTick);var a={id:"mock-"+Date.now(),testId:t.id,title:t.title,skill:t.skill,date:new Date().toISOString(),rawScore:n,total:40,estimatedBand:band(t,n),answers:run.answers.slice(),official:false};S.attempts.unshift(a);S.mockDrafts=S.mockDrafts||{};delete S.mockDrafts[t.id];(S.mistakes=S.mistakes||[]);t.questions.forEach(function(q,i){if(!isCorrect(q,a.answers[i]))S.mistakes.unshift({testId:t.id,skill:t.skill,q:q.q,answer:ansText(q,a.answers[i]),correct:correctText(q),why:q.why,date:a.date});});S.mistakes=S.mistakes.slice(0,120);save();run=null;resultsMock(a,t,auto);}
-function resultsMock(a,t,auto){
-  var list=t.questions.map(function(q,i){var ok=isCorrect(q,a.answers[i]);return '<details class="review-item '+(ok?"correct":"incorrect")+'"><summary><span class="review-mark">'+(ok?"✓":"×")+'</span><span class="review-question"><b>'+t('mocks.q')+(i+1)+' · '+esc(q.q)+'</b><small>'+t('mocks.yourAnswer')+' '+esc(ansText(q,a.answers[i]))+'</small></span><strong>'+esc(correctText(q))+'</strong></summary><div class="review-why">'+esc(q.why)+'</div></details>';}).join(""),trans=t.skill==="Listening"?'<details class="transcript-box"><summary>'+t('mocks.readTranscript')+'</summary>'+t.sections.map(function(s,i){return '<h3>'+t('common.section')+' '+(i+1)+'</h3><p>'+esc(s.script)+'</p>';}).join("")+'</details>':"";
+function resultsMock(a,tt,auto){
+  var list=tt.questions.map(function(q,i){var ok=isCorrect(q,a.answers[i]);return '<details class="review-item '+(ok?"correct":"incorrect")+'"><summary><span class="review-mark">'+(ok?"✓":"×")+'</span><span class="review-question"><b>'+t('mocks.q')+(i+1)+' · '+esc(q.q)+'</b><small>'+t('mocks.yourAnswer')+' '+esc(ansText(q,a.answers[i]))+'</small></span><strong>'+esc(correctText(q))+'</strong></summary><div class="review-why">'+esc(q.why)+'</div></details>';}).join(""),trans=tt.skill==="Listening"?'<details class="transcript-box"><summary>'+t('mocks.readTranscript')+'</summary>'+tt.sections.map(function(s,i){return '<h3>'+t('common.section')+' '+(i+1)+'</h3><p>'+esc(s.script)+'</p>';}).join("")+'</details>':"";
   app.innerHTML='<div class="result-page"><button class="back-link" data-action="back-mocks">'+t('misc.backLibrary')+'</button><section class="result-hero"><div><span class="eyebrow">'+(auto?t('mocks.timeComplete'):t('mocks.mockComplete'))+' · '+a.skill.toUpperCase()+'</span><h1>'+esc(a.title)+'</h1><p>'+t('misc.reviewLead')+'</p></div><div class="result-band"><span>ESTIMATED<br>PRACTICE BAND</span><b>'+Number(a.estimatedBand).toFixed(1)+'</b><small>'+a.rawScore+' / 40 correct</small></div></section><div class="result-caveat">'+t('misc.provenanceDet')+'</div><div class="result-toolbar"><div><span class="eyebrow">ANSWER REVIEW</span><h2>Learn from every answer</h2></div><button class="btn btn-primary" data-page="mocks">Choose another mock →</button></div>'+trans+'<div class="review-list">'+list+'</div>';
 }
 var CHART_COLORS=["#ff4d4d","#7c3aed","#f59e0b","#0d9488","#2563eb","#ec4899"];
@@ -1493,12 +1493,13 @@ async function init(){
       }
     }
   }catch(e){server=false;}
-  if(/[?&]start=1(?:&|$)/.test(location.search)){
+    var startFresh=/[?&]start=1(?:&|$)/.test(location.search);
+  if(startFresh){
     try{localStorage.removeItem('fp.funnel');localStorage.removeItem('fp.stage');localStorage.removeItem('fp.quizState');}catch(e){}
     QUIZ_STEP=0;QUIZ_ANS={};wheelSpinning=false;page="home";
-    try{history.replaceState(null,"",location.pathname+(location.hash||""));}catch(e){}
+    try{history.replaceState(null,"",location.pathname);}catch(e){}
   }
-  var p=location.hash.slice(1);
+  var p=startFresh?"":location.hash.slice(1);
   if(["home","mocks","writing","speaking","plan","vocab","games","tools","results","profile","quiz","pricing","settings"].indexOf(p)>=0)page=p;
   render();
 }
