@@ -131,6 +131,7 @@ function applyLangToNodes(){
 var C=window.FP_CONTENT||{},tests=C.tests||[],app=document.getElementById("view"),root=document.getElementById("modalRoot"),KEY="fluentpath.local.v3";
 function fresh(){return {mockDrafts:{},mistakes:[],profile:null,settings:{theme:"light",accent:"sage",dailyGoal:20,reminders:false,reminderTime:"19:00"},attempts:[],drafts:{},vocab:[],plan:{target:"",date:"",days:[]},memo:{}};}
 function load(){try{var x=JSON.parse(localStorage.getItem(KEY)||"null");if(!x){var o=JSON.parse(localStorage.getItem("fluentpath.local.v2")||"null");x=fresh();if(o){x.profile=o.profile||null;x.attempts=(o.attempts||[]).filter(function(a){return a.skill&&a.estimatedBand;});}}x=x||fresh();x.settings=Object.assign({theme:"light"},x.settings||{});x.attempts=Array.isArray(x.attempts)?x.attempts:[];x.drafts=x.drafts||{};x.vocab=Array.isArray(x.vocab)?x.vocab:[];x.plan=x.plan||{target:"",date:"",days:[]};x.memo=x.memo||{};return x;}catch(e){return fresh();}}
+var listenPrep={active:false,sec:0,timer:null},examSheet="questions";
 var S=load(),page="home",run=null,server=false,csrf="",account="",admin=false,ai=false,wp=null,wf="task1",wq="",wcat="All",ci=0,mode="cue",fullStep=0,cq="",ccat="All",rec=null,stream=null,parts=[],blob=null,blobUrl="",recSec=0,lastTranscript="",recog=null,examTick,recTick,writeInt=null,writeLeft=0,authKind="login",mockFilter="All",game=null,gameTick=null,pricingTick=null,planLoadTick=null,saleTick=null,pendingPhoto=null,audioSeqN=0,audioMidTimer=null,audioPreTimer=null;
 function nextInterval(level){ var levels=[1,3,7,14,30]; return levels[Math.min(level,levels.length-1)]||1; }
 function reviewWord(id,grade){
@@ -272,33 +273,36 @@ function home(){
   +'<div class="dashboard-meta"><div><span class="eyebrow">'+greeting(n)+'</span><h2>'+t('home.oneStep')+'</h2><p class="meta-sub">'+ctaSub+'</p></div><button class="btn btn-outline" data-page="profile">'+t('profile.saveProfile')+'</button></div>'
   +'<section class="skill-deck"><div class="section-head"><div><span class="eyebrow">'+t('home.fourSkills')+'</span><h2>'+t('home.practiceSkills')+'</h2></div><button class="link-button" data-page="results">'+t('home.seeProgress')+'</button></div><div class="skill-deck-grid">'+deck+'</div></section>'
   +'<div class="home-bottom-grid"><div class="latest-panel surface"><div class="section-head"><div><span class="eyebrow">'+t('home.keepMomentum')+'</span><h2>'+t('home.latestResult')+'</h2></div><span class="quiet-count">'+S.attempts.length+' '+t('home.attempts')+'</span></div>'+last+'<div class="quick-links"><button data-page="writing"><span class="quick-icon">✎</span><span><b>'+t('home.writingStudio')+'</b><small>'+L(prompts+' prompts · editor &amp; timer',prompts+' заданий · редактор и таймер')+'</small></span><i>↗</i></button><button data-page="speaking"><span class="quick-icon">◉</span><span><b>'+t('home.speakingRoom')+'</b><small>'+L(cues+' cue cards · recorded practice',cues+' карточек · запись ответа')+'</small></span><i>↗</i></button></div></div>'+gapBlock+'</div>'
-  +'<div class="honesty-line">'+t('home.honesty')+'</div>';
+  ;
 }
 function mocks(){
   if(run){exam();return;}
-  var skills=["All","Reading","Listening","Writing","Speaking"];
+  var skills=["All","Reading","Listening"];
   var totalQ=tests.reduce(function(n,x){return n+(x.questions?x.questions.length:0);},0);
+  var nRead=tests.filter(function(x){return x.skill==="Reading";}).length,nList=tests.filter(function(x){return x.skill==="Listening";}).length;
+  var nWrite=(C.writingPrompts||[]).length,nSpeak=(C.speakingCues||[]).length;
+  var hub=[
+    {skill:"Reading",count:nRead,unit:L("full mocks","полных тестов","to‘liq mock"),desc:L("3 passages · 40 questions · 60 min","3 текста · 40 вопросов · 60 мин"),act:'data-action="mock-filter" data-value="Reading"'},
+    {skill:"Listening",count:nList,unit:L("full mocks","полных тестов","to‘liq mock"),desc:L("4 sections · 40 questions · 30 min","4 секции · 40 вопросов · 30 мин"),act:'data-action="mock-filter" data-value="Listening"'},
+    {skill:"Writing",count:nWrite,unit:L("prompts","заданий","topshiriq"),desc:L("Task 1 &amp; Task 2 · timed editor","Задание 1 и 2 · редактор на время"),act:'data-page="writing"'},
+    {skill:"Speaking",count:nSpeak,unit:L("cue cards","карточек","kartochka"),desc:L("Part 1–3 · recorder &amp; timers","Части 1–3 · диктофон и таймеры"),act:'data-page="speaking"'}
+  ].map(function(h){
+    return '<button class="skill-hub-card" '+h.act+'><span class="hub-chip">'+h.skill.toUpperCase()+'</span><b>'+h.count+'</b><small>'+h.unit+'</small><span class="hub-desc">'+h.desc+'</span><i>→</i></button>';
+  }).join("");
   var filters=skills.map(function(sk){return '<button class="filter-pill '+(mockFilter===sk?'active':'')+'" data-action="mock-filter" data-value="'+sk+'">'+sk+'</button>';}).join("");
   var cards=tests.filter(function(x){return mockFilter==="All"||mockFilter===x.skill;}).map(function(test){
     var a=S.attempts.find(function(x){return x.testId===test.id;});
     return '<article class="mock-card surface"><div class="mock-top"><span class="skill-chip">'+test.skill.toUpperCase()+'</span><span class="mock-free">'+t('common.free')+' · '+t('common.original')+'</span></div><div class="mock-card-title"><h2>'+esc(test.title)+'</h2><p>'+esc(test.about)+'</p></div><div class="mock-stats"><div class="mock-stat"><b>'+test.questions.length+'</b><small>'+t('mocks.questions')+'</small></div><div class="mock-stat"><b>'+test.duration+'<i>m</i></b><small>'+t('mocks.suggestedTime')+'</small></div><div class="mock-stat"><b>4.0–9.0</b><small>'+t('mocks.bandEstimate')+'</small></div></div><div class="mock-card-foot"><span>'+(a?t('mocks.lastScore',{band:Number(a.estimatedBand).toFixed(1)}):t('mocks.notAttempted'))+'</span><button class="btn btn-primary" data-action="start-test" data-id="'+test.id+'">'+(a?t('mocks.practiseAgain'):t('mocks.startMock'))+' →</button></div></article>';
   }).join("");
-  if(mockFilter==="All"||mockFilter==="Writing"){
-    cards+='<article class="mock-card surface studio-card"><div class="mock-top"><span class="skill-chip chip-writing">WRITING</span><span class="mock-free">'+t('common.free')+' · '+t('common.original')+'</span></div><div class="mock-card-title"><h2>Writing studio</h2><p>Task 1 and Task 2 practice with a timed editor, word counter and optional AI criteria feedback.</p></div><div class="mock-stats"><div class="mock-stat"><b>'+(C.writingPrompts||[]).length+'</b><small>prompts</small></div><div class="mock-stat"><b>60<i>m</i></b><small>exam length</small></div><div class="mock-stat"><b>4</b><small>criteria</small></div></div><div class="mock-card-foot"><span>Timed editor &amp; drafts</span><button class="btn btn-primary" data-page="writing">Open studio →</button></div></article>';
-  }
-  if(mockFilter==="All"||mockFilter==="Speaking"){
-    cards+='<article class="mock-card surface studio-card"><div class="mock-top"><span class="skill-chip chip-speaking">SPEAKING</span><span class="mock-free">'+t('common.free')+' · '+t('common.original')+'</span></div><div class="mock-card-title"><h2>Speaking room</h2><p>Part 1 interview, Part 2 cue cards and Part 3 follow-ups with an in-browser recorder.</p></div><div class="mock-stats"><div class="mock-stat"><b>'+(C.speakingCues||[]).length+'</b><small>cue cards</small></div><div class="mock-stat"><b>14<i>m</i></b><small>full test</small></div><div class="mock-stat"><b>3</b><small>parts</small></div></div><div class="mock-card-foot"><span>Recorded practice</span><button class="btn btn-primary" data-page="speaking">Open room →</button></div></article>';
-  }
-  app.innerHTML=heading(t('mocks.kicker'),t('mocks.title'),t('mocks.subtitle'),'<span class="library-count"><b>'+totalQ+'</b><small>questions inside</small></span>')
-    +'<div class="mock-notice"><span>✳</span><div><b>'+t('mocks.noticeTitle')+'</b><p>'+t('mocks.noticeText')+'</p></div><span class="notice-label">'+t('mocks.noPaywall')+'</span></div>'
+  app.innerHTML=heading(t('mocks.kicker'),t('mocks.title'),t('mocks.subtitle'),'<span class="library-count"><b>'+totalQ+'</b><small>'+t('mocks.questions')+'</small></span>')
+    +'<div class="skill-hub-grid">'+hub+'</div>'
     +'<div class="mock-filter-row">'+filters+'</div>'
-    +'<div class="mock-card-grid">'+cards+'</div>'
-    +'<section class="format-strip"><span class="eyebrow">'+t('mocks.builtFor')+'</span><div class="format-list"><span>01 <b>'+t('mocks.f1')+'</b></span><span>02 <b>'+t('mocks.f2')+'</b></span><span>03 <b>'+t('mocks.f3')+'</b></span><span>04 <b>'+t('mocks.f4')+'</b></span></div></section>';
+    +'<div class="mock-card-grid">'+cards+'</div>';
 }
 function cur(){return tests.find(function(t){return run&&t.id===run.id;});}
 function sec(t,i){if(t.skill==="Listening")return Math.floor(i/10);var n=0;for(var j=0;j<t.passages.length;j++){n+=t.passages[j].questions.length;if(i<n)return j;}return 2;}
 function saveMockDraft(){if(!run)return;S.mockDrafts=S.mockDrafts||{};S.mockDrafts[run.id]={answers:run.answers.slice(),left:run.left,sec:run.sec,saved:Date.now()};save();}
-function startTest(id){var t=tests.find(function(x){return x.id===id;});if(!t)return;var d=(S.mockDrafts||{})[id];if(d&&d.answers&&!confirm(L("Resume your saved answers for this mock?","Продолжить сохранённые ответы этого теста?")))delete S.mockDrafts[id];var ans=d&&d.answers&&d.answers.length===40?d.answers:new Array(40).fill(null);run={id:id,i:0,sec:0,left:t.duration*60,answers:ans};page="mocks";examClock();render();}
+function startTest(id){var t=tests.find(function(x){return x.id===id;});if(!t)return;var d=(S.mockDrafts||{})[id];if(d&&d.answers&&!confirm(L("Resume your saved answers for this mock?","Продолжить сохранённые ответы этого теста?")))delete S.mockDrafts[id];var ans=d&&d.answers&&d.answers.length===40?d.answers:new Array(40).fill(null);run={id:id,i:0,sec:0,left:t.duration*60,answers:ans};examSheet="questions";page="mocks";examClock();render();if(t.skill==="Listening")listenPrepStart(0);}
 function examClock(){clearInterval(examTick);examTick=setInterval(function(){if(!run)return;run.left=Math.max(0,run.left-1);var x=document.getElementById("examClock");if(x)x.textContent=clock(run.left);if(!run.left)finish(true);},1000);}
 function updateAnsweredCount(){if(!run||!cur())return;var t2=cur();var n=t2.questions.filter(function(qq,jj){return hasAns(qq,run.answers[jj]);}).length;var h=document.querySelector(".sheet-head p");if(h){var parts=h.textContent.split("\u00b7");if(parts.length>=3){parts[2]=" "+n+" / 40 answered";h.textContent=parts.join(" \u00b7 ");}}var pr=document.querySelector(".exam-progress span");if(pr)pr.style.width=(n/40*100)+"%";}
 function sheetRange(t,s){var a=0;for(var j=0;j<s;j++)a+=t.skill==="Reading"?t.passages[j].questions.length:t.sections[j].questions.length;var n=t.skill==="Reading"?t.passages[s].questions.length:t.sections[s].questions.length;return [a,a+n];}
@@ -313,6 +317,56 @@ function questionControls(q,val,gn){
   if(q.type==="fill"){return diagram+'<label class="fill-label">Write your answer</label><input class="fill-answer" data-q="'+gn+'" type="text" autocomplete="off" placeholder="Type here…" value="'+esc(val==null?"":val)+'">';}
   if(q.type==="multi"){var cur=Array.isArray(val)?val:[];return diagram+'<div class="multi-hint">'+esc(q.instruction||"Choose TWO answers.")+'</div><div class="answer-list">'+q.options.map(function(o,j){var on=cur.indexOf(j)>=0;return '<button class="answer-option '+(on?"chosen":"")+'" data-action="multi-answer" data-q="'+gn+'" data-index="'+j+'"><span class="option-letter">'+String.fromCharCode(65+j)+'</span>'+esc(o)+'<i>'+(on?"√":"")+'</i></button>';}).join("")+'</div>';}
   return diagram+'<div class="answer-list">'+(q.options||[]).map(function(o,j){return '<button class="answer-option '+(val===j?"chosen":"")+'" data-action="answer" data-q="'+gn+'" data-index="'+j+'"><span class="option-letter">'+String.fromCharCode(65+j)+'</span>'+esc(o)+'<i>'+(val===j?"√":"")+'</i></button>';}).join("")+'</div>';
+}
+function renderListenIntro(section,left){
+  var box=document.getElementById('listenIntroBox');if(!box||!run)return;
+  var range=sheetRange(cur(),section),a=range[0]+1,b=range[1];
+  box.innerHTML='<div class="listen-intro"><span class="eyebrow">IELTS LISTENING · SECTION '+(section+1)+'</span><h2>The Listening is starting</h2>'
+    +'<p>You have <b>1 minute</b> to read questions '+a+'\u2013'+b+' before the audio begins.</p>'
+    +'<div class="listen-intro-clock" id="listenPrepClock">'+clock(Math.max(0,left))+'</div>'
+    +'<button class="btn btn-primary" data-action="listen-start">Start listening now \u2192</button>'
+    +'<small>In the real test each recording plays once; in practice you can replay and pause.</small></div>';
+}
+function listenPrepStart(section){
+  if(!run||cur().skill!=="Listening")return;
+  stopAudio(true);
+  clearInterval(listenPrep.timer);
+  run.sec=section;
+  listenPrep={active:true,sec:section,timer:null,left:60};
+  renderListenIntro(section,60);
+  listenPrep.timer=setInterval(function(){
+    if(!listenPrep.active||!run){clearInterval(listenPrep.timer);return;}
+    listenPrep.left--;
+    var el=document.getElementById('listenPrepClock');if(el)el.textContent=clock(Math.max(0,listenPrep.left));
+    if(listenPrep.left<=0)listenPrepFinish();
+  },1000);
+}
+function listenPrepFinish(){
+  clearInterval(listenPrep.timer);listenPrep.timer=null;
+  var was=listenPrep.active;listenPrep.active=false;
+  if(!run)return;
+  var box=document.getElementById('listenIntroBox');if(box)box.innerHTML='';
+  if(was)playAudio(run.sec);
+}
+function answerSheetHTML(t){
+  var sections=t.skill==="Reading"?t.passages:t.sections;
+  var label=t.skill==="Reading"?"PASSAGE":"SECTION";
+  return '<div class="answer-sheet paper"><div class="as-head"><span class="eyebrow">IELTS '+t.skill.toUpperCase()+' · ANSWER SHEET</span><h2>Write one answer for each question 1\u201340</h2><p>Questions '+(run.sec+1)+' highlighted · answers save automatically</p></div>'
+    +sections.map(function(sec,si){
+      var r=sheetRange(t,si),rows=[];
+      for(var q=r[0];q<r[1];q++){
+        rows.push('<label class="as-row '+(si===run.sec?'as-current':'')+'"><span>'+(q+1)+'</span><input class="fill-answer" data-q="'+q+'" type="text" autocomplete="off" value="'+esc(run.answers[q]==null?"":run.answers[q])+'" placeholder="'+(t.questions[q].type==="fill"?"answer":"A/B/C or option")+'"></label>');
+      }
+      return '<div class="as-block"><div class="as-block-head">'+label+' '+(si+1)+' · Questions '+(r[0]+1)+'\u2013'+r[1]+'</div><div class="as-rows">'+rows.join('')+'</div></div>';
+    }).join('')+'</div>';
+}
+function audioSkip(delta){
+  if(!run||cur().skill!=="Listening")return;
+  if(!audioObj||audioObj.paused){playAudio(run.sec);return;}
+  var nextT=(audioObj.currentTime||0)+delta;
+  if(nextT>=0&&audioObj.duration&&nextT<audioObj.duration){audioObj.currentTime=nextT;return;}
+  var idx=Math.max(0,Math.min(audioFiles.length-1,audioIdx+(delta>0?0:-2)));
+  if(idx!==audioIdx-1){audioIdx=idx;playAudio(run.sec);}
 }
 function exam(){
   var t=cur(); if(!t)return;
@@ -333,7 +387,8 @@ function exam(){
     source='<aside class="sheet-passage"><div class="passage-head"><span class="eyebrow">'+partLabel+' · '+esc(p.category.toUpperCase())+' · '+rangeLabel+'</span><h2>'+esc(p.title)+'</h2></div><div class="passage-body">'+p.passage+'</div></aside>';
   } else {
     var secObj=t.sections[s];
-    source='<aside class="sheet-passage listening-panel"><span class="eyebrow">'+partLabel+' \u00b7 LISTENING \u00b7 '+rangeLabel+'</span><h2>'+esc(secObj.title.replace(/^.*?· /,""))+'</h2><p>Read the '+count+' questions on this sheet first. When you tap Play, the audio starts after a short reading pause, then plays again after a short pause halfway through \u2014 just like the real IELTS test. The transcript appears after submission.</p><button class="audio-play" data-action="audio" data-section="'+s+'" data-testid="listen-play"><span>\u25b6</span><b>Play section '+(s+1)+'</b><small>Natural British voice \u00b7 tap to stop</small></button><div class="listen-status" id="listenStatus" aria-live="polite"></div></aside>';
+    source='<aside class="sheet-passage listening-panel"><div class="lp-head"><span class="eyebrow">'+partLabel+' · '+rangeLabel+'</span><h2>'+esc(secObj.title.replace(/^.*?· /,""))+'</h2><small>'+(secObj.voice2?L("Two speakers · conversation","Два голоса · диалог"):L("One speaker · monologue","Один голос · монолог"))+'</small></div>'
+      +'<div class="listen-player"><div class="lp-row"><button class="lp-btn" data-action="audio-prev" title="Back 10 seconds">↺ 10s</button><button class="lp-btn lp-main" data-action="audio" data-section="'+s+'">▶ Play</button><button class="lp-btn" data-action="audio-next" title="Forward 10 seconds">10s ↻</button></div><div class="lp-track"><i id="lpBar" style="width:0%"></i></div><div class="listen-status" id="listenStatus" aria-live="polite">Ready · press Play to listen</div><div id="listenIntroBox"></div></div></aside>';
   }
   var cards=secQs.map(function(q,k){
     var gn=start+k;
@@ -341,7 +396,11 @@ function exam(){
   }).join("");
   var prevBtn=s>0?'<button class="btn btn-outline" data-action="jump-section" data-section="'+(s-1)+'">\u2190 Previous part</button>':"";
   var nextBtn=s<sections.length-1?'<button class="btn btn-primary" data-action="jump-section" data-section="'+(s+1)+'">Next part \u2192</button>':'<button class="btn btn-primary" data-action="submit">Finish mock \u2192</button>';
-  app.innerHTML='<div class="exam-top"><button class="back-link" data-action="leave">\u2190 Back to library</button><div class="exam-name"><span class="skill-chip">'+t.skill.toUpperCase()+'</span><b>'+esc(t.title)+'</b></div><div class="exam-clock"><span>TIME LEFT</span><b id="examClock">'+clock(run.left)+'</b></div></div><div class="exam-progress"><span style="width:'+done/40*100+'%"></span></div><div class="sheet-head"><div><span class="eyebrow">'+partLabel+'</span><h1>'+partTitle+'</h1><p>'+rangeLabel+' \u00b7 '+count+' questions on this sheet \u00b7 '+done+' / 40 answered</p></div><div class="part-nav">'+navBtns+'</div></div><div class="sheet-layout">'+source+'<section class="sheet-qs">'+cards+'</section></div><div class="sheet-foot"><div class="sheet-foot-nav">'+prevBtn+nextBtn+'</div><div class="mini-map"><span class="mini-map-label">Jump to question</span><div class="mini-map-dots">'+dots+'</div></div></div><div class="exam-disclaimer">Original practice questions \u00b7 score is an estimate.</div>';
+  var sheetToggle=(t.skill==="Reading"||t.skill==="Listening")?'<div class="sheet-toggle"><button class="'+(examSheet==="questions"?"active":"")+'" data-action="sheet-view" data-value="questions">Question sheet</button><button class="'+(examSheet==="answers"?"active":"")+'" data-action="sheet-view" data-value="answers">Answer sheet</button></div>':"";
+  var bodyHtml=examSheet==="answers"&&(t.skill==="Reading"||t.skill==="Listening")?answerSheetHTML(t):'<div class="sheet-layout">'+source+'<section class="sheet-qs">'+cards+'</section></div>';
+  app.innerHTML='<div class="exam-top"><button class="back-link" data-action="leave">\u2190 Back</button><div class="exam-name"><span class="skill-chip">'+t.skill.toUpperCase()+'</span><b>'+esc(t.title)+'</b></div>'+sheetToggle+'<div class="exam-clock"><span>TIME LEFT</span><b id="examClock">'+clock(run.left)+'</b></div></div><div class="exam-progress"><span style="width:'+done/40*100+'%"></span></div><div class="sheet-head"><div><span class="eyebrow">'+partLabel+'</span><h1>'+partTitle+'</h1><p>'+rangeLabel+' \u00b7 '+count+' questions \u00b7 '+done+' / 40 answered</p></div><div class="part-nav">'+navBtns+'</div></div>'+bodyHtml+'<div class="sheet-foot"><div class="sheet-foot-nav">'+prevBtn+nextBtn+'</div><div class="mini-map"><span class="mini-map-label">Jump to question</span><div class="mini-map-dots">'+dots+'</div></div></div>';
+  if(t.skill==="Listening"&&listenPrep.active)renderListenIntro(run.sec,listenPrep.left);
+
 }
 function band(t,n){for(var i=0;i<t.rawBand.length;i++)if(n>=t.rawBand[i][0])return t.rawBand[i][1];return 1;}
 function finish(auto){if(!run)return;var t=cur(),n=0;run.answers.forEach(function(a,i){if(isCorrect(t.questions[i],a)){n++;}});clearInterval(examTick);var a={id:"mock-"+Date.now(),testId:t.id,title:t.title,skill:t.skill,date:new Date().toISOString(),rawScore:n,total:40,estimatedBand:band(t,n),answers:run.answers.slice(),official:false};S.attempts.unshift(a);S.mockDrafts=S.mockDrafts||{};delete S.mockDrafts[t.id];(S.mistakes=S.mistakes||[]);t.questions.forEach(function(q,i){if(!isCorrect(q,a.answers[i]))S.mistakes.unshift({testId:t.id,skill:t.skill,q:q.q,answer:ansText(q,a.answers[i]),correct:correctText(q),why:q.why,date:a.date});});S.mistakes=S.mistakes.slice(0,120);save();run=null;resultsMock(a,t,auto);}
@@ -597,16 +656,16 @@ function editor(){writeStart=Date.now();var p=wp,d=S.drafts[p.id]||{text:""},tex
   +'<div><b>6.0</b> '+L("Clear position, organised paragraphs, sufficient vocabulary, understandable despite errors.","Ясная позиция, логичные абзацы, достаточная лексика, ошибки не мешают пониманию.")+'</div>'
   +'<div><b>7.0</b> '+L("Clear progression, ideas extended with examples, less common lexis with control, mostly error-free sentences.","Чёткое развитие идей с примерами, точная лексика, в основном безошибочные предложения.")+'</div>'
   +'<div><b>8.0+</b> '+L("Fully developed argument, wide precise vocabulary, smooth cohesion, flexibility and accuracy.","Полностью раскрытый аргумент, широкая точная лексика, естественная связность.")+'</div></details>'
-  +'<div class="rubric-mini"><div>01 · '+(p.task==="task1"?"Task Achievement":"Task Response")+'</div><div>02 · Coherence & Cohesion</div><div>03 · Lexical Resource</div><div>04 · Grammar Range & Accuracy</div></div><small>Original practice prompt · not official IELTS</small></section><section class="editor-panel"><div class="editor-top"><span class="eyebrow">YOUR RESPONSE</span><span class="write-pace" id="writePace">0 words</span><button data-action="timer">Start '+p.minutes+' min timer</button><b id="writeClock"></b></div><textarea id="essay" class="essay-editor" placeholder="Start writing… Your draft saves in this browser.">'+esc(text)+'</textarea><div class="editor-bottom"><div class="word-count"><b id="wordCount">'+wc(text)+'</b> words</div><div class="editor-actions"><button data-action="clear-draft" class="btn btn-outline">Clear</button><button data-action="eval-write" class="btn btn-primary">Request AI feedback →</button></div></div><div class="ai-note">AI assessment is an estimate, never an official band. Your response is sent only when you request feedback.</div></section></div>';}
+  +'<div class="rubric-mini"><div>01 · '+(p.task==="task1"?"Task Achievement":"Task Response")+'</div><div>02 · Coherence & Cohesion</div><div>03 · Lexical Resource</div><div>04 · Grammar Range & Accuracy</div></div></section><section class="editor-panel"><div class="editor-top"><span class="eyebrow">YOUR RESPONSE</span><span class="write-pace" id="writePace">0 words</span><button data-action="timer">Start '+p.minutes+' min timer</button><b id="writeClock"></b></div><textarea id="essay" class="essay-editor" placeholder="Start writing… Your draft saves in this browser.">'+esc(text)+'</textarea><div class="editor-bottom"><div class="word-count"><b id="wordCount">'+wc(text)+'</b> words</div><div class="editor-actions"><button data-action="clear-draft" class="btn btn-outline">Clear</button><button data-action="eval-write" class="btn btn-primary">Request AI feedback →</button></div></div></section></div>';}
 function writeScore(){var d=S.drafts[wp.id],text=d&&d.text||"";if(wc(text)<70){toast(t('writing.minWords70'));return;}if(!csrf){if(personalKey()){aiWritingOnline(text);return;}showWritingReport(localWritingAssessment(wp,text),"Built-in checker");return;}if(!confirm("Send your response for an unofficial AI assessment?"))return;var b=document.querySelector('[data-action="eval-write"]');b.disabled=true;b.textContent="Assessing…";fetch("/api/evaluate/writing",{method:"POST",credentials:"same-origin",headers:{"Content-Type":"application/json","X-CSRF-Token":csrf},body:JSON.stringify({type:wp.task,prompt:wp.prompt,response:text})}).then(function(r){return r.json().then(function(x){if(!r.ok)throw Error(x.error);return x.assessment;});}).then(function(a){var x={id:"w"+Date.now(),skill:"Writing",title:wp.title,date:new Date().toISOString(),estimatedBand:Number(a.estimated_band||a.band||a.overallBand),assessment:a,official:false};if(!Number.isFinite(x.estimatedBand))throw Error("No band returned.");S.attempts.unshift(x);save();var cs=(a.criteria||[]).map(function(c){return '<div class="criterion-row"><span>'+esc(c.name)+'</span><b>'+Number(c.band).toFixed(1)+'</b><small>'+esc(c.evidence||"")+'</small></div>';}).join("");app.innerHTML='<section class="assessment-hero"><div><span class="eyebrow">AI FEEDBACK · UNOFFICIAL ESTIMATE</span><h1>'+esc(x.title)+'</h1></div><div class="assessment-band"><span>ESTIMATED TASK BAND</span><b>'+x.estimatedBand.toFixed(1)+'</b></div></section><div class="surface assessment-section"><span class="eyebrow">IELTS CRITERIA</span><div class="criteria-list">'+cs+'</div><p>'+esc(a.summary||"")+'</p><h3>Strengths</h3><p>'+esc((a.strengths||[]).join(" · "))+'</p><h3>Next steps</h3><p>'+esc((a.next_steps||[]).join(" · "))+'</p></div><button class="btn btn-primary" data-page="results">My results →</button>';}).catch(function(e){toast(e.message||"Assessment failed.");b.disabled=false;b.textContent="Request AI feedback →";});}
 function writing(){
-  if(wp){var p=wp,d=S.drafts[p.id]||{text:""};app.innerHTML='<button class="back-link" data-action="write-back">'+t('writing.backToPromptsShort')+'</button><div class="writing-workspace"><section class="writing-brief"><span class="eyebrow">'+p.kind+' · '+p.type+'</span><h1>'+esc(p.title)+'</h1><p>'+esc(p.prompt)+'</p>'+(p.visual?chartSVG(p.visual):"")+'<p>At least '+p.minimum+' words · '+p.minutes+' minutes</p><details class="band-checklist"><summary>'+L("Band 5–9 descriptor checklist","Чек-лист критериев Band 5–9")+'</summary><div><b>5.0</b> '+L("Basic task answer; limited cohesion, simple vocabulary, frequent errors.","Базовый ответ; простые связки, ограниченная лексика, частые ошибки.")+'</div><div><b>6.0</b> '+L("Clear position, organised paragraphs, sufficient lexis, errors do not impede meaning.","Ясная позиция, логичные абзацы, достаточная лексика, ошибки не мешают смыслу.")+'</div><div><b>7.0</b> '+L("Extended ideas with examples, precise lexis, mostly error-free sentences.","Развитые идеи с примерами, точная лексика, в основном безошибочные предложения.")+'</div><div><b>8.0+</b> '+L("Fully developed argument, wide accurate vocabulary, smooth cohesion.","Полностью раскрытый аргумент, широкая точная лексика, естественная связность.")+'</div></details><details class="band-checklist"><summary>'+t('misc.sampleCompare')+'</summary><p>'+esc(t('misc.sampleCompareNote'))+'</p><div><b>6.0</b> '+esc(t('misc.sample6'))+'</div><div><b>7.0</b> '+esc(t('misc.sample7'))+'</div></details><div class="rubric-mini">'+t('writing.coherence')+' · '+t('writing.lexical')+' · '+t('writing.grammar')+'</div></section><section class="editor-panel"><div class="editor-top"><span>'+t('writing.yourResponse')+'</span><span class="write-pace" id="writePace">'+wc(d.text)+' words</span><button data-action="timer">'+t('writing.timer',{min:p.minutes})+'</button><b id="writeClock"></b></div><textarea id="essay" class="essay-editor" placeholder="Start writing…">'+esc(d.text||"")+'</textarea><div class="editor-bottom"><span><b id="wordCount">'+wc(d.text)+'</b> words · target '+p.minimum+'</span><button class="btn btn-outline" data-action="clear-draft">'+t('writing.clear')+'</button><button class="btn btn-primary" data-action="eval-write">'+t('writing.requestFeedback')+'</button></div><div class="ai-note">AI feedback is an estimate, not an official result. Your essay is sent only when you request scoring.</div></section></div>';return;}
+  if(wp){var p=wp,d=S.drafts[p.id]||{text:""};app.innerHTML='<button class="back-link" data-action="write-back">'+t('writing.backToPromptsShort')+'</button><div class="writing-workspace"><section class="writing-brief"><span class="eyebrow">'+p.kind+' · '+p.type+'</span><h1>'+esc(p.title)+'</h1><p>'+esc(p.prompt)+'</p>'+(p.visual?chartSVG(p.visual):"")+'<p>At least '+p.minimum+' words · '+p.minutes+' minutes</p><details class="band-checklist"><summary>'+L("Band 5–9 descriptor checklist","Чек-лист критериев Band 5–9")+'</summary><div><b>5.0</b> '+L("Basic task answer; limited cohesion, simple vocabulary, frequent errors.","Базовый ответ; простые связки, ограниченная лексика, частые ошибки.")+'</div><div><b>6.0</b> '+L("Clear position, organised paragraphs, sufficient lexis, errors do not impede meaning.","Ясная позиция, логичные абзацы, достаточная лексика, ошибки не мешают смыслу.")+'</div><div><b>7.0</b> '+L("Extended ideas with examples, precise lexis, mostly error-free sentences.","Развитые идеи с примерами, точная лексика, в основном безошибочные предложения.")+'</div><div><b>8.0+</b> '+L("Fully developed argument, wide accurate vocabulary, smooth cohesion.","Полностью раскрытый аргумент, широкая точная лексика, естественная связность.")+'</div></details><details class="band-checklist"><summary>'+t('misc.sampleCompare')+'</summary><p>'+esc(t('misc.sampleCompareNote'))+'</p><div><b>6.0</b> '+esc(t('misc.sample6'))+'</div><div><b>7.0</b> '+esc(t('misc.sample7'))+'</div></details><div class="rubric-mini">'+t('writing.coherence')+' · '+t('writing.lexical')+' · '+t('writing.grammar')+'</div></section><section class="editor-panel"><div class="editor-top"><span>'+t('writing.yourResponse')+'</span><span class="write-pace" id="writePace">'+wc(d.text)+' words</span><button data-action="timer">'+t('writing.timer',{min:p.minutes})+'</button><b id="writeClock"></b></div><textarea id="essay" class="essay-editor" placeholder="Start writing…">'+esc(d.text||"")+'</textarea><div class="editor-bottom"><span><b id="wordCount">'+wc(d.text)+'</b> words · target '+p.minimum+'</span><button class="btn btn-outline" data-action="clear-draft">'+t('writing.clear')+'</button><button class="btn btn-primary" data-action="eval-write">'+t('writing.requestFeedback')+'</button></div></section></div>';return;}
   var all=C.writingPrompts||[],items=all.filter(function(x){return x.task===wf;}),n1=all.filter(function(x){return x.task==="task1";}).length,n2=all.length-n1;
   if(wcat!=="All")items=items.filter(function(x){return (x.kind+x.type).toLowerCase().indexOf(wcat.toLowerCase())>=0;});
   if(wq)items=items.filter(function(x){return (x.title+x.prompt).toLowerCase().indexOf(wq.toLowerCase())>=0;});
   var cats=(wf==="task1"?["All","line graph","bar chart","pie chart","table","map","process"]:["All","Opinion","Discussion","Advantages","Problem","Two-part"]).map(function(x){return '<button class="filter-pill" data-action="wcat" data-value="'+x+'">'+x+'</button>';}).join("");
   var cards=items.map(function(x){return '<article class="prompt-card"><span class="prompt-tag">'+x.kind.toUpperCase()+' · '+x.type+'</span><h3>'+esc(x.title)+'</h3>'+(x.visual?'<div class="prompt-visual">'+chartSVG(x.visual)+'</div>':"")+'<p>'+esc(x.prompt)+'</p><div class="prompt-card-foot"><span>'+x.minutes+' min · '+x.minimum+' words</span><button data-action="open-write" data-id="'+x.id+'">Write response →</button></div></article>';}).join("");
-  app.innerHTML=heading(t('writing.kicker'),t('writing.title'),t('writing.subtitle'),'<span class="library-count"><b>'+all.length+'</b><small>prompts</small></span>')+'<section class="writing-banner"><div><span class="eyebrow">BUILD A BETTER RESPONSE</span><h2>Practise with purpose.<br><em>Improve one step at a time.</em></h2><p>Task 1 visuals, letters and Task 2 essays.</p></div><div class="banner-stat"><b>'+n1+'</b><span>TASK 1</span><b>'+n2+'</b><span>TASK 2</span></div></section><label class="search-field"><span>⌕</span><input id="writeSearch" placeholder="Search prompts…" value="'+esc(wq)+'"></label><div class="task-switch"><button data-action="wtask" data-value="task1">Task 1 · '+n1+' prompts</button><button data-action="wtask" data-value="task2">Task 2 · '+n2+' prompts</button></div><div class="filter-row">'+cats+'<span>'+items.length+' prompts</span></div><div class="prompt-grid">'+cards+'</div><p class="content-note">Original Alioth IELTS-style prompts; not official IELTS questions.</p>';
+  app.innerHTML=heading(t('writing.kicker'),t('writing.title'),t('writing.subtitle'),'<span class="library-count"><b>'+all.length+'</b><small>prompts</small></span>')+'<section class="writing-banner"><div><span class="eyebrow">BUILD A BETTER RESPONSE</span><h2>Practise with purpose.<br><em>Improve one step at a time.</em></h2><p>Task 1 visuals, letters and Task 2 essays.</p></div><div class="banner-stat"><b>'+n1+'</b><span>TASK 1</span><b>'+n2+'</b><span>TASK 2</span></div></section><label class="search-field"><span>⌕</span><input id="writeSearch" placeholder="Search prompts…" value="'+esc(wq)+'"></label><div class="task-switch"><button data-action="wtask" data-value="task1">Task 1 · '+n1+' prompts</button><button data-action="wtask" data-value="task2">Task 2 · '+n2+' prompts</button></div><div class="filter-row">'+cats+'<span>'+items.length+' prompts</span></div><div class="prompt-grid">'+cards+'</div>';
 }
 function speaking(){
   var cues=C.speakingCues||[],tops=C.speakingPart1||[],c=cues[ci]||cues[0],topic=tops[ci%tops.length];
@@ -622,7 +681,7 @@ function speaking(){
   +'<span>✓ '+L("Use linkers: however, because, for example","Используйте связки: however, because, for example")+'</span>'
   +'<span>✓ '+L("Keep speaking 1–2 min without long pauses","Говорите 1–2 мин без долгих пауз")+'</span>'
   +'<span>✓ '+L("Record in a quiet place, then listen back","Запишите в тихом месте и прослушайте")+'</span></div>'
-  +'<div class="ai-note">Audio-based AI feedback is an estimate, never an official score.</div>'+'</div></section><aside class="speaking-side"><div class="cue-library-head"><span class="eyebrow">CUE CARD LIBRARY</span><b>'+cues.length+'</b></div><label class="search-field"><span>⌕</span><input id="cueSearch" placeholder="Search cue cards…" value="'+esc(cq)+'"></label><div class="filter-row">'+cats+'</div><div class="cue-library-list">'+cueList+'</div><div class="speaking-side-note">Speak naturally. Develop ideas instead of memorising a perfect answer.</div></aside></div>';
+  +''+'</div></section><aside class="speaking-side"><div class="cue-library-head"><span class="eyebrow">CUE CARD LIBRARY</span><b>'+cues.length+'</b></div><label class="search-field"><span>⌕</span><input id="cueSearch" placeholder="Search cue cards…" value="'+esc(cq)+'"></label><div class="filter-row">'+cats+'</div><div class="cue-library-list">'+cueList+'</div></aside></div>';
 }
 function startSpeechRecog(){try{var SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR)return;recog=new SR();recog.lang="en-GB";recog.continuous=true;recog.interimResults=false;recog.onresult=function(ev){for(var i=ev.resultIndex;i<ev.results.length;i++){if(ev.results[i].isFinal)lastTranscript+=" "+ev.results[i][0].transcript;}};recog.onerror=function(){};recog.start();}catch(e){recog=null;}}
 function stopSpeechRecog(){try{if(recog)recog.stop();}catch(e){}recog=null;}
@@ -676,7 +735,13 @@ function aiSpeakingOnline(){
   fetch("https://api.openai.com/v1/chat/completions",{method:"POST",headers:{"Content-Type":"application/json","Authorization":"Bearer "+personalKey()},body:JSON.stringify({model:"gpt-4o-mini",response_format:{type:"json_object"},messages:[{role:"system",content:"You are an IELTS speaking examiner. Return JSON only: estimated_band, criteria [{name,band,evidence}] for Fluency, Lexical Resource, Grammar, Pronunciation, summary, strengths [], next_steps [], transcript. Unofficial estimate."},{role:"user",content:"Cue: "+((C.speakingCues[ci]||{}).title||"practice")+"\nDuration seconds: "+recSec+"\nTranscript:\n"+lastTranscript}]})}).then(function(r){return r.json().then(function(x){if(!r.ok)throw Error((x.error&&x.error.message)||"AI request failed");return JSON.parse(x.choices[0].message.content);});}).then(function(a){a.transcript=a.transcript||lastTranscript;showSpeakingReport(a,"AI estimate");}).catch(function(e){toast(e.message||"AI failed — use the built-in checker.");});
 }
 function speechScore(){
-  if(!blob)return;if(!csrf){if(personalKey()&&lastTranscript){aiSpeakingOnline();return;}showSpeakingReport(localSpeakingAssessment(),"Built-in checker");return;}
+  if(!blob)return;
+  var words=wc(lastTranscript);
+  if(recSec<12||(!csrf&&words<12)){
+    toast(L("Speak for at least 12 seconds and say 12+ words before requesting feedback — otherwise no honest band can be given.","Говорите минимум 12 секунд и 12+ слов перед запросом обратной связи — иначе честный балл невозможен."));
+    return;
+  }
+  if(!csrf){if(personalKey()&&lastTranscript){aiSpeakingOnline();return;}showSpeakingReport(localSpeakingAssessment(),"Built-in checker");return;}
   if(!confirm("Send this audio for an unofficial IELTS speaking assessment?"))return;
   toast("Preparing the audio assessment…");
   blob.arrayBuffer().then(function(b){var ctx=new (window.AudioContext||window.webkitAudioContext)();return ctx.decodeAudioData(b).then(function(src){var rate=16000,len=Math.ceil(src.duration*rate),f=new Float32Array(len);for(var ch=0;ch<src.numberOfChannels;ch++){var a=src.getChannelData(ch);for(var i=0;i<len;i++){var p=i*src.sampleRate/rate,l=Math.floor(p),h=Math.min(l+1,a.length-1);f[i]+=(a[l]+(a[h]-a[l])*(p-l))/src.numberOfChannels;}}var out=new ArrayBuffer(44+len*2),v=new DataView(out),put=function(o,s){for(var j=0;j<s.length;j++)v.setUint8(o+j,s.charCodeAt(j));};put(0,"RIFF");v.setUint32(4,36+len*2,true);put(8,"WAVE");put(12,"fmt ");v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,rate,true);v.setUint32(28,rate*2,true);v.setUint16(32,2,true);v.setUint16(34,16,true);put(36,"data");v.setUint32(40,len*2,true);for(var k=0;k<len;k++)v.setInt16(44+k*2,Math.max(-32768,Math.min(32767,f[k]*32767)),true);ctx.close();var bytes=new Uint8Array(out),binary="";for(var z=0;z<bytes.length;z++)binary+=String.fromCharCode(bytes[z]);return btoa(binary);});}).then(function(audio){return fetch("/api/evaluate/speaking",{method:"POST",credentials:"same-origin",headers:{"Content-Type":"application/json","X-CSRF-Token":csrf},body:JSON.stringify({audio:audio,cue:(C.speakingCues[ci]||{}).title||"Part 1 practice"})});}).then(function(r){return r.json().then(function(x){if(!r.ok)throw Error(x.error);return x.assessment;});}).then(function(a){var bands=(a.criteria||[]).map(function(x){return Number(x.band);}).filter(Number.isFinite),score=bands.length?Math.round(bands.reduce(function(x,y){return x+y;},0)/bands.length*2)/2:Number(a.estimated_band||a.band);if(!Number.isFinite(score))throw Error("No estimated band returned.");S.attempts.unshift({id:"s"+Date.now(),skill:"Speaking",title:(C.speakingCues[ci]||{}).title,date:new Date().toISOString(),estimatedBand:score,assessment:a,official:false});save();speakingReport(a,score);}).catch(function(e){toast(e.message||"Assessment failed.");});
@@ -1144,9 +1209,13 @@ document.addEventListener("click",function(e){
   if(a==="answer"){var qa=Number(b.dataset.q);run.answers[qa]=Number(b.dataset.index);saveMockDraft();run.i=qa;var cardA=b.closest(".sheet-q");if(cardA){cardA.querySelectorAll(".answer-option").forEach(function(x){x.classList.toggle("chosen",x===b);});}var dq=document.querySelectorAll(".mini-map-dots .question-dot")[qa];if(dq)dq.classList.toggle("answered",true);updateAnsweredCount();return;}
   if(a==="multi-answer"){var qm=Number(b.dataset.q);run.answers[qm]=Array.isArray(run.answers[qm])?run.answers[qm]:[];var curM2=run.answers[qm].slice();var ixM2=Number(b.dataset.index);var posM2=curM2.indexOf(ixM2);if(posM2>=0)curM2.splice(posM2,1);else curM2.push(ixM2);run.answers[qm]=curM2;saveMockDraft();run.i=qm;var cardM=b.closest(".sheet-q");if(cardM){var optsM=cardM.querySelectorAll(".answer-option");optsM.forEach(function(x){x.classList.toggle("chosen",curM2.indexOf(Number(x.dataset.index))>=0);});}var dq2=document.querySelectorAll(".mini-map-dots .question-dot")[qm];if(dq2)dq2.classList.toggle("answered",curM2.length>0);updateAnsweredCount();return;}
   if(a==="jump"){var tJ=cur(),nJ=Number(b.dataset.index);run.i=nJ;var sJ=sec(tJ,nJ);if(sJ!==run.sec){run.sec=sJ;exam();}var rJ=sheetRange(tJ,sJ);var yJ=document.getElementById("q-"+nJ);if(yJ)window.scrollTo(0,Math.max(0,yJ.getBoundingClientRect().top+window.scrollY-180));return;}
-  if(a==="jump-section"){run.sec=Number(b.dataset.section);run.i=sheetRange(cur(),run.sec)[0];exam();window.scrollTo(0,0);return;}
+  if(a==="jump-section"){var tJ2=cur();run.sec=Number(b.dataset.section);run.i=sheetRange(tJ2,run.sec)[0];if(tJ2.skill==="Listening"){listenPrepStart(run.sec);return;}exam();window.scrollTo(0,0);return;}
   if(a==="submit"){var ttSub=cur();var n=ttSub.questions.filter(function(qq,jj){return !hasAns(qq,run.answers[jj]);}).length;if(n&&!confirm(n+" unanswered questions. Submit anyway?"))return;finish(false);return;}
   if(a==="audio"){playAudio(Number(b.dataset.section));return;}
+  if(a==="audio-prev"){audioSkip(-10);return;}
+  if(a==="audio-next"){audioSkip(10);return;}
+  if(a==="listen-start"){listenPrepFinish();return;}
+  if(a==="sheet-view"){examSheet=b.dataset.value;render();return;}
   if(a==="wtask"){wf=b.dataset.value;wcat="All";wq="";writing();return;}
   if(a==="wcat"){wcat=b.dataset.value;writing();return;}
   if(a==="open-write"){wp=getPrompt(b.dataset.id);if(!wp)return;writeLeft=wp.minutes*60;writeStart=Date.now();writing();return;}
@@ -1193,6 +1262,7 @@ document.addEventListener("click",function(e){
   if(a==="print-cert"){window.print();return;}
   if(a==="theme"){S.settings.theme=b.dataset.value;save();render();return;}
   if(a==="lang"){setLang(b.dataset.value);return;}
+  if(a==="welcome-go"){modalRoot.innerHTML="";nav(b.dataset.page);return;}
   if(a==="oauth-apple"){startApple();return;}
   if(a==="oauth-google"){startGoogle();return;}
   if(a==="save-oauth"){
@@ -1272,7 +1342,7 @@ function currentLocalUser(){var em=localStorage.getItem('fp.session');if(!em)ret
 function isVerified(){return server?!!account:!!currentLocalUser();}
 function updateLocalUser(patch){var em=localStorage.getItem('fp.session');if(!em)return;var us=localUsers();if(!us[em])return;Object.assign(us[em],patch);saveLocalUsers(us);}
 async function hashPassword(email,pw){var salt=String(email||"").toLowerCase();if(window.crypto&&crypto.subtle){var buf=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(salt+"::"+pw));return Array.from(new Uint8Array(buf)).map(function(x){return x.toString(16).padStart(2,"0");}).join("");}var h=0,st=salt+"::"+pw;for(var i=0;i<st.length;i++)h=(h*31+st.charCodeAt(i))>>>0;return "h"+h;}
-function avatarInner(p){var lu=currentLocalUser();var ph=(lu&&lu.photo)||(p&&p.photo)||"";if(ph)return '<img src="'+ph+'" alt="">';var n=(p&&p.name)||"";return esc(n?n.charAt(0).toUpperCase():"F");}
+function avatarInner(p){var lu=currentLocalUser(),ph=(lu&&lu.photo)||(p&&p.photo)||"";if(ph)return '<img src="'+ph+'" alt="">';return '<svg class="avatar-silhouette" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="23" r="11"/><path d="M11 58c1-12 10-19 21-19s20 7 21 19z"/></svg>';}
 function readPhotoFile(file){var rd=new FileReader();rd.onload=function(){var img=new Image();img.onload=function(){var max=256,sc=Math.min(1,max/Math.max(img.width||1,img.height||1)),cv=document.createElement("canvas");cv.width=Math.max(1,Math.round((img.width||1)*sc));cv.height=Math.max(1,Math.round((img.height||1)*sc));cv.getContext("2d").drawImage(img,0,0,cv.width,cv.height);var data=cv.toDataURL("image/jpeg",0.85);pendingPhoto=data;if(S.profile){S.profile.photo=data;save();}updateLocalUser({photo:data});var av=document.getElementById("profileAvatar");if(av)av.innerHTML='<img src="'+data+'" alt="">';chrome();var av2=document.getElementById("profileAvatar");if(av2)av2.innerHTML='<img src="'+data+'" alt="">';};img.src=String(rd.result||"");};rd.readAsDataURL(file);}
 function authGateHTML(mode){
   var create=mode!=="login";
@@ -1379,6 +1449,24 @@ function oauthProvidersHTML(){
 function initOAuthButtons(){
   if(oauthIds().google)loadScriptOnce('https://accounts.google.com/gsi/client',renderGoogleButton);
 }
+function welcomeBackModal(){
+  if(localStorage.getItem('fp.funnel')!=='v2')return;
+  try{if(sessionStorage.getItem('fp.welcomed'))return;sessionStorage.setItem('fp.welcomed','1');}catch(e){}
+  var p=S.profile||{},name=p.name||"",target=p.target||"—";
+  var days=p.date?Math.max(0,Math.ceil((new Date(p.date+"T00:00:00")-new Date())/86400000)):null;
+  var planDays=(S.plan&&S.plan.days||[]).length;
+  var title=L(name?"Welcome back, "+name+".":"Welcome to Alioth.","С возвращением"+(name?", "+name+".":"."),"Xush kelibsiz"+(name?", "+name+".":"."));
+  var lead=L(
+    "Your IELTS workspace is ready · target band "+target+(days!==null?" · "+days+" days to exam":"")+(planDays?" · "+planDays+" study days planned":""),
+    "Ваше пространство IELTS готово · цель "+target+(days!==null?" · до экзамена "+days+" дн.":"")+(planDays?" · план на "+planDays+" дн.":""),
+    "IELTS maydoningiz tayyor · maqsad "+target+(days!==null?" · imtihongacha "+days+" kun":"")+(planDays?" · "+planDays+" kunlik reja":"")
+  );
+  modal(title,'<div class="welcome-card"><div class="welcome-hero"><span class="avatar avatar-lg" id="welcomeAvatar">'+avatarInner(p)+'</span><div><span class="eyebrow">ALIOTH · @ALIOTH BY SELVARO</span><h3>'+esc(name||L("Your profile","Ваш профиль","Profilingiz"))+'</h3><p>'+esc(lead)+'</p></div></div>'
+    +'<div class="welcome-stats"><div><span>'+L("TARGET BAND","ЦЕЛЕВОЙ БАНД","MAQSAD BALL")+'</span><b>'+esc(target)+'</b></div><div><span>'+L("STUDY PLAN","УЧЕБНЫЙ ПЛАН","O‘QUV REJA")+'</span><b>'+(planDays||"—")+'</b></div></div>'
+    +'<div class="welcome-actions"><button class="btn btn-primary full-width" data-action="welcome-go" data-page="home">'+L("Continue practice →","Продолжить практику →","Mashqni davom ettirish →")+'</button>'
+    +'<button class="btn btn-outline full-width" data-action="welcome-go" data-page="plan">'+L("Open Study Plan →","Открыть Study Plan →","Study Plan ni ochish →")+'</button>'
+    +(name?'':'<button class="link-button" data-action="welcome-go" data-page="profile">'+L("Set your name →","Указать имя →","Ismingizni kiriting →")+'</button>')+'</div></div>');
+}
 function accountModal(){
   if(server){modal(t('accountV2.connected'),'<p>'+t('accountV2.cloudBody')+' <b>'+esc(account)+'</b>. '+t('accountV2.cloudNote')+'</p><p class="fine-print">'+t('status.savedAt')+': <b>'+esc(savedLabel())+'</b></p><button class="btn btn-outline" data-action="signout">'+t('accountV2.signOut')+'</button>');return;}
   var luAcc=currentLocalUser();
@@ -1438,8 +1526,11 @@ function sectionAudioFiles(s2){
   return out;
 }
 function listenStatus(msg){
-  var el=document.getElementById("listenStatus");
-  if(el)el.textContent=msg;
+  var el=document.getElementById("listenStatus");if(el&&msg)el.textContent=msg;
+  var bar=document.getElementById("lpBar");
+  if(bar&&audioObj&&audioObj.duration)bar.style.width=Math.min(100,Math.round((audioObj.currentTime||0)/audioObj.duration*100))+"%";
+  var main=document.querySelector('[data-action="audio"].lp-main');
+  if(main)main.textContent=(audioPlaying?"⏸ Stop":"▶ Play");
 }
 function playAudio(i){
   var t=cur(),s2=t&&t.sections[i];
@@ -1577,7 +1668,7 @@ async function init(){
   }
   var p=startFresh?"":location.hash.slice(1);
   if(["home","mocks","writing","speaking","plan","vocab","games","tools","results","profile","quiz","pricing","settings"].indexOf(p)>=0)page=p;
-  render();initOAuthButtons();
+  render();initOAuthButtons();welcomeBackModal();
   if(apiBase()!==null){try{var cfg=await serverFetch('/api/config');if(cfg.ok){var cj=await cfg.json();if(cj&&cj.oauth){OAUTH.googleId=cj.oauth.googleId||"";OAUTH.appleId=cj.oauth.appleId||"";initOAuthButtons();}}}catch(e){}}
 }
 init();
