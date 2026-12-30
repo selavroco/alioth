@@ -1669,7 +1669,7 @@ async function init(){
   var p=startFresh?"":location.hash.slice(1);
   if(["home","mocks","writing","speaking","plan","vocab","games","tools","results","profile","quiz","pricing","settings"].indexOf(p)>=0)page=p;
   render();initOAuthButtons();welcomeBackModal();
-  if(apiBase()!==null){try{var cfg=await serverFetch('/api/config');if(cfg.ok){var cj=await cfg.json();if(cj&&cj.oauth){OAUTH.googleId=cj.oauth.googleId||"";OAUTH.appleId=cj.oauth.appleId||"";initOAuthButtons();}}}catch(e){}}
+  if(apiBase()!==null&&(localStorage.getItem('fp.oauthGoogle')||localStorage.getItem('fp.oauthApple'))){try{var cfg=await serverFetch('/api/config');if(cfg.ok){var cj=await cfg.json();if(cj&&cj.oauth){OAUTH.googleId=cj.oauth.googleId||"";OAUTH.appleId=cj.oauth.appleId||"";initOAuthButtons();}}}catch(e){}}
 }
 init();
 })();
