@@ -215,7 +215,7 @@ function nyCountdownText(){
   if(now.getTime()>target.getTime())target=new Date(year+1,11,31,23,59,59);
   var days=Math.max(0,Math.ceil((target.getTime()-now.getTime())/86400000));
   if(days===0)return L("Happy New Year!","С Новым годом!","Yangi yil muborak!");
-  return L("New Year in "+days+" days","До Нового года "+days+" дн.","Yangi yilga "+days+" kun");
+  return L("New Year in "+days+(days===1?" day":" days"),"До Нового года "+days+" дн.","Yangi yilga "+days+" kun");
 }
 function home(){
   if(localStorage.getItem('fp.funnel')!=='v2'){
@@ -1151,50 +1151,38 @@ function profile(){
   var optsLevel=["Beginner","Elementary","Intermediate","Upper Intermediate","Advanced"];
   var optsMin=[20,30,45,60,90,120,150,180];
   var daysLeft=function(){if(!p.date)return null;return Math.max(0,Math.ceil((new Date(p.date+"T00:00:00")-new Date())/86400000));};
-  var weekHours=function(m){return (Number(m||60)*7/60).toFixed(1).replace(/\.0$/,"");};
   var dateHint=function(d){
     if(d===null)return t('profileV2.dateOpt');
     if(d===0)return t('profileV2.dateToday');
     return t('profileV2.dateDays',{n:d});
   };
-  var d0=daysLeft(),h0=weekHours(p.minutes);
+  var d0=daysLeft();
   var targetOpts=optsTarget.map(function(x){return '<option '+(p.target===x?"selected":"")+'>'+x+'</option>';}).join("");
   var levelOpts='<option value="">'+t('profileV2.chooseLevel')+'</option>'+optsLevel.map(function(x){return '<option '+(p.level===x?"selected":"")+'>'+x+'</option>';}).join("");
-  var minOpts=optsMin.map(function(x){return '<option value="'+x+'" '+(Number(p.minutes)===x?"selected":"")+'>'+x+' '+t('common.minutes')+(x===60?" · "+L("1 hour","1 час","1 soat"):x===120?" · "+L("2 hours","2 часа","2 soat"):x===180?" · "+L("3 hours","3 часа","3 soat"):"")+'</option>';}).join("");
+  var minOpts=optsMin.map(function(x){return '<option value="'+x+'" '+(Number(p.minutes)===x?"selected":"")+'>'+fmtMin(x)+'</option>';}).join("");
   app.innerHTML=heading(t('profile.kicker'),t('profile.title'),t('profile.subtitle'))
-  +'<form id="profileForm" class="prof-layout">'
-    +'<section class="prof-main surface">'
-      +'<div class="prof-hero"><span class="avatar avatar-lg" id="profileAvatar">'+avatarInner(p)+'</span>'
-        +'<div class="prof-hero-copy"><b id="profNamePreview">'+esc(p.name||t('chrome.yourProfile'))+(verified?' <span class="verified-tick" title="'+esc(t('chrome.verified'))+'">✓</span>':'')+'</b>'
-        +'<small>'+(verified?L("Account connected · progress synced","Аккаунт подключён · прогресс синхронизируется","Hisob ulangan · natijalar sinxron"):t('status.localChip'))+'</small>'
-        +'<div class="photo-actions"><label class="btn btn-outline btn-sm photo-upload">'+L("Upload photo","Загрузить фото","Rasm yuklash")+'<input id="photoInput" type="file" accept="image/*"></label>'
-        +(p.photo?'<button type="button" class="btn btn-outline btn-sm" data-action="remove-photo">'+L("Remove","Удалить","O‘chirish")+'</button>':'')+'</div></div>'
-      +'<div class="prof-target-chip"><span>'+t('chrome.targetBand').toUpperCase()+'</span><b id="profTargetPreview">'+esc(p.target||"—")+'</b></div></div>'
-    +'<div class="prof-group-title">'+t('profileV2.yourIeltsGoal')+'</div>'
-    +'<div class="form-grid">'
-      +'<label class="prof-field"><span>'+t('profileV2.name')+'</span><input name="name" value="'+esc(p.name)+'" placeholder="'+L("e.g. Ali","например, Али","masalan, Ali")+'"><small>'+t('profileV2.nameHint')+'</small></label>'
-      +'<label class="prof-field"><span>'+t('profileV2.target')+'</span><select name="target">'+targetOpts+'</select><small>'+t('profileV2.targetHint')+'</small></label>'
-      +'<label class="prof-field"><span>'+t('profileV2.level')+'</span><select name="level">'+levelOpts+'</select><small>'+t('profileV2.levelHint')+'</small></label>'
+  +'<form id="profileForm" class="prof-simple surface">'
+    +'<div class="prof-head"><span class="avatar avatar-lg" id="profileAvatar">'+avatarInner(p)+'</span>'
+    +'<div class="prof-head-copy"><b id="profNamePreview">'+esc(p.name||t('chrome.yourProfile'))+(verified?' <span class="verified-tick" title="'+esc(t('chrome.verified'))+'">✓</span>':'')+'</b>'
+    +'<small>'+(verified?L("Account connected · progress synced","Аккаунт подключён · прогресс синхронизируется","Hisob ulangan · natijalar sinxron"):t('status.localChip'))+'</small>'
+    +'<div class="photo-actions"><label class="btn btn-outline btn-sm photo-upload">'+L("Upload photo","Загрузить фото","Rasm yuklash")+'<input id="photoInput" type="file" accept="image/*"></label>'
+    +(p.photo?'<button type="button" class="btn btn-outline btn-sm" data-action="remove-photo">'+L("Remove","Удалить","O‘chirish")+'</button>':'')+'</div></div></div>'
+    +'<p class="prof-summary-line">'+t('profileV2.target')+': <b id="sumTarget">'+esc(p.target||"—")+'</b> · '+t('profileV2.daysLeft')+': <b id="sumDays">'+(d0===null?"—":d0)+'</b> · '+t('profileV2.perWeek')+': <b id="sumHours">'+fmtHours(p.minutes)+'</b> · '+t('profileV2.level')+': <b id="sumLevel">'+esc(p.level||"—")+'</b></p>'
+    +'<div class="form-grid prof-fields">'
+      +'<label class="prof-field"><span>'+t('profileV2.name')+'</span><input name="name" value="'+esc(p.name)+'" placeholder="'+L("e.g. Ali","например, Али","masalan, Ali")+'"></label>'
+      +'<label class="prof-field"><span>'+t('profileV2.target')+'</span><select name="target">'+targetOpts+'</select></label>'
+      +'<label class="prof-field"><span>'+t('profileV2.level')+'</span><select name="level">'+levelOpts+'</select></label>'
       +'<label class="prof-field"><span>'+t('profileV2.examDate')+'</span><input name="date" type="date" value="'+esc(p.date)+'"><small id="profDateHint">'+dateHint(d0)+'</small></label>'
-      +'<label class="prof-field"><span>'+t('profileV2.daily')+'</span><select name="minutes">'+minOpts+'</select><small id="profTimeHint">'+fmtHours(Number(p.minutes||60))+'</small></label>'
+      +'<label class="prof-field"><span>'+t('profileV2.daily')+'</span><select name="minutes">'+minOpts+'</select><small id="profTimeHint">'+fmtHours(p.minutes)+'</small></label>'
     +'</div>'
     +'<div class="prof-actions"><button class="btn btn-primary" type="submit">'+t('profileV2.save')+'</button><span class="prof-save-note">'+t('profileV2.saveNote')+'</span></div>'
     +'<div class="prof-backup"><div><span class="eyebrow">'+t('status.savedAt')+'</span><b id="lastSavedText">'+esc(savedLabel())+'</b><p class="fine-print">'+(server?t('status.cloudNote'):t('status.backupNote'))+'</p></div><div class="ai-key-actions"><button type="button" class="btn btn-outline btn-sm" data-action="export-data">'+t('status.export')+'</button><button type="button" class="btn btn-outline btn-sm" data-action="import-data">'+t('status.import')+'</button><input id="importFile" type="file" accept="application/json,.json" hidden></div></div>'
-    +'</section>'
-    +'<aside class="prof-side">'
-      +'<div class="prof-summary surface"><span class="eyebrow">'+t('profileV2.atAGlance')+'</span><h3>'+t('profileV2.snapshot')+'</h3>'
-      +'<div class="prof-stat"><span>'+t('profileV2.target')+'</span><b id="sumTarget">'+esc(p.target||"—")+'</b></div>'
-      +'<div class="prof-stat"><span>'+t('profileV2.daysLeft')+'</span><b id="sumDays">'+(d0===null?"—":d0)+'</b></div>'
-      +'<div class="prof-stat"><span>'+t('profileV2.perWeek')+'</span><b id="sumHours">'+h0+' '+t('common.minutes').slice(0,1)+'</b></div>'
-      +'<div class="prof-stat"><span>'+t('profileV2.level')+'</span><b id="sumLevel">'+esc(p.level||"—")+'</b></div>'
-      +'<p class="prof-note">'+t('profileV2.snapshotNote')+'</p></div>'
-      +'<div class="prof-account surface"><span class="eyebrow">'+t('profileV2.account')+'</span><p>'+(server?t('status.cloudNote'):t('accountV2.localBody'))+'</p></div>'
-    +'</aside></form>';
+  +'</form>';
   var f=document.getElementById("profileForm");
   function refresh(){
     var nm=(f.elements.name.value||"").trim(),tg=f.elements.target.value,mn=Number(f.elements.minutes.value)||60,lv=f.elements.level.value,dt=f.elements.date.value;
-    var d=dt?Math.max(0,Math.ceil((new Date(dt+"T00:00:00")-new Date())/86400000)):null,h=weekHours(mn);
-    document.getElementById("profTargetPreview").textContent=tg;document.getElementById("sumTarget").textContent=tg;
+    var d=dt?Math.max(0,Math.ceil((new Date(dt+"T00:00:00")-new Date())/86400000)):null;
+    document.getElementById("sumTarget").textContent=tg;
     document.getElementById("sumDays").textContent=d===null?"—":d;
     document.getElementById("sumHours").textContent=fmtHours(mn);
     document.getElementById("sumLevel").textContent=lv||"—";
@@ -1205,26 +1193,34 @@ function profile(){
   f.addEventListener("input",refresh);f.addEventListener("change",refresh);
 }
 function settings(){
+  var st=S.settings||{};
+  var langBtn=function(v,label){return '<button class="set-seg '+(CURRENT_LANG===v?'active':'')+'" data-action="lang" data-value="'+v+'">'+label+'</button>';};
+  var themeBtn=function(v,label){return '<button class="set-seg '+(st.theme===v?'active':'')+'" data-action="theme" data-value="'+v+'">'+label+'</button>';};
   app.innerHTML=heading(t('settings.kicker'),t('settings.title'),t('settings.subtitle'))
-  +'<section class="settings-card surface"><h2>'+t('settingsV2.accountsServer')+'</h2><p>'+t('settingsV2.accountsText')+'</p>'
-  +'<label class="ai-key-label">'+t('settingsV2.serverUrl')+'<input id="apiBaseInput" type="url" autocomplete="off" placeholder="https://fluentpath-api.onrender.com" value="'+esc(localStorage.getItem('fp.apiBase')||"")+'"></label>'
-  +'<div class="ai-key-actions"><button class="btn btn-primary btn-sm" data-action="save-api-base">'+t('settingsV2.saveUrl')+'</button><button class="btn btn-outline btn-sm" data-action="clear-api-base">'+t('settingsV2.useLocal')+'</button></div>'
-  +'<p class="fine-print" id="apiBaseStatus">'+(apiBase()?t('settingsV2.usingApi')+': '+esc(apiBase()):t('settingsV2.usingLocal'))+'</p></section>'
-  +'<section class="settings-card surface"><h2>'+t('oauth.setupTitle')+'</h2><p>'+t('oauth.setupText')+'</p>'
-  +'<label class="ai-key-label">'+t('oauth.googleId')+'<input id="oauthGoogleId" type="text" autocomplete="off" placeholder="123456-xxxx.apps.googleusercontent.com" value="'+esc(oauthIds().google||"")+'"></label>'
-  +'<label class="ai-key-label">'+t('oauth.appleId')+'<input id="oauthAppleId" type="text" autocomplete="off" placeholder="co.selvaro.alioth.web" value="'+esc(oauthIds().apple||"")+'"></label>'
-  +'<div class="ai-key-actions"><button class="btn btn-primary btn-sm" data-action="save-oauth">'+t('oauth.save')+'</button><button class="btn btn-outline btn-sm" data-action="clear-oauth">'+t('oauth.clear')+'</button></div>'
-  +'<p class="fine-print">'+t('oauth.hint')+'</p></section>'
-  +'<section class="settings-card surface"><h2>'+t('settingsV2.yourData')+'</h2>'
-  +'<div class="data-status"><span class="data-chip '+(server?'data-chip-cloud':'data-chip-local')+'">'+(server?t('status.cloudChip'):currentLocalUser()?t('status.localAccChip'):t('status.localChip'))+'</span>'
-  +'<small>'+t('status.savedAt')+': <b id="lastSavedText">'+esc(savedLabel())+'</b></small></div>'
-  +'<p class="fine-print">'+(server?t('status.cloudNote'):t('status.backupNote'))+'</p>'
-  +'<div class="ai-key-actions"><button class="btn btn-outline btn-sm" data-action="export-data">'+t('status.export')+'</button><button class="btn btn-outline btn-sm" data-action="import-data">'+t('status.import')+'</button><input id="importFile" type="file" accept="application/json,.json" hidden></div></section>'
-  +'<section class="settings-card surface"><h2>'+t('settingsV2.colourTheme')+'</h2><button class="btn btn-outline" data-action="theme" data-value="light">'+t('settingsV2.light')+'</button> <button class="btn btn-outline" data-action="theme" data-value="dark">'+t('settingsV2.dark')+'</button></section>'
-  +'<section class="settings-card surface"><h2>'+t('settingsV2.accent')+'</h2><div class="accent-row"><button class="accent-swatch" data-action="accent" data-value="coral" title="Coral"><i style="background:#ff4d4d"></i><span>Coral</span></button><button class="accent-swatch" data-action="accent" data-value="violet" title="Violet"><i style="background:#7c3aed"></i><span>Violet</span></button><button class="accent-swatch" data-action="accent" data-value="ocean" title="Ocean"><i style="background:#2563eb"></i><span>Ocean</span></button><button class="accent-swatch" data-action="accent" data-value="teal" title="Teal"><i style="background:#0d9488"></i><span>Teal</span></button><button class="accent-swatch" data-action="accent" data-value="amber" title="Amber"><i style="background:#d97706"></i><span>Amber</span></button><button class="accent-swatch" data-action="accent" data-value="pink" title="Pink"><i style="background:#db2777"></i><span>Pink</span></button></div></section>'
-  +'<section class="settings-card surface"><h2>'+t('settingsV2.language')+'</h2><button class="btn btn-outline" data-action="lang" data-value="en">English</button> <button class="btn btn-outline" data-action="lang" data-value="ru">Русский</button> <button class="btn btn-outline" data-action="lang" data-value="uz">O‘zbek</button></section>'
-  +'<section class="settings-card surface"><h2>'+t('settingsV2.aiScoring')+'</h2><p>'+(ai?t('settingsV2.aiConfigured'):t('settingsV2.aiText'))+'</p><label class="ai-key-label">'+t('settingsV2.apiKey')+'<input id="aiKeyInput" type="password" autocomplete="off" placeholder="sk-..."></label><div class="ai-key-actions"><button class="btn btn-primary btn-sm" data-action="save-ai-key">'+t('settingsV2.saveKey')+'</button><button class="btn btn-outline btn-sm" data-action="clear-ai-key">'+t('settingsV2.removeKey')+'</button></div></section>'
-  +'<section class="settings-card surface"><h2>'+t('settingsV2.clearData')+'</h2><button class="btn btn-danger" data-action="clear-data">'+t('settingsV2.clearBtn')+'</button></section>';
+  +'<section class="set-card surface">'
+    +'<div class="set-row"><div class="set-label"><b>'+t('settingsV2.language')+'</b><small>'+L("Interface language","Язык интерфейса","Interfeys tili")+'</small></div><div class="set-segs">'+langBtn('en','English')+langBtn('ru','Русский')+langBtn('uz','O‘zbek')+'</div></div>'
+    +'<div class="set-row"><div class="set-label"><b>'+t('settingsV2.colourTheme')+'</b><small>'+L("Light is calm in the day, dark at night.","Светлая — днём, тёмная — вечером.","Kunduzi yorug‘, kechasi to‘q.")+'</small></div><div class="set-segs">'+themeBtn('light',t('settingsV2.light'))+themeBtn('dark',t('settingsV2.dark'))+'</div></div>'
+    +'<div class="set-row"><div class="set-label"><b>'+t('settingsV2.accent')+'</b></div><div class="accent-row set-swatches">'
+      +["coral","violet","ocean","teal","amber","pink"].map(function(k){return '<button class="accent-swatch '+(st.accent===k?'active':'')+'" data-action="accent" data-value="'+k+'" title="'+k+'"><i style="background:'+({coral:"#ff4d4d",violet:"#7c3aed",ocean:"#2563eb",teal:"#0d9488",amber:"#d97706",pink:"#db2777"}[k])+'"></i></button>';}).join("")
+    +'</div></div>'
+    +'<div class="set-row set-progress"><div class="set-label"><b>'+t('settingsV2.yourData')+'</b><small>'+(server?t('status.cloudNote'):t('status.backupNote'))+'</small></div>'
+    +'<div class="set-progress-line"><span class="data-chip '+(server?'data-chip-cloud':'data-chip-local')+'">'+(server?t('status.cloudChip'):currentLocalUser()?t('status.localAccChip'):t('status.localChip'))+'</span><small>'+t('status.savedAt')+': <b id="lastSavedText">'+esc(savedLabel())+'</b></small></div>'
+    +'<div class="set-actions"><button class="btn btn-outline btn-sm" data-action="export-data">'+t('status.export')+'</button><button class="btn btn-outline btn-sm" data-action="import-data">'+t('status.import')+'</button><input id="importFile" type="file" accept="application/json,.json" hidden></div></div>'
+    +'<details class="set-more"><summary>'+t('oauth.setupTitle')+'</summary><p class="set-more-text">'+t('oauth.setupText')+'</p>'
+    +'<label class="set-field"><span>'+t('oauth.googleId')+'</span><input id="oauthGoogleId" type="text" autocomplete="off" placeholder="123456-xxxx.apps.googleusercontent.com" value="'+esc(oauthIds().google||"")+'"></label>'
+    +'<label class="set-field"><span>'+t('oauth.appleId')+'</span><input id="oauthAppleId" type="text" autocomplete="off" placeholder="co.selvaro.alioth.web" value="'+esc(oauthIds().apple||"")+'"></label>'
+    +'<div class="set-actions"><button class="btn btn-primary btn-sm" data-action="save-oauth">'+t('oauth.save')+'</button><button class="btn btn-outline btn-sm" data-action="clear-oauth">'+t('oauth.clear')+'</button></div>'
+    +'<p class="fine-print">'+t('oauth.hint')+'</p></details>'
+    +'<details class="set-more"><summary>'+L("Advanced","Дополнительно","Qo‘shimcha")+'</summary>'
+    +'<p class="set-more-text">'+t('settingsV2.accountsText')+'</p>'
+    +'<label class="set-field"><span>'+t('settingsV2.serverUrl')+'</span><input id="apiBaseInput" type="url" autocomplete="off" placeholder="https://your-api.example.com" value="'+esc(localStorage.getItem('fp.apiBase')||"")+'"></label>'
+    +'<div class="set-actions"><button class="btn btn-primary btn-sm" data-action="save-api-base">'+t('settingsV2.saveUrl')+'</button><button class="btn btn-outline btn-sm" data-action="clear-api-base">'+t('settingsV2.useLocal')+'</button></div>'
+    +'<p class="fine-print" id="apiBaseStatus">'+(apiBase()?t('settingsV2.usingApi')+': '+esc(apiBase()):t('settingsV2.usingLocal'))+'</p>'
+    +'<p class="set-more-text">'+t('settingsV2.aiText')+'</p>'
+    +'<label class="set-field"><span>'+t('settingsV2.apiKey')+'</span><input id="aiKeyInput" type="password" autocomplete="off" placeholder="sk-..."></label>'
+    +'<div class="set-actions"><button class="btn btn-primary btn-sm" data-action="save-ai-key">'+t('settingsV2.saveKey')+'</button><button class="btn btn-outline btn-sm" data-action="clear-ai-key">'+t('settingsV2.removeKey')+'</button></div></details>'
+    +'<div class="set-row set-danger"><div class="set-label"><b>'+t('settingsV2.clearData')+'</b><small>'+L("Export a backup first — this cannot be undone.","Сначала экспортируйте копию — действие нельзя отменить.","Avval zaxira oling — qaytarib bo‘lmaydi.")+'</small></div><button class="btn btn-outline btn-sm set-clear-btn" data-action="clear-data">'+t('settingsV2.clearBtn')+'</button></div>'
+  +'</section>';
 }
 var ACCENTS={coral:{a:"#ff4d4d",s:"#ffe6e6",p:"#a855f7"},violet:{a:"#7c3aed",s:"#ede9fe",p:"#ff4d4d"},ocean:{a:"#2563eb",s:"#dbeafe",p:"#06b6d4"},teal:{a:"#0d9488",s:"#ccfbf1",p:"#4f46e5"},amber:{a:"#d97706",s:"#fef3c7",p:"#e11d48"},pink:{a:"#db2777",s:"#fce7f3",p:"#8b5cf6"}};
 function applyAccent(){
