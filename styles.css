@@ -2373,3 +2373,32 @@ body.focus-mode .view{padding:10px 14px 70px!important;max-width:none!important}
   .topbar{padding:0 12px!important}
   .sheet-foot{position:sticky;bottom:0;background:var(--surface);border-top:1px solid var(--border);padding:10px 12px;z-index:6}
 }
+
+/* Listening paper sheet (real IELTS question paper) */
+.paper-sheet.pq-sheet{background:#fff!important;color:#111!important;border:1px solid #111!important;border-radius:0!important;padding:30px 34px;font-family:Arial,Helvetica,sans-serif!important;box-shadow:none!important}
+.pq-sec{font-weight:900;font-size:13px;letter-spacing:.6px}
+.pq-range{font-size:14px;margin-top:2px}
+.pq-title{border:1.5px solid #111;text-align:center;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:10px;margin:16px 0 22px;font-size:15px}
+.pq-group{margin-bottom:26px}
+.pq-instr{font-style:italic;font-size:14px;margin:0 0 14px;color:#111}
+.pq-row{display:flex;gap:14px;align-items:baseline;margin:9px 0;font-size:15px;line-height:1.5}
+.pq-num{font-weight:800;width:26px;flex:none;color:#111}
+.pq-label{font-weight:700;min-width:0}
+.pq-text{color:#111}
+.pq-blank{border:0!important;border-bottom:1.5px dotted #111!important;background:transparent!important;color:#111!important;min-width:130px;font-size:15px;padding:2px 4px;border-radius:0!important}
+.pq-select{border:0!important;border-bottom:1.5px dotted #111!important;background:transparent!important;color:#111!important;font-size:15px;min-width:140px;padding:2px;border-radius:0!important}
+.pq-dots{margin-left:auto;flex:none}
+.pq-optbox{border:1.5px solid #111;padding:10px 16px;max-width:360px;margin:8px 0 16px 40px}
+.pq-optbox>div{display:flex;gap:16px;padding:2px 0;font-size:14px}
+.pq-optbox b{width:18px}
+.pq-mcq{margin:14px 0}
+.pq-qline{font-weight:400}
+.pq-opts{margin-left:40px}
+.pq-opt{display:flex;gap:12px;align-items:baseline;text-align:left;background:none;border:0;font-size:15px;padding:7px 8px;width:100%;cursor:pointer;color:#111;border-radius:0}
+.pq-opt .pq-letter{font-weight:800;width:22px;flex:none}
+.pq-opt.chosen{background:#111!important;color:#fff!important}
+.pq-opt i{margin-left:auto;font-style:normal}
+body.theme-dark .paper-sheet.pq-sheet{background:#fff!important;color:#111!important}
+@media(max-width:640px){.paper-sheet.pq-sheet{padding:20px 16px}.pq-opts{margin-left:8px}.pq-optbox{margin-left:0}.pq-blank{min-width:100px}}
+body.in-exam .pq-sheet .pq-blank{display:inline-block!important;width:150px;min-width:90px;min-height:0!important;height:auto!important;margin:0 2px;vertical-align:baseline}
+body.in-exam .pq-sheet .pq-select{display:inline-block!important;width:auto;min-width:130px;vertical-align:baseline}

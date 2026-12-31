@@ -396,6 +396,77 @@ function audioSkip(delta){
   var idx=Math.max(0,Math.min(audioFiles.length-1,audioIdx+(delta>0?0:-2)));
   if(idx!==audioIdx-1){audioIdx=idx;playAudio(run.sec);}
 }
+function paperListeningHTML(secQs,start,secObj){
+  var groups=[];
+  secQs.forEach(function(q,k){
+    var gn=start+k,type=q.type||'mcq';
+    var last=groups[groups.length-1];
+    if(!last||last.type!==type){groups.push({type:type,q0:gn,q1:gn,items:[]});last=groups[groups.length-1];}
+    last.q1=gn;last.items.push({q:q,gn:gn});
+  });
+  function fillRow(it){
+    var q=it.q,parts=String(q.q||'').split(/_{3,}/);
+    var label='',text='';
+    if(parts.length>1&&parts[0].indexOf(':')>=0&&parts[0].trim().length<42){label=parts[0].trim();text=parts.slice(1).join('');}
+    else text=String(q.q||'');
+    var segs=text.split(/_{3,}/).map(esc);
+    var blank='<input class="fill-answer pq-blank" data-q="'+it.gn+'" type="text" autocomplete="off" value="'+esc(run.answers[it.gn]==null?"":run.answers[it.gn])+'">';
+    var body=label?('<span class="pq-label">'+esc(label)+'</span><span class="pq-text">'+blank+esc(text.trim())+'</span>')
+      :('<span class="pq-text">'+segs.join(blank)+'</span>');
+    return '<div class="pq-row"><span class="pq-num">'+(it.gn+1)+'</span>'+body+'</div>';
+  }
+  function wordbankRow(it){
+    var q=it.q,segs=String(q.q||'').split(/_{3,}/).map(esc);
+    var sel='<select class="pq-select" data-q="'+it.gn+'"><option value="">···</option>'+(q.options||[]).map(function(o,j){return '<option value="'+j+'" '+(run.answers[it.gn]===j?'selected':'')+'>'+esc(o)+'</option>';}).join('')+'</select>';
+    return '<div class="pq-row"><span class="pq-num">'+(it.gn+1)+'</span><span class="pq-text">'+segs.join(sel)+'</span></div>';
+  }
+  function mcqBlock(it){
+    var q=it.q;
+    var opts=(q.options||[]).map(function(o,j){
+      return '<button class="pq-opt '+(run.answers[it.gn]===j?'chosen':'')+'" data-action="answer" data-q="'+it.gn+'" data-index="'+j+'"><span class="pq-letter">'+String.fromCharCode(65+j)+'</span><span>'+esc(o)+'</span></button>';
+    }).join('');
+    return '<div class="pq-mcq"><div class="pq-row pq-qline"><span class="pq-num">'+(it.gn+1)+'</span><span class="pq-text">'+esc(q.q)+'</span></div><div class="pq-opts">'+opts+'</div></div>';
+  }
+  function matchingBlock(g){
+    var box='<div class="pq-optbox">'+(g.items[0].q.options||[]).map(function(o,j){return '<div><b>'+String.fromCharCode(65+j)+'</b><span>'+esc(o)+'</span></div>';}).join('')+'</div>';
+    var rows=g.items.map(function(it){
+      var sel='<select class="pq-select pq-match-select" data-q="'+it.gn+'"><option value="">···</option>'+(it.q.options||[]).map(function(o,j){return '<option value="'+j+'" '+(run.answers[it.gn]===j?'selected':'')+'>'+String.fromCharCode(65+j)+' — '+esc(o)+'</option>';}).join('')+'</select>';
+      return '<div class="pq-row"><span class="pq-num">'+(it.gn+1)+'</span><span class="pq-text">'+esc(it.q.q)+'</span><span class="pq-dots">'+sel+'</span></div>';
+    }).join('');
+    return box+rows;
+  }
+  function multiBlock(it){
+    var q=it.q,cur=Array.isArray(run.answers[it.gn])?run.answers[it.gn]:[];
+    var opts=(q.options||[]).map(function(o,j){
+      var on=cur.indexOf(j)>=0;
+      return '<button class="pq-opt '+(on?'chosen':'')+'" data-action="multi-answer" data-q="'+it.gn+'" data-index="'+j+'"><span class="pq-letter">'+String.fromCharCode(65+j)+'</span><span>'+esc(o)+'</span><i>'+(on?'✓':'')+'</i></button>';
+    }).join('');
+    return '<div class="pq-mcq"><div class="pq-row pq-qline"><span class="pq-num">'+(it.gn+1)+'</span><span class="pq-text">'+esc(q.q)+'</span></div><div class="pq-opts">'+opts+'</div></div>';
+  }
+  var instrFor=function(g){
+    var first=g.items[0].q;
+    if(first.instruction)return first.instruction;
+    if(g.type==='fill')return 'Complete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.';
+    if(g.type==='wordbank')return 'Choose the correct word from the box for each answer.';
+    if(g.type==='mcq')return 'Choose the correct letter, A, B or C.';
+    if(g.type==='multi')return 'Choose TWO answers.';
+    if(g.type==='matching')return 'Write the correct letter next to each question.';
+    return '';
+  };
+  var html='<div class="paper-sheet pq-sheet"><div class="pq-sec">SECTION '+(run.sec+1)+'</div><div class="pq-range">Questions '+(groups[0].q0+1)+'\u2013'+(groups[groups.length-1].q1+1)+'</div>';
+  html+='<div class="pq-title">'+esc((secObj.title||'').replace(/^.*?· /,'').toUpperCase())+'</div>';
+  groups.forEach(function(g){
+    html+='<div class="pq-group"><p class="pq-instr">'+esc(instrFor(g))+'</p>';
+    if(g.type==='fill')html+=g.items.map(fillRow).join('');
+    else if(g.type==='wordbank')html+=g.items.map(wordbankRow).join('');
+    else if(g.type==='mcq')html+=g.items.map(mcqBlock).join('');
+    else if(g.type==='multi')html+=g.items.map(multiBlock).join('');
+    else if(g.type==='matching')html+=matchingBlock(g);
+    else html+=g.items.map(mcqBlock).join('');
+    html+='</div>';
+  });
+  return html+'</div>';
+}
 function exam(){
   var t=cur(); if(!t)return;
   var sections=t.skill==="Reading"?t.passages:t.sections;
@@ -418,14 +489,14 @@ function exam(){
     source='<aside class="sheet-passage listening-panel"><div class="lp-head"><span class="eyebrow">'+partLabel+' · '+rangeLabel+'</span><h2>'+esc(secObj.title.replace(/^.*?· /,""))+'</h2><small>'+(secObj.voice2?L("Two speakers · conversation","Два голоса · диалог"):L("One speaker · monologue","Один голос · монолог"))+'</small></div>'
       +'<div class="listen-player"><div class="lp-row"><button class="lp-btn" data-action="audio-prev" disabled title="Exam mode · seeking disabled">↺ 10s</button><button class="lp-btn lp-main" data-action="audio" data-section="'+s+'">▶ Play</button><button class="lp-btn" data-action="audio-next" disabled title="Exam mode · seeking disabled">10s ↻</button></div><div class="lp-track"><i id="lpBar" style="width:0%"></i></div><div class="listen-status" id="listenStatus" aria-live="polite">'+tr('hub.examMode')+'</div><div id="listenIntroBox"></div></div></aside>';
   }
-  var cards=secQs.map(function(q,k){
+  var cards=t.skill==="Listening"?paperListeningHTML(secQs,start,t.sections[s]):secQs.map(function(q,k){
     var gn=start+k;
     return '<article class="sheet-q" id="q-'+gn+'"><div class="question-card-top"><span class="question-number">Q'+String(gn+1).padStart(2,"0")+'</span><span class="question-kind">'+esc(q.kind||"Choose one answer")+'</span></div><h3>'+esc(q.q)+'</h3>'+(q.instruction?'<p class="q-instruction">'+esc(q.instruction)+'</p>':"")+questionControls(q,run.answers[gn],gn)+'</article>';
   }).join("");
   var prevBtn=s>0?'<button class="btn btn-outline" data-action="jump-section" data-section="'+(s-1)+'">\u2190 Previous part</button>':"";
   var nextBtn=s<sections.length-1?'<button class="btn btn-primary" data-action="jump-section" data-section="'+(s+1)+'">Next part \u2192</button>':'<button class="btn btn-primary" data-action="submit">Finish mock \u2192</button>';
-  var sheetToggle=(t.skill==="Reading"||t.skill==="Listening")?'<div class="sheet-toggle"><button class="'+(examSheet==="questions"?"active":"")+'" data-action="sheet-view" data-value="questions">Question sheet</button><button class="'+(examSheet==="answers"?"active":"")+'" data-action="sheet-view" data-value="answers">Answer sheet</button></div>':"";
-  var bodyHtml=examSheet==="answers"&&(t.skill==="Reading"||t.skill==="Listening")?answerSheetHTML(t):'<div class="sheet-layout">'+source+'<section class="sheet-qs">'+cards+'</section></div>';
+  var sheetToggle=(t.skill==="Reading")?'<div class="sheet-toggle"><button class="'+(examSheet==="questions"?"active":"")+'" data-action="sheet-view" data-value="questions">Question sheet</button><button class="'+(examSheet==="answers"?"active":"")+'" data-action="sheet-view" data-value="answers">Answer sheet</button></div>':"";
+  var bodyHtml=examSheet==="answers"&&t.skill==="Reading"?answerSheetHTML(t):'<div class="sheet-layout">'+source+'<section class="sheet-qs">'+cards+'</section></div>';
   app.innerHTML='<div class="exam-top"><button class="back-link" data-action="leave">\u2190 Back</button><div class="exam-name"><span class="skill-chip">'+t.skill.toUpperCase()+'</span><b>'+esc(t.title)+'</b></div>'+sheetToggle+'<button class="focus-btn" data-action="focus-mode" title="Focus">⛶ '+L('Focus','Фокус','Fokus')+'</button><div class="exam-clock"><span>TIME LEFT</span><b id="examClock">'+clock(run.left)+'</b></div></div><div class="exam-progress"><span style="width:'+done/40*100+'%"></span></div><div class="sheet-head"><div><span class="eyebrow">'+partLabel+'</span><h1>'+partTitle+'</h1><p>'+rangeLabel+' \u00b7 '+count+' questions \u00b7 '+done+' / 40 answered</p></div><div class="part-nav">'+navBtns+'</div></div>'+bodyHtml+'<div class="sheet-foot"><div class="sheet-foot-nav">'+prevBtn+nextBtn+'</div><div class="mini-map"><span class="mini-map-label">Jump to question</span><div class="mini-map-dots">'+dots+'</div></div></div>';
   if(t.skill==="Listening"&&listenPrep.active)renderListenIntro(run.sec,listenPrep.left);
 
@@ -1381,7 +1452,7 @@ document.addEventListener("input",function(e){
     },220);
   }
 });
-document.addEventListener("change",function(e){if(e.target.id==="essay"){clearTimeout(essaySaveT);save();}if(e.target.id==="topicSelect"){ci=Number(e.target.value);speaking();}if(e.target.id==="photoInput"&&e.target.files&&e.target.files[0])readPhotoFile(e.target.files[0]);if(e.target.id==="importFile"&&e.target.files&&e.target.files[0])importBackup(e.target.files[0]);});
+document.addEventListener("change",function(e){if(e.target.classList&&e.target.classList.contains("pq-select")&&run){var qn=Number(e.target.dataset.q);run.answers[qn]=Number(e.target.value);saveMockDraft();return;} if(e.target.id==="essay"){clearTimeout(essaySaveT);save();}if(e.target.id==="topicSelect"){ci=Number(e.target.value);speaking();}if(e.target.id==="photoInput"&&e.target.files&&e.target.files[0])readPhotoFile(e.target.files[0]);if(e.target.id==="importFile"&&e.target.files&&e.target.files[0])importBackup(e.target.files[0]);});
 document.addEventListener("submit",function(e){
   if(e.target.id==="profileForm"){e.preventDefault();var f=new FormData(e.target);S.profile={name:String(f.get("name")||"").trim(),target:f.get("target"),level:f.get("level"),date:f.get("date"),minutes:Number(f.get("minutes")),photo:(pendingPhoto!==null?pendingPhoto:(((S.profile||{}).photo)||""))};if(currentLocalUser())updateLocalUser({photo:S.profile.photo,name:S.profile.name});pendingPhoto=null;save();toast("Profile saved.");nav("home");}
   if(e.target.id==="accountForm"){e.preventDefault();saveAccount(e.target);}
