@@ -2221,3 +2221,31 @@ body.in-exam .view{padding:0!important;max-width:none}
 .welcome-stats span{display:block;font-size:9.5px;letter-spacing:1.2px;font-weight:800;color:var(--muted)}
 .welcome-stats b{font-size:22px;color:var(--accent)}
 .welcome-actions{display:flex;flex-direction:column;gap:8px}
+
+.topbar{gap:16px}
+.topbar-left,.topbar-right{min-width:0}
+.topbar-left{flex:1;overflow:hidden}
+.breadcrumb{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}
+.today-date{white-space:nowrap}
+.sync-button,.top-profile{flex:none}
+.main-area,.view,.skill-hub-grid,.mock-card-grid,.prompt-grid,.writing-workspace,.speaking-layout,.prof-layout,.home-bottom-grid,.result-page,.score-skill-grid,.history-panel,.cert-card{min-width:0;max-width:100%;box-sizing:border-box}
+.mock-card,.prof-main,.prof-side,.history-panel,.cert-card,.result-page{overflow:hidden}
+.error-boundary{max-width:600px;margin:40px auto;padding:28px;text-align:center}
+.error-boundary h2{font-size:22px;color:var(--ink);margin:8px 0}
+.error-boundary p{font-size:13px;color:var(--muted)}
+@media(max-width:900px){.today-date{display:none}.topbar{padding:0 14px;gap:8px}}
+@media(max-width:390px){.top-profile span:last-child{display:none}.sync-button{font-size:11px;padding:7px 9px}}
+
+.lp-btn[disabled]{opacity:.45;cursor:not-allowed}
+.vocab-ratings{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:8px 0}
+.srs-btn{border:1px solid var(--border);border-radius:8px;padding:8px 4px;font-size:11.5px;font-weight:800;cursor:pointer;background:var(--surface-soft);color:var(--ink)}
+.srs-again{border-color:#f87171;color:#dc2626}.srs-hard{border-color:#fbbf24;color:#b45309}.srs-good{border-color:#34d399;color:#059669}.srs-easy{border-color:#60a5fa;color:#2563eb}
+.review-audio-row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.review-audio-row h3{margin:6px 0}
+.plan-days{display:flex;flex-direction:column;gap:8px}
+.plan-day{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:10px 12px;border:1px solid var(--border);border-radius:10px;background:var(--surface-soft)}
+.plan-day>div:first-child{flex:1;min-width:120px}.plan-day>div:nth-child(2){flex:2;min-width:160px}
+.plan-block{display:inline-block;margin:2px 4px 2px 0;padding:3px 7px;border-radius:6px;background:var(--accent-soft);font-size:11px;color:var(--ink)}
+
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--accent)!important;outline-offset:2px!important}
+@media print{.sidebar,.topbar,.mobile-nav,.app-footer,.cert-actions,.btn,.honesty-line{display:none!important}.main-area{margin:0!important}.cert-card{box-shadow:none!important;break-inside:avoid}}
