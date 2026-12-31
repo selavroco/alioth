@@ -2302,3 +2302,74 @@ input,select,textarea{line-height:1.45}
 .sidebar-bottom .profile-copy{text-align:left;flex:1;min-width:0}
 .home-hero{background:linear-gradient(135deg,#fdf8f3,#f6f3fb)!important}
 body.theme-dark .home-hero{background:linear-gradient(135deg,#1a2440,#221b3a)!important}
+
+/* ===== MVP pass: real paper exam sheets (B&W) ===== */
+body.in-exam{background:#e9e7e2!important}
+body.in-exam .sheet-passage,body.in-exam .sheet-q,body.in-exam .answer-sheet.paper{background:#fff!important;color:#111!important;border:1px solid #d8d5cf!important;border-radius:2px!important;box-shadow:0 2px 14px rgba(0,0,0,.06)!important}
+body.in-exam .sheet-head{background:#fff!important;border-bottom:2px solid #111!important}
+body.in-exam .sheet-head h1,body.in-exam .sheet-passage h2,body.in-exam .sheet-q h3,body.in-exam .passage-head h2{color:#111!important}
+body.in-exam .sheet-passage .passage-body{font-family:Georgia,'Times New Roman',serif;font-size:16.5px;line-height:1.75;color:#111!important}
+body.in-exam .sheet-q{padding:18px 20px}
+body.in-exam .question-number{background:#111!important;color:#fff!important;border-radius:50%;width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;font-size:12px}
+body.in-exam .question-kind{color:#555!important;text-transform:uppercase;letter-spacing:1px;font-size:10px}
+body.in-exam .q-instruction{font-style:italic;color:#333!important;font-size:13px}
+body.in-exam .answer-option{background:#fff!important;border:1px solid #111!important;color:#111!important;border-radius:2px!important}
+body.in-exam .answer-option.chosen{background:#111!important;color:#fff!important}
+body.in-exam .answer-option .option-letter{background:transparent!important;border:1px solid currentColor!important;color:inherit!important}
+body.in-exam .fill-answer{background:#fff!important;border:1px solid #111!important;color:#111!important;border-radius:0!important;border-bottom:2px solid #111!important}
+body.in-exam .listen-player{background:#fff!important;border:1px solid #111!important;border-radius:2px!important}
+body.in-exam .lp-btn{border:1px solid #111!important;background:#fff!important;color:#111!important;border-radius:2px!important}
+body.in-exam .lp-main{background:#111!important;color:#fff!important}
+body.in-exam .lp-track{background:#ddd!important}.lp-track i{background:#111!important}
+body.in-exam .skill-chip{background:#111!important;color:#fff!important;border-radius:2px!important}
+body.in-exam .part-nav-btn{background:#fff!important;border:1px solid #999!important;color:#111!important}
+body.in-exam .part-nav-btn.selected{background:#111!important;color:#fff!important}
+body.in-exam .question-dot{background:#fff!important;border:1px solid #999!important;color:#111!important}
+body.in-exam .question-dot.answered{background:#111!important;color:#fff!important}
+body.in-exam .answer-sheet.paper .as-row input{background:#fff!important;border:1px solid #111!important;color:#111!important;border-radius:0!important}
+body.in-exam .as-row.as-current{background:#f1efe9!important}
+body.in-exam .exam-top{background:#fff!important;border-bottom:2px solid #111!important}
+.focus-btn{border:1px solid var(--border);background:var(--surface);color:var(--ink);border-radius:10px;padding:8px 12px;font-size:12px;font-weight:800;cursor:pointer;min-height:38px}
+body.focus-mode .sidebar,body.focus-mode .topbar,body.focus-mode .mobile-nav,body.focus-mode .app-footer{display:none!important}
+body.focus-mode .main-area,body.focus-mode .sidebar-collapsed .main-area{margin-left:0!important}
+body.focus-mode .view{padding:10px 14px 70px!important;max-width:none!important}
+/* ===== Hero: 3-second hook ===== */
+.home-hero{padding:52px 44px!important;min-height:420px}
+.focus-copy h1{font-size:clamp(38px,5.2vw,62px)!important;line-height:1.06!important;letter-spacing:-.03em}
+.focus-copy h1 em{background:linear-gradient(90deg,#7c3aed,#ff4d4d);-webkit-background-clip:text;background-clip:text;color:transparent;font-style:normal}
+.focus-copy>p{font-size:18px;line-height:1.6;max-width:560px}
+.hero-trust{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:18px;font-size:12px;font-weight:700;color:var(--muted)}
+.hero-trust i{width:4px;height:4px;border-radius:50%;background:var(--muted);opacity:.5}
+.focus-actions .btn-primary{min-width:240px;min-height:54px;font-size:16px;border-radius:14px}
+/* ===== Settings rows (human) ===== */
+.set-toggle{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--border);background:var(--surface-soft);color:var(--ink);border-radius:30px;padding:6px 14px 6px 7px;font-size:12px;font-weight:800;cursor:pointer;min-height:40px}
+.set-toggle i{width:34px;height:20px;border-radius:20px;background:#cbd5e1;position:relative;transition:background .2s;flex:none}
+.set-toggle i::after{content:"";position:absolute;top:3px;left:3px;width:14px;height:14px;border-radius:50%;background:#fff;transition:left .2s}
+.set-toggle.on i{background:#16a34a}.set-toggle.on i::after{left:17px}
+/* ===== Mobile overhaul ===== */
+@media(max-width:640px){
+  .view{padding:20px 14px 100px!important}
+  .home-hero{padding:26px 18px!important;min-height:0}
+  .focus-copy h1{font-size:34px!important}
+  .focus-copy>p{font-size:16px}
+  .focus-score-orb{margin-top:18px;width:100%!important}
+  .focus-actions .btn-primary{width:100%;min-width:0}
+  .dashboard-meta{flex-direction:column;align-items:flex-start;gap:10px}
+  .skill-tile,.mock-card,.prompt-card,.tool-card,.game-card{padding:18px}
+  .skill-deck-grid,.mock-card-grid,.prompt-grid,.games-grid,.tools-grid{grid-template-columns:1fr!important}
+  .skill-hub-grid{grid-template-columns:1fr!important}
+  .sheet-layout{padding:12px}
+  .sheet-head{padding:12px 14px}
+  .exam-top{padding:10px 12px;gap:8px}
+  .sheet-toggle{order:3;width:100%}
+  .sheet-toggle button{flex:1;min-height:42px}
+  .lp-row .lp-btn{min-height:48px}
+  .listen-player{position:sticky;bottom:8px;z-index:5}
+  .mobile-nav{padding-bottom:env(safe-area-inset-bottom);height:auto;min-height:62px}
+  .mobile-nav button{min-height:48px}
+  .set-row{flex-direction:column;align-items:flex-start}
+  .set-segs{width:100%}.set-seg{flex:1}
+  .prof-simple{padding:20px 16px}
+  .topbar{padding:0 12px!important}
+  .sheet-foot{position:sticky;bottom:0;background:var(--surface);border-top:1px solid var(--border);padding:10px 12px;z-index:6}
+}
