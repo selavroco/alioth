@@ -26,7 +26,9 @@ const LOCAL_OWNER = String(process.env.FP_LOCAL_OWNER || "1") !== "0";
 
 const assets = new Map([
   ["/", "index.html"], ["/index.html", "index.html"], ["/styles.css", "styles.css"],
-  ["/app.js", "app.js"], ["/data.js", "data.js"], ["/logo.svg", "logo.svg"],
+  ["/app.js", "app.js"], ["/data.js", "data.js"], ["/xray.js", "xray.js"], ["/sw.js", "sw.js"], ["/manifest.webmanifest", "manifest.webmanifest"], ["/logo.ico", "logo.ico"],
+  ...["alioth-logo", "apple-touch-icon", "icon-192", "icon-512", "icon-maskable-512", "og"].map(n => ["/assets/" + n + ".png", "assets/" + n + ".png"]),
+   ["/logo.svg", "logo.svg"],
   ["/admin", "admin.html"], ["/admin.html", "admin.html"], ["/admin.css", "admin.css"], ["/admin.js", "admin.js"]
 ]);
 
@@ -862,11 +864,11 @@ async function route(req, res) {
 
   if (req.method !== "GET" && req.method !== "HEAD") return sendJson(res, 405, { error: "Method not allowed." });
   let asset = assets.get(pathname);
-  const audioMatch = pathname.match(/^\/(?:audio\/)?([A-Za-z0-9]+(?:-[A-Za-z0-9]+)*-\d+\.mp3)$/);
+  const audioMatch = pathname.match(/^\/(?:audio\/)?([A-Za-z0-9]+(?:-[A-Za-z0-9]+)*\.mp3)$/);
   if (audioMatch) asset = fs.existsSync(path.join(__dirname, audioMatch[1])) ? audioMatch[1] : "audio/" + audioMatch[1];
   if (!asset) return sendJson(res, 404, { error: "Not found." });
   const file = path.join(__dirname, asset);
-  const mime = asset.endsWith(".html") ? "text/html; charset=utf-8" : asset.endsWith(".css") ? "text/css; charset=utf-8" : asset.endsWith(".svg") ? "image/svg+xml" : asset.endsWith(".mp3") ? "audio/mpeg" : "application/javascript; charset=utf-8";
+  const mime = asset.endsWith(".html") ? "text/html; charset=utf-8" : asset.endsWith(".css") ? "text/css; charset=utf-8" : asset.endsWith(".svg") ? "image/svg+xml" : asset.endsWith(".mp3") ? "audio/mpeg" : asset.endsWith(".png") ? "image/png" : asset.endsWith(".ico") ? "image/x-icon" : asset.endsWith(".webmanifest") ? "application/manifest+json" : "application/javascript; charset=utf-8";
   res.writeHead(200, { "Content-Type": mime, "Cache-Control": "no-cache" });
   if (req.method === "HEAD") return res.end();
   fs.createReadStream(file).pipe(res);

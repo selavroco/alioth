@@ -1,5 +1,29 @@
 # Alioth (@alioth by selvaro) — Changelog
 
+## 3.0 — Find what costs you the band (Jan 2027)
+
+### New
+- **Essay X-Ray** (`xray.js`): 89 rules for mistakes typical of Russian and Uzbek speakers, each explained in EN / RU / UZ. Shows a band *ceiling* per criterion, never a made-up score. Works offline, no API key.
+- **Daily session**: short practice built from the learner's own wrong answers, grammar drills and due words. Three correct answers in a row close a mistake.
+- **Where your band leaks**: marks lost by question type and what the same mock would score without them.
+- **New first screen** with a live X-Ray demo, target band and exam date; language picked from the browser.
+- Speaking report: pace, fillers and grammar errors instead of an invented band.
+- Reading mock 07 with exam-length passages (12 mocks, 480 questions in total).
+
+### Fixed
+- The correct option was almost always A. Answer positions are now balanced, and "Not Given" is a real answer.
+- Listening Sections 3 and 4 played the wrong recordings or missing files; five dialogues were re-recorded.
+- The player could start the next clip over the current one.
+- Writing and Speaking bands invented by the old built-in checker are no longer shown or counted.
+- The 5-question mini test no longer claims a band. Shorter mocks are labelled "Short practice".
+- "Get Pro" looked like a purchase although payment is not connected; it now says Pro is not on sale yet.
+- Band calculator uses separate Listening and Reading tables and IELTS rounding.
+- Writing and Speaking were missing from the menu; many strings were untranslated in RU and UZ.
+- AI feedback was requested from the wrong address on GitHub Pages.
+
+### Checks
+- `scripts/check-xray.mjs` plus checks for answer balance, Not Given and recordings shared between sections.
+
 ## 2.2 — Google & Apple sign-in foundation (Dec 2026)
 - Added Google Identity Services and Sign in with Apple JS integration with provider buttons in the account modal and a Settings → Sign-in providers panel for public Client ID / Services ID.
 - Added server endpoints `/api/config`, `/api/oauth/google`, `/api/oauth/apple` with RS256 JWKS signature, issuer, audience and expiry verification, plus session creation and CSP allowances for provider SDKs.

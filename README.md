@@ -18,7 +18,9 @@ https://github.com/selavroco/alioth → https://selavroco.github.io/alioth/
 | `index.html` | Главная страница приложения |
 | `styles.css` | Оформление (светлая тема, коралловый/фиолетовый/оранжевый) |
 | `app.js` | Логика: тесты, таймеры, письмо, говорение, план, словарь, калькуляторы |
-| `data.js` | Контент: Reading 3 текста / 40 вопросов, Listening 4 секции / 40 вопросов, 40 заданий Writing, 12 карточек Speaking |
+| `xray.js` | Рентген эссе: правила поиска ошибок, объяснения EN/RU/UZ, упражнения |
+| `data.js` | Контент: 12 мок-тестов (7 Reading, 5 Listening, 480 вопросов), 40 заданий Writing, 12 карточек Speaking |
+| `scripts/check.mjs` | Все проверки: `node scripts/check.mjs` |
 | `server.js` | Необязательный сервер: аккаунты, синхронизация, AI-оценка |
 
 ## Вход через Google и Apple (OAuth)

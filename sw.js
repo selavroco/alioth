@@ -1,5 +1,5 @@
-const CACHE = 'alioth-2027-01-02-5';
-const CORE = ['./', 'index.html', 'styles.css?v=20270102-5', 'app.js?v=20270102-5', 'data.js?v=20270102-5', 'manifest.webmanifest', 'assets/alioth-logo.png'];
+const CACHE = 'alioth-2027-01-02-6';
+const CORE = ['./', 'index.html', 'styles.css?v=20270102-6', 'app.js?v=20270102-6', 'xray.js?v=20270102-6', 'data.js?v=20270102-6', 'manifest.webmanifest', 'assets/alioth-logo.png'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(CORE); }).catch(function () {}));
 });
@@ -11,7 +11,7 @@ self.addEventListener('activate', function (e) {
 self.addEventListener('message', function (e) { if (e.data === 'SKIP_WAITING') self.skipWaiting(); });
 self.addEventListener('fetch', function (e) {
   var url = new URL(e.request.url);
-  if (e.request.method !== 'GET' || url.origin !== location.origin) return;
+  if (e.request.method !== 'GET' || url.origin !== location.origin || /\.mp3$/.test(url.pathname)) return;
   if (e.request.mode === 'navigate') {
     e.respondWith(fetch(e.request).then(function (r) {
       var copy = r.clone();

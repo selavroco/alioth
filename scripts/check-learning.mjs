@@ -29,8 +29,8 @@ const tests = C.tests || [];
 /* ---- 1. Claimed count == real content ---- */
 const reading = tests.filter(t => t.skill === 'Reading');
 const listening = tests.filter(t => t.skill === 'Listening');
-check(tests.length === 11, 'claimed 11 mock tests == data tests', 'data=' + tests.length);
-check(reading.length === 6 && listening.length === 5, 'skill split 6 Reading / 5 Listening', reading.length + '/' + listening.length);
+check(tests.length === 12, 'claimed 12 mock tests == data tests', 'data=' + tests.length);
+check(reading.length === 7 && listening.length === 5, 'skill split 7 Reading / 5 Listening', reading.length + '/' + listening.length);
 check(!app.includes('tests.length'), 'hero trust row prints no mock-count numeral');
 {
   const declIdx = app.indexOf('wheelTick=null,wheelSpinning=false');
@@ -94,7 +94,25 @@ if (typeof safCtx.fn === 'function') {
     }
   }
 }
-check(audioMissing === 0 && audioTotal >= 90, 'all referenced listening audio files exist on disk', audioTotal + ' refs, missing=' + audioMissing + ' ' + missingEx.join(' | '));
+check(audioMissing === 0 && audioTotal >= 60, 'all referenced listening audio files exist on disk', audioTotal + ' refs, missing=' + audioMissing + ' ' + missingEx.join(' | '));
+
+let sharedAudio = 0;
+if (typeof safCtx.fn === 'function') for (const t of listening) { const seen = new Set(); for (const sec of t.sections) for (const f of safCtx.fn(sec)) { if (seen.has(f)) sharedAudio++; seen.add(f); } }
+check(sharedAudio === 0, 'no recording is used by two sections of one mock', sharedAudio + ' shared');
+
+/* ---- 4b. Answers cannot be guessed from their position ---- */
+{
+  const pos = {}; let n = 0, ng = 0, judged = 0;
+  for (const t of tests) for (const q of t.questions) {
+    if (/Not Given/.test(q.kind || '')) { judged++; if (/not given/i.test(q.options[q.answer])) ng++; }
+    else if (Number.isInteger(q.answer) && q.options && q.options.length > 2) { n++; pos[q.answer] = (pos[q.answer] || 0) + 1; }
+  }
+  const top = Math.max(...Object.values(pos)) / n;
+  check(top < 0.45, 'no answer position dominates', Math.round(top * 100) + '% at the commonest position');
+  check(ng / judged > 0.15, 'Not Given is a real answer', ng + ' of ' + judged);
+}
+check(!app.includes('Built-in checker"') || app.includes('a.source!=="Built-in checker"'), 'bands invented by the old checker are ignored');
+check(!/estBand/.test(app), 'the 5-question mini test shows no band');
 
 /* ---- 5. Scoring logic (extracted from app.js) ---- */
 const scoreCtx = {};

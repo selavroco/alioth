@@ -13,15 +13,15 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph A.",
           "q": "Paragraph A",
           "options": [
-            "A volunteer-run place where residents repair broken items together",
-            "How the idea for the café first developed",
-            "Why visitors must take part in repairs",
             "Items that cannot be repaired at the café",
-            "Support from the town and plans for the future",
+            "How the idea for the café first developed",
+            "How the council chooses new tools",
+            "A volunteer-run place where residents repair broken items together",
             "Why repair cafés are replacing professional shops",
-            "How the council chooses new tools"
+            "Why visitors must take part in repairs",
+            "Support from the town and plans for the future"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "Paragraph A introduces the café, what residents bring and how the shared repair idea works."
         },
         {
@@ -30,13 +30,13 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph B.",
           "q": "Paragraph B",
           "options": [
-            "A volunteer-run place where residents repair broken items together",
-            "How the idea for the café first developed",
-            "Why visitors must take part in repairs",
             "Items that cannot be repaired at the café",
-            "Support from the town and plans for the future",
+            "How the idea for the café first developed",
+            "How the council chooses new tools",
+            "A volunteer-run place where residents repair broken items together",
             "Why repair cafés are replacing professional shops",
-            "How the council chooses new tools"
+            "Why visitors must take part in repairs",
+            "Support from the town and plans for the future"
           ],
           "answer": 1,
           "why": "Paragraph B explains how the café began in 2018 and who first supported it."
@@ -47,15 +47,15 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph C.",
           "q": "Paragraph C",
           "options": [
-            "A volunteer-run place where residents repair broken items together",
-            "How the idea for the café first developed",
-            "Why visitors must take part in repairs",
             "Items that cannot be repaired at the café",
-            "Support from the town and plans for the future",
+            "How the idea for the café first developed",
+            "How the council chooses new tools",
+            "A volunteer-run place where residents repair broken items together",
             "Why repair cafés are replacing professional shops",
-            "How the council chooses new tools"
+            "Why visitors must take part in repairs",
+            "Support from the town and plans for the future"
           ],
-          "answer": 2,
+          "answer": 5,
           "why": "Paragraph C stresses that visitors must take part and describes the social value of doing so."
         },
         {
@@ -64,15 +64,15 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph D.",
           "q": "Paragraph D",
           "options": [
-            "A volunteer-run place where residents repair broken items together",
-            "How the idea for the café first developed",
-            "Why visitors must take part in repairs",
             "Items that cannot be repaired at the café",
-            "Support from the town and plans for the future",
+            "How the idea for the café first developed",
+            "How the council chooses new tools",
+            "A volunteer-run place where residents repair broken items together",
             "Why repair cafés are replacing professional shops",
-            "How the council chooses new tools"
+            "Why visitors must take part in repairs",
+            "Support from the town and plans for the future"
           ],
-          "answer": 3,
+          "answer": 0,
           "why": "Paragraph D focuses on items that cannot be repaired and what happens to them."
         },
         {
@@ -81,28 +81,28 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph E.",
           "q": "Paragraph E",
           "options": [
-            "A volunteer-run place where residents repair broken items together",
-            "How the idea for the café first developed",
-            "Why visitors must take part in repairs",
             "Items that cannot be repaired at the café",
-            "Support from the town and plans for the future",
+            "How the idea for the café first developed",
+            "How the council chooses new tools",
+            "A volunteer-run place where residents repair broken items together",
             "Why repair cafés are replacing professional shops",
-            "How the council chooses new tools"
+            "Why visitors must take part in repairs",
+            "Support from the town and plans for the future"
           ],
-          "answer": 4,
+          "answer": 6,
           "why": "Paragraph E describes the extended lease, college equipment and the decision not to expand."
         },
         {
           "type": "tfng",
           "kind": "True / False / Not Given",
-          "q": "The café is open every Saturday afternoon.",
+          "q": "The café charges visitors a small fee for each repair.",
           "options": [
             "True",
             "False",
             "Not Given"
           ],
-          "answer": 1,
-          "why": "The passage says the café opens on the first Saturday of each month."
+          "answer": 2,
+          "why": "The passage says it is not a free repair shop in spirit, but no fee is ever mentioned."
         },
         {
           "type": "tfng",
@@ -133,12 +133,12 @@ window.FP_CONTENT = {
           "kind": "Sentence completion · choose a word",
           "q": "Visitors are expected to ______ in the repair process, even if they only hold a torch or make notes.",
           "options": [
-            "observe only",
             "take part",
             "pay a fee",
+            "observe only",
             "sell the item"
           ],
-          "answer": 1,
+          "answer": 0,
           "why": "Paragraph C says visitors are expected to take part in the repair process."
         },
         {
@@ -146,12 +146,12 @@ window.FP_CONTENT = {
           "kind": "Sentence completion · choose a word",
           "q": "When an item cannot be repaired, volunteers explain the likely ______ and suggest suitable services.",
           "options": [
-            "price",
-            "fault",
             "colour",
-            "ticket"
+            "ticket",
+            "fault",
+            "price"
           ],
-          "answer": 1,
+          "answer": 2,
           "why": "Volunteers explain the likely fault and point owners towards appropriate services."
         },
         {
@@ -181,12 +181,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "Which best describes the café's central principle?",
           "options": [
+            "New products are usually more sustainable",
             "Owners and volunteers learn through repairing things together",
             "Only experts should handle broken objects",
-            "New products are usually more sustainable",
             "Repairs should be completed without discussion"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "The shared, participatory method is described throughout the passage."
         },
         {
@@ -248,14 +248,14 @@ window.FP_CONTENT = {
         {
           "type": "tfng",
           "kind": "True / False / Not Given",
-          "q": "By the 1990s, many sleeper-train routes had disappeared.",
+          "q": "Sleeper trains were more popular in Western Europe than in Eastern Europe.",
           "options": [
             "True",
             "False",
             "Not Given"
           ],
-          "answer": 0,
-          "why": "The passage says many routes had disappeared by the 1990s."
+          "answer": 2,
+          "why": "Paragraph A speaks of European travel in general; regions are not compared."
         },
         {
           "type": "tfng",
@@ -286,12 +286,12 @@ window.FP_CONTENT = {
           "kind": "Sentence completion · choose a word",
           "q": "Concern about aviation ______ has encouraged some travellers to choose rail.",
           "options": [
-            "emissions",
-            "tickets",
             "hotels",
-            "timetables"
+            "tickets",
+            "timetables",
+            "emissions"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "Concern about aviation emissions encouraged travellers to choose rail."
         },
         {
@@ -300,9 +300,9 @@ window.FP_CONTENT = {
           "q": "A delayed ______ train can ruin an entire night-train schedule.",
           "options": [
             "freight",
+            "business",
             "passenger",
-            "breakfast",
-            "business"
+            "breakfast"
           ],
           "answer": 0,
           "why": "A delayed freight train can ruin an entire night's schedule."
@@ -312,12 +312,12 @@ window.FP_CONTENT = {
           "kind": "Sentence completion · choose a word",
           "q": "Business travellers value arriving in a city ______ ready for meetings.",
           "options": [
-            "centre",
-            "airport",
             "office",
-            "harbour"
+            "harbour",
+            "airport",
+            "centre"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "Business travellers value arriving in a city centre ready for meetings."
         },
         {
@@ -345,12 +345,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "What is the writer's overall attitude to night trains?",
           "options": [
+            "Certain that night trains will replace flights",
             "Cautiously hopeful but aware of the challenges",
-            "Completely negative",
             "Uninterested in the topic",
-            "Certain that night trains will replace flights"
+            "Completely negative"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "The passage describes a revival while stressing cost and infrastructure problems."
         },
         {
@@ -360,12 +360,12 @@ window.FP_CONTENT = {
           "q": "Paragraph A",
           "options": [
             "Soil contains billions of living organisms",
-            "How past farming simplified the soil",
-            "Cooperation between fungi and plant roots",
-            "Practical changes inspired by soil science",
+            "Why fertilisers always damage crops",
             "Difficulties in measuring soil health",
-            "Why soil protection matters for the planet",
-            "Why fertilisers always damage crops"
+            "Cooperation between fungi and plant roots",
+            "How past farming simplified the soil",
+            "Practical changes inspired by soil science",
+            "Why soil protection matters for the planet"
           ],
           "answer": 0,
           "why": "Paragraph A describes soil as a living system full of organisms."
@@ -377,14 +377,14 @@ window.FP_CONTENT = {
           "q": "Paragraph B",
           "options": [
             "Soil contains billions of living organisms",
-            "How past farming simplified the soil",
-            "Cooperation between fungi and plant roots",
-            "Practical changes inspired by soil science",
+            "Why fertilisers always damage crops",
             "Difficulties in measuring soil health",
-            "Why soil protection matters for the planet",
-            "Why fertilisers always damage crops"
+            "Cooperation between fungi and plant roots",
+            "How past farming simplified the soil",
+            "Practical changes inspired by soil science",
+            "Why soil protection matters for the planet"
           ],
-          "answer": 1,
+          "answer": 4,
           "why": "Paragraph B explains how chemical farming simplified the soil community."
         },
         {
@@ -394,14 +394,14 @@ window.FP_CONTENT = {
           "q": "Paragraph C",
           "options": [
             "Soil contains billions of living organisms",
-            "How past farming simplified the soil",
-            "Cooperation between fungi and plant roots",
-            "Practical changes inspired by soil science",
+            "Why fertilisers always damage crops",
             "Difficulties in measuring soil health",
-            "Why soil protection matters for the planet",
-            "Why fertilisers always damage crops"
+            "Cooperation between fungi and plant roots",
+            "How past farming simplified the soil",
+            "Practical changes inspired by soil science",
+            "Why soil protection matters for the planet"
           ],
-          "answer": 2,
+          "answer": 3,
           "why": "Paragraph C describes exchange between fungi and plant roots."
         },
         {
@@ -411,27 +411,27 @@ window.FP_CONTENT = {
           "q": "Paragraph D",
           "options": [
             "Soil contains billions of living organisms",
-            "How past farming simplified the soil",
-            "Cooperation between fungi and plant roots",
-            "Practical changes inspired by soil science",
+            "Why fertilisers always damage crops",
             "Difficulties in measuring soil health",
-            "Why soil protection matters for the planet",
-            "Why fertilisers always damage crops"
+            "Cooperation between fungi and plant roots",
+            "How past farming simplified the soil",
+            "Practical changes inspired by soil science",
+            "Why soil protection matters for the planet"
           ],
-          "answer": 3,
+          "answer": 5,
           "why": "Paragraph D gives practical farming changes based on soil science."
         },
         {
           "type": "tfng",
           "kind": "True / False / Not Given",
-          "q": "A single teaspoon of soil may contain billions of bacteria.",
+          "q": "Soil in cold countries contains fewer bacteria than soil in warm countries.",
           "options": [
             "True",
             "False",
             "Not Given"
           ],
-          "answer": 0,
-          "why": "Paragraph A states that a teaspoon may contain billions of bacteria."
+          "answer": 2,
+          "why": "Paragraph A gives one general figure and does not compare climates."
         },
         {
           "type": "tfng",
@@ -462,12 +462,12 @@ window.FP_CONTENT = {
           "kind": "Sentence completion · choose a word",
           "q": "Fungi supply minerals and water to roots in exchange for ______ from plants.",
           "options": [
-            "sugars",
-            "minerals",
             "seeds",
-            "insects"
+            "insects",
+            "sugars",
+            "minerals"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "In exchange for sugars, fungi supply minerals and water."
         },
         {
@@ -476,9 +476,9 @@ window.FP_CONTENT = {
           "q": "Cover plants hold the soil in place and ______ the organisms below.",
           "options": [
             "feed",
-            "remove",
+            "cool",
             "hide",
-            "cool"
+            "remove"
           ],
           "answer": 0,
           "why": "Cover plant roots hold the soil and feed the organisms below."
@@ -536,12 +536,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "What benefit do supporters report from reducing ploughing?",
           "options": [
-            "Better water retention during dry periods",
-            "Larger farm buildings",
+            "Fewer weeds everywhere",
             "Faster harvests in every field",
-            "Fewer weeds everywhere"
+            "Larger farm buildings",
+            "Better water retention during dry periods"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "Supporters report better water retention during dry periods, though results vary."
         }
       ],
@@ -557,15 +557,15 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph A.",
               "q": "Paragraph A",
               "options": [
-                "A volunteer-run place where residents repair broken items together",
-                "How the idea for the café first developed",
-                "Why visitors must take part in repairs",
                 "Items that cannot be repaired at the café",
-                "Support from the town and plans for the future",
+                "How the idea for the café first developed",
+                "How the council chooses new tools",
+                "A volunteer-run place where residents repair broken items together",
                 "Why repair cafés are replacing professional shops",
-                "How the council chooses new tools"
+                "Why visitors must take part in repairs",
+                "Support from the town and plans for the future"
               ],
-              "answer": 0,
+              "answer": 3,
               "why": "Paragraph A introduces the café, what residents bring and how the shared repair idea works."
             },
             {
@@ -574,13 +574,13 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph B.",
               "q": "Paragraph B",
               "options": [
-                "A volunteer-run place where residents repair broken items together",
-                "How the idea for the café first developed",
-                "Why visitors must take part in repairs",
                 "Items that cannot be repaired at the café",
-                "Support from the town and plans for the future",
+                "How the idea for the café first developed",
+                "How the council chooses new tools",
+                "A volunteer-run place where residents repair broken items together",
                 "Why repair cafés are replacing professional shops",
-                "How the council chooses new tools"
+                "Why visitors must take part in repairs",
+                "Support from the town and plans for the future"
               ],
               "answer": 1,
               "why": "Paragraph B explains how the café began in 2018 and who first supported it."
@@ -591,15 +591,15 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph C.",
               "q": "Paragraph C",
               "options": [
-                "A volunteer-run place where residents repair broken items together",
-                "How the idea for the café first developed",
-                "Why visitors must take part in repairs",
                 "Items that cannot be repaired at the café",
-                "Support from the town and plans for the future",
+                "How the idea for the café first developed",
+                "How the council chooses new tools",
+                "A volunteer-run place where residents repair broken items together",
                 "Why repair cafés are replacing professional shops",
-                "How the council chooses new tools"
+                "Why visitors must take part in repairs",
+                "Support from the town and plans for the future"
               ],
-              "answer": 2,
+              "answer": 5,
               "why": "Paragraph C stresses that visitors must take part and describes the social value of doing so."
             },
             {
@@ -608,15 +608,15 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph D.",
               "q": "Paragraph D",
               "options": [
-                "A volunteer-run place where residents repair broken items together",
-                "How the idea for the café first developed",
-                "Why visitors must take part in repairs",
                 "Items that cannot be repaired at the café",
-                "Support from the town and plans for the future",
+                "How the idea for the café first developed",
+                "How the council chooses new tools",
+                "A volunteer-run place where residents repair broken items together",
                 "Why repair cafés are replacing professional shops",
-                "How the council chooses new tools"
+                "Why visitors must take part in repairs",
+                "Support from the town and plans for the future"
               ],
-              "answer": 3,
+              "answer": 0,
               "why": "Paragraph D focuses on items that cannot be repaired and what happens to them."
             },
             {
@@ -625,28 +625,28 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph E.",
               "q": "Paragraph E",
               "options": [
-                "A volunteer-run place where residents repair broken items together",
-                "How the idea for the café first developed",
-                "Why visitors must take part in repairs",
                 "Items that cannot be repaired at the café",
-                "Support from the town and plans for the future",
+                "How the idea for the café first developed",
+                "How the council chooses new tools",
+                "A volunteer-run place where residents repair broken items together",
                 "Why repair cafés are replacing professional shops",
-                "How the council chooses new tools"
+                "Why visitors must take part in repairs",
+                "Support from the town and plans for the future"
               ],
-              "answer": 4,
+              "answer": 6,
               "why": "Paragraph E describes the extended lease, college equipment and the decision not to expand."
             },
             {
               "type": "tfng",
               "kind": "True / False / Not Given",
-              "q": "The café is open every Saturday afternoon.",
+              "q": "The café charges visitors a small fee for each repair.",
               "options": [
                 "True",
                 "False",
                 "Not Given"
               ],
-              "answer": 1,
-              "why": "The passage says the café opens on the first Saturday of each month."
+              "answer": 2,
+              "why": "The passage says it is not a free repair shop in spirit, but no fee is ever mentioned."
             },
             {
               "type": "tfng",
@@ -677,12 +677,12 @@ window.FP_CONTENT = {
               "kind": "Sentence completion · choose a word",
               "q": "Visitors are expected to ______ in the repair process, even if they only hold a torch or make notes.",
               "options": [
-                "observe only",
                 "take part",
                 "pay a fee",
+                "observe only",
                 "sell the item"
               ],
-              "answer": 1,
+              "answer": 0,
               "why": "Paragraph C says visitors are expected to take part in the repair process."
             },
             {
@@ -690,12 +690,12 @@ window.FP_CONTENT = {
               "kind": "Sentence completion · choose a word",
               "q": "When an item cannot be repaired, volunteers explain the likely ______ and suggest suitable services.",
               "options": [
-                "price",
-                "fault",
                 "colour",
-                "ticket"
+                "ticket",
+                "fault",
+                "price"
               ],
-              "answer": 1,
+              "answer": 2,
               "why": "Volunteers explain the likely fault and point owners towards appropriate services."
             },
             {
@@ -725,12 +725,12 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "Which best describes the café's central principle?",
               "options": [
+                "New products are usually more sustainable",
                 "Owners and volunteers learn through repairing things together",
                 "Only experts should handle broken objects",
-                "New products are usually more sustainable",
                 "Repairs should be completed without discussion"
               ],
-              "answer": 0,
+              "answer": 1,
               "why": "The shared, participatory method is described throughout the passage."
             }
           ]
@@ -799,14 +799,14 @@ window.FP_CONTENT = {
             {
               "type": "tfng",
               "kind": "True / False / Not Given",
-              "q": "By the 1990s, many sleeper-train routes had disappeared.",
+              "q": "Sleeper trains were more popular in Western Europe than in Eastern Europe.",
               "options": [
                 "True",
                 "False",
                 "Not Given"
               ],
-              "answer": 0,
-              "why": "The passage says many routes had disappeared by the 1990s."
+              "answer": 2,
+              "why": "Paragraph A speaks of European travel in general; regions are not compared."
             },
             {
               "type": "tfng",
@@ -837,12 +837,12 @@ window.FP_CONTENT = {
               "kind": "Sentence completion · choose a word",
               "q": "Concern about aviation ______ has encouraged some travellers to choose rail.",
               "options": [
-                "emissions",
-                "tickets",
                 "hotels",
-                "timetables"
+                "tickets",
+                "timetables",
+                "emissions"
               ],
-              "answer": 0,
+              "answer": 3,
               "why": "Concern about aviation emissions encouraged travellers to choose rail."
             },
             {
@@ -851,9 +851,9 @@ window.FP_CONTENT = {
               "q": "A delayed ______ train can ruin an entire night-train schedule.",
               "options": [
                 "freight",
+                "business",
                 "passenger",
-                "breakfast",
-                "business"
+                "breakfast"
               ],
               "answer": 0,
               "why": "A delayed freight train can ruin an entire night's schedule."
@@ -863,12 +863,12 @@ window.FP_CONTENT = {
               "kind": "Sentence completion · choose a word",
               "q": "Business travellers value arriving in a city ______ ready for meetings.",
               "options": [
-                "centre",
-                "airport",
                 "office",
-                "harbour"
+                "harbour",
+                "airport",
+                "centre"
               ],
-              "answer": 0,
+              "answer": 3,
               "why": "Business travellers value arriving in a city centre ready for meetings."
             },
             {
@@ -896,12 +896,12 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "What is the writer's overall attitude to night trains?",
               "options": [
+                "Certain that night trains will replace flights",
                 "Cautiously hopeful but aware of the challenges",
-                "Completely negative",
                 "Uninterested in the topic",
-                "Certain that night trains will replace flights"
+                "Completely negative"
               ],
-              "answer": 0,
+              "answer": 1,
               "why": "The passage describes a revival while stressing cost and infrastructure problems."
             }
           ]
@@ -918,12 +918,12 @@ window.FP_CONTENT = {
               "q": "Paragraph A",
               "options": [
                 "Soil contains billions of living organisms",
-                "How past farming simplified the soil",
-                "Cooperation between fungi and plant roots",
-                "Practical changes inspired by soil science",
+                "Why fertilisers always damage crops",
                 "Difficulties in measuring soil health",
-                "Why soil protection matters for the planet",
-                "Why fertilisers always damage crops"
+                "Cooperation between fungi and plant roots",
+                "How past farming simplified the soil",
+                "Practical changes inspired by soil science",
+                "Why soil protection matters for the planet"
               ],
               "answer": 0,
               "why": "Paragraph A describes soil as a living system full of organisms."
@@ -935,14 +935,14 @@ window.FP_CONTENT = {
               "q": "Paragraph B",
               "options": [
                 "Soil contains billions of living organisms",
-                "How past farming simplified the soil",
-                "Cooperation between fungi and plant roots",
-                "Practical changes inspired by soil science",
+                "Why fertilisers always damage crops",
                 "Difficulties in measuring soil health",
-                "Why soil protection matters for the planet",
-                "Why fertilisers always damage crops"
+                "Cooperation between fungi and plant roots",
+                "How past farming simplified the soil",
+                "Practical changes inspired by soil science",
+                "Why soil protection matters for the planet"
               ],
-              "answer": 1,
+              "answer": 4,
               "why": "Paragraph B explains how chemical farming simplified the soil community."
             },
             {
@@ -952,14 +952,14 @@ window.FP_CONTENT = {
               "q": "Paragraph C",
               "options": [
                 "Soil contains billions of living organisms",
-                "How past farming simplified the soil",
-                "Cooperation between fungi and plant roots",
-                "Practical changes inspired by soil science",
+                "Why fertilisers always damage crops",
                 "Difficulties in measuring soil health",
-                "Why soil protection matters for the planet",
-                "Why fertilisers always damage crops"
+                "Cooperation between fungi and plant roots",
+                "How past farming simplified the soil",
+                "Practical changes inspired by soil science",
+                "Why soil protection matters for the planet"
               ],
-              "answer": 2,
+              "answer": 3,
               "why": "Paragraph C describes exchange between fungi and plant roots."
             },
             {
@@ -969,27 +969,27 @@ window.FP_CONTENT = {
               "q": "Paragraph D",
               "options": [
                 "Soil contains billions of living organisms",
-                "How past farming simplified the soil",
-                "Cooperation between fungi and plant roots",
-                "Practical changes inspired by soil science",
+                "Why fertilisers always damage crops",
                 "Difficulties in measuring soil health",
-                "Why soil protection matters for the planet",
-                "Why fertilisers always damage crops"
+                "Cooperation between fungi and plant roots",
+                "How past farming simplified the soil",
+                "Practical changes inspired by soil science",
+                "Why soil protection matters for the planet"
               ],
-              "answer": 3,
+              "answer": 5,
               "why": "Paragraph D gives practical farming changes based on soil science."
             },
             {
               "type": "tfng",
               "kind": "True / False / Not Given",
-              "q": "A single teaspoon of soil may contain billions of bacteria.",
+              "q": "Soil in cold countries contains fewer bacteria than soil in warm countries.",
               "options": [
                 "True",
                 "False",
                 "Not Given"
               ],
-              "answer": 0,
-              "why": "Paragraph A states that a teaspoon may contain billions of bacteria."
+              "answer": 2,
+              "why": "Paragraph A gives one general figure and does not compare climates."
             },
             {
               "type": "tfng",
@@ -1020,12 +1020,12 @@ window.FP_CONTENT = {
               "kind": "Sentence completion · choose a word",
               "q": "Fungi supply minerals and water to roots in exchange for ______ from plants.",
               "options": [
-                "sugars",
-                "minerals",
                 "seeds",
-                "insects"
+                "insects",
+                "sugars",
+                "minerals"
               ],
-              "answer": 0,
+              "answer": 2,
               "why": "In exchange for sugars, fungi supply minerals and water."
             },
             {
@@ -1034,9 +1034,9 @@ window.FP_CONTENT = {
               "q": "Cover plants hold the soil in place and ______ the organisms below.",
               "options": [
                 "feed",
-                "remove",
+                "cool",
                 "hide",
-                "cool"
+                "remove"
               ],
               "answer": 0,
               "why": "Cover plant roots hold the soil and feed the organisms below."
@@ -1094,12 +1094,12 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "What benefit do supporters report from reducing ploughing?",
               "options": [
-                "Better water retention during dry periods",
-                "Larger farm buildings",
+                "Fewer weeds everywhere",
                 "Faster harvests in every field",
-                "Fewer weeds everywhere"
+                "Larger farm buildings",
+                "Better water retention during dry periods"
               ],
-              "answer": 0,
+              "answer": 3,
               "why": "Supporters report better water retention during dry periods, though results vary."
             }
           ]
@@ -1241,9 +1241,9 @@ window.FP_CONTENT = {
               "q": "The fee includes a printed ______.",
               "options": [
                 "workbook",
-                "camera",
                 "travel pass",
-                "tablet"
+                "tablet",
+                "camera"
               ],
               "answer": 0,
               "why": "The fee includes a printed workbook."
@@ -1253,12 +1253,12 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "What will students use in the first class?",
               "options": [
-                "A phone",
-                "A borrowed camera",
                 "A video projector",
+                "A borrowed camera",
+                "A phone",
                 "A photo printer"
               ],
-              "answer": 0,
+              "answer": 2,
               "why": "The first class begins with a phone photography exercise."
             },
             {
@@ -1267,12 +1267,12 @@ window.FP_CONTENT = {
               "q": "Label the map: Studio Three is beside the ______ entrance.",
               "diagram": "<svg viewBox=\"0 0 340 150\" role=\"img\" aria-label=\"Simple map\"><rect x=\"4\" y=\"4\" width=\"332\" height=\"142\" rx=\"10\" fill=\"#fff7ed\" stroke=\"#fed7aa\"/><rect x=\"18\" y=\"18\" width=\"96\" height=\"58\" rx=\"8\" fill=\"#7c3aed\"/><text x=\"66\" y=\"52\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"13\" font-weight=\"bold\">STUDIO THREE</text><rect x=\"126\" y=\"30\" width=\"10\" height=\"90\" fill=\"#cbd5e1\"/><text x=\"208\" y=\"52\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#334155\">ART BLOCK</text><path d=\"M18 118 H322\" stroke=\"#94a3b8\" stroke-width=\"5\"/><text x=\"66\" y=\"140\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#ea580c\">WEST ENTRANCE</text><text x=\"278\" y=\"140\" text-anchor=\"middle\" font-size=\"12\" fill=\"#64748b\">EAST SIDE</text></svg>",
               "options": [
-                "west",
                 "east",
                 "north",
-                "south"
+                "south",
+                "west"
               ],
-              "answer": 0,
+              "answer": 3,
               "why": "The course is in Studio Three, beside the west entrance."
             },
             {
@@ -1319,12 +1319,12 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "Where do volunteers meet on their first morning?",
               "options": [
-                "At the tool shed",
                 "At the main office",
+                "At the tool shed",
                 "In the barn",
                 "At the shop"
               ],
-              "answer": 0,
+              "answer": 1,
               "why": "The group meets at the tool shed at nine o'clock."
             },
             {
@@ -1332,12 +1332,12 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "Why is the meeting place not the main office?",
               "options": [
+                "The office is closed for winter",
                 "The office is being painted",
                 "The office is too small",
-                "The office is closed for winter",
                 "The office has moved"
               ],
-              "answer": 0,
+              "answer": 1,
               "why": "The office is being painted."
             },
             {
@@ -1346,11 +1346,11 @@ window.FP_CONTENT = {
               "instruction": "Choose TWO things volunteers are given.",
               "q": "Which TWO things are volunteers given?",
               "options": [
-                "boots",
                 "their own lunch",
-                "gloves",
+                "tea and coffee",
                 "a high-visibility vest",
-                "tea and coffee"
+                "gloves",
+                "boots"
               ],
               "answer": [
                 2,
@@ -1383,12 +1383,12 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "When can volunteers ask to work with the animals?",
               "options": [
-                "At the end of the tour",
-                "Before arriving",
                 "During lunch",
-                "After one month"
+                "Before arriving",
+                "After one month",
+                "At the end of the tour"
               ],
-              "answer": 0,
+              "answer": 3,
               "why": "They should tell Ruth at the end of the tour."
             },
             {
@@ -1397,9 +1397,9 @@ window.FP_CONTENT = {
               "q": "What help is needed on Saturday mornings?",
               "options": [
                 "Serving customers in the shop",
+                "Leading tours",
                 "Feeding the animals",
-                "Painting the office",
-                "Leading tours"
+                "Painting the office"
               ],
               "answer": 0,
               "why": "The farm needs help in the shop on Saturday mornings."
@@ -1441,11 +1441,11 @@ window.FP_CONTENT = {
         {
           "title": "Section 3 · Planning a food waste project",
           "voice": "en-GB",
-          "voice1": "f",
-          "voice2": "m",
+          "voice1": "m",
+          "voice2": "f",
           "script1": "So, for our psychology project, I think we should look at why households throw away food. How about: what makes people more likely to use leftovers? We can interview ten people and ask them to keep a diary for a week. Three days sounds realistic. We also need to record what food they throw out, not just what they say. Do we need ethical approval? Let us submit it on Monday then. I will write the questions this weekend. Wednesday at two in the library is fine. Oh, and remember the presentation is worth thirty percent of the mark.",
           "script2": "Right. The brief says we need a clear research question, not just a general topic. That is better. But it might be too broad. We could focus on students living in shared flats. Good. A week might be too long. People will forget. What about three days? True. I can borrow the kitchen scales from the psychology lab. For interviews with adults, we need to submit a short form, but it is usually approved within two weeks. And I will check the lab timetable. Should we meet on Wednesday to review everything?",
-          "script": "Mia: So, for our psychology project, I think we should look at why households throw away food. Liam: Right. The brief says we need a clear research question, not just a general topic. Mia: How about: what makes people more likely to use leftovers? Liam: That is better. But it might be too broad. We could focus on students living in shared flats. Mia: Good. We can interview ten people and ask them to keep a diary for a week. Liam: A week might be too long. People will forget. What about three days? Mia: Three days sounds realistic. We also need to record what food they throw out, not just what they say. Liam: True. I can borrow the kitchen scales from the psychology lab. Mia: Do we need ethical approval? Liam: For interviews with adults, we need to submit a short form, but it is usually approved within two weeks. Mia: Let us submit it on Monday then. I will write the questions this weekend. Liam: And I will check the lab timetable. Should we meet on Wednesday to review everything? Mia: Wednesday at two in the library is fine. Oh, and remember the presentation is worth thirty percent of the mark.",
+          "script": "Liam: So, for our psychology project, I think we should look at why households throw away food. Mia: Right. The brief says we need a clear research question, not just a general topic. Liam: How about: what makes people more likely to use leftovers? Mia: That is better. But it might be too broad. We could focus on students living in shared flats. Liam: Good. We can interview ten people and ask them to keep a diary for a week. Mia: A week might be too long. People will forget. What about three days? Liam: Three days sounds realistic. We also need to record what food they throw out, not just what they say. Mia: True. I can borrow the kitchen scales from the psychology lab. Liam: Do we need ethical approval? Mia: For interviews with adults, we need to submit a short form, but it is usually approved within two weeks. Liam: Let us submit it on Monday then. I will write the questions this weekend. Mia: And I will check the lab timetable. Should we meet on Wednesday to review everything? Liam: Wednesday at two in the library is fine. Oh, and remember the presentation is worth thirty percent of the mark.",
           "questions": [
             {
               "type": "fill",
@@ -1464,13 +1464,13 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "How long should participants keep a food diary?",
               "options": [
-                "One day",
-                "Three days",
+                "Two weeks",
                 "One week",
-                "Two weeks"
+                "Three days",
+                "One day"
               ],
-              "answer": 1,
-              "why": "Liam suggests three days because a week is too long."
+              "answer": 2,
+              "why": "Mia suggests three days because a week is too long."
             },
             {
               "type": "matching",
@@ -1482,8 +1482,8 @@ window.FP_CONTENT = {
                 "Liam",
                 "Neither"
               ],
-              "answer": 0,
-              "why": "Mia says they need to record what food participants throw out."
+              "answer": 1,
+              "why": "Liam says they need to record what food participants throw out."
             },
             {
               "type": "matching",
@@ -1494,8 +1494,8 @@ window.FP_CONTENT = {
                 "Liam",
                 "Neither"
               ],
-              "answer": 1,
-              "why": "Liam says he can borrow the kitchen scales."
+              "answer": 0,
+              "why": "Mia says she can borrow the kitchen scales."
             },
             {
               "type": "fill",
@@ -1511,24 +1511,24 @@ window.FP_CONTENT = {
             {
               "type": "fill",
               "kind": "Completion · write your answer",
-              "q": "Mia will write the interview ______ this weekend.",
+              "q": "Liam will write the interview ______ this weekend.",
               "answerText": "questions",
               "aliases": [
                 "questions",
                 "question"
               ],
-              "why": "Mia will write the questions this weekend."
+              "why": "Liam will write the questions this weekend."
             },
             {
               "type": "fill",
               "kind": "Completion · write your answer",
-              "q": "Liam will check the lab ______.",
+              "q": "Mia will check the lab ______.",
               "answerText": "timetable",
               "aliases": [
                 "timetable",
                 "schedule"
               ],
-              "why": "Liam will check the lab timetable."
+              "why": "Mia will check the lab timetable."
             },
             {
               "type": "fill",
@@ -1556,15 +1556,21 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "What does the project brief require?",
               "options": [
-                "A clear research question",
                 "A one-week food diary",
+                "A clear research question",
                 "Interviews with restaurant owners",
                 "A presentation worth ten percent"
               ],
-              "answer": 0,
+              "answer": 1,
               "why": "The brief requires a clear research question, not just a general topic."
             }
-          ]
+          ],
+          "audioFiles": {
+            "f": [
+              "S3D.mp3"
+            ],
+            "m": []
+          }
         },
         {
           "title": "Section 4 · Lecture on coastal erosion",
@@ -1579,8 +1585,8 @@ window.FP_CONTENT = {
               "options": [
                 "Clay",
                 "Granite",
-                "Marble",
-                "Slate"
+                "Slate",
+                "Marble"
               ],
               "answer": 0,
               "why": "Soft rocks such as clay wear away quickly."
@@ -1590,12 +1596,12 @@ window.FP_CONTENT = {
               "kind": "Sentence completion · choose a word",
               "q": "In a bay, wave energy is focused, so the sides of the bay are eroded ______.",
               "options": [
-                "faster",
-                "more slowly",
+                "only in winter",
                 "less often",
-                "only in winter"
+                "more slowly",
+                "faster"
               ],
-              "answer": 0,
+              "answer": 3,
               "why": "A bay focuses wave energy, so its sides erode faster."
             },
             {
@@ -1677,12 +1683,12 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "What can granite do?",
               "options": [
-                "Resist waves for centuries",
-                "Wear away in one winter",
+                "Absorb wave energy like a beach",
                 "Move along the shoreline",
-                "Absorb wave energy like a beach"
+                "Resist waves for centuries",
+                "Wear away in one winter"
               ],
-              "answer": 0,
+              "answer": 2,
               "why": "Granite can resist waves for centuries."
             }
           ]
@@ -1744,9 +1750,9 @@ window.FP_CONTENT = {
           "q": "The fee includes a printed ______.",
           "options": [
             "workbook",
-            "camera",
             "travel pass",
-            "tablet"
+            "tablet",
+            "camera"
           ],
           "answer": 0,
           "why": "The fee includes a printed workbook."
@@ -1756,12 +1762,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "What will students use in the first class?",
           "options": [
-            "A phone",
-            "A borrowed camera",
             "A video projector",
+            "A borrowed camera",
+            "A phone",
             "A photo printer"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "The first class begins with a phone photography exercise."
         },
         {
@@ -1770,12 +1776,12 @@ window.FP_CONTENT = {
           "q": "Label the map: Studio Three is beside the ______ entrance.",
           "diagram": "<svg viewBox=\"0 0 340 150\" role=\"img\" aria-label=\"Simple map\"><rect x=\"4\" y=\"4\" width=\"332\" height=\"142\" rx=\"10\" fill=\"#fff7ed\" stroke=\"#fed7aa\"/><rect x=\"18\" y=\"18\" width=\"96\" height=\"58\" rx=\"8\" fill=\"#7c3aed\"/><text x=\"66\" y=\"52\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"13\" font-weight=\"bold\">STUDIO THREE</text><rect x=\"126\" y=\"30\" width=\"10\" height=\"90\" fill=\"#cbd5e1\"/><text x=\"208\" y=\"52\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"bold\" fill=\"#334155\">ART BLOCK</text><path d=\"M18 118 H322\" stroke=\"#94a3b8\" stroke-width=\"5\"/><text x=\"66\" y=\"140\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#ea580c\">WEST ENTRANCE</text><text x=\"278\" y=\"140\" text-anchor=\"middle\" font-size=\"12\" fill=\"#64748b\">EAST SIDE</text></svg>",
           "options": [
-            "west",
             "east",
             "north",
-            "south"
+            "south",
+            "west"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "The course is in Studio Three, beside the west entrance."
         },
         {
@@ -1814,12 +1820,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "Where do volunteers meet on their first morning?",
           "options": [
-            "At the tool shed",
             "At the main office",
+            "At the tool shed",
             "In the barn",
             "At the shop"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "The group meets at the tool shed at nine o'clock."
         },
         {
@@ -1827,12 +1833,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "Why is the meeting place not the main office?",
           "options": [
+            "The office is closed for winter",
             "The office is being painted",
             "The office is too small",
-            "The office is closed for winter",
             "The office has moved"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "The office is being painted."
         },
         {
@@ -1841,11 +1847,11 @@ window.FP_CONTENT = {
           "instruction": "Choose TWO things volunteers are given.",
           "q": "Which TWO things are volunteers given?",
           "options": [
-            "boots",
             "their own lunch",
-            "gloves",
+            "tea and coffee",
             "a high-visibility vest",
-            "tea and coffee"
+            "gloves",
+            "boots"
           ],
           "answer": [
             2,
@@ -1878,12 +1884,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "When can volunteers ask to work with the animals?",
           "options": [
-            "At the end of the tour",
-            "Before arriving",
             "During lunch",
-            "After one month"
+            "Before arriving",
+            "After one month",
+            "At the end of the tour"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "They should tell Ruth at the end of the tour."
         },
         {
@@ -1892,9 +1898,9 @@ window.FP_CONTENT = {
           "q": "What help is needed on Saturday mornings?",
           "options": [
             "Serving customers in the shop",
+            "Leading tours",
             "Feeding the animals",
-            "Painting the office",
-            "Leading tours"
+            "Painting the office"
           ],
           "answer": 0,
           "why": "The farm needs help in the shop on Saturday mornings."
@@ -1948,13 +1954,13 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "How long should participants keep a food diary?",
           "options": [
-            "One day",
-            "Three days",
+            "Two weeks",
             "One week",
-            "Two weeks"
+            "Three days",
+            "One day"
           ],
-          "answer": 1,
-          "why": "Liam suggests three days because a week is too long."
+          "answer": 2,
+          "why": "Mia suggests three days because a week is too long."
         },
         {
           "type": "matching",
@@ -1966,8 +1972,8 @@ window.FP_CONTENT = {
             "Liam",
             "Neither"
           ],
-          "answer": 0,
-          "why": "Mia says they need to record what food participants throw out."
+          "answer": 1,
+          "why": "Liam says they need to record what food participants throw out."
         },
         {
           "type": "matching",
@@ -1978,8 +1984,8 @@ window.FP_CONTENT = {
             "Liam",
             "Neither"
           ],
-          "answer": 1,
-          "why": "Liam says he can borrow the kitchen scales."
+          "answer": 0,
+          "why": "Mia says she can borrow the kitchen scales."
         },
         {
           "type": "fill",
@@ -1995,24 +2001,24 @@ window.FP_CONTENT = {
         {
           "type": "fill",
           "kind": "Completion · write your answer",
-          "q": "Mia will write the interview ______ this weekend.",
+          "q": "Liam will write the interview ______ this weekend.",
           "answerText": "questions",
           "aliases": [
             "questions",
             "question"
           ],
-          "why": "Mia will write the questions this weekend."
+          "why": "Liam will write the questions this weekend."
         },
         {
           "type": "fill",
           "kind": "Completion · write your answer",
-          "q": "Liam will check the lab ______.",
+          "q": "Mia will check the lab ______.",
           "answerText": "timetable",
           "aliases": [
             "timetable",
             "schedule"
           ],
-          "why": "Liam will check the lab timetable."
+          "why": "Mia will check the lab timetable."
         },
         {
           "type": "fill",
@@ -2040,12 +2046,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "What does the project brief require?",
           "options": [
-            "A clear research question",
             "A one-week food diary",
+            "A clear research question",
             "Interviews with restaurant owners",
             "A presentation worth ten percent"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "The brief requires a clear research question, not just a general topic."
         },
         {
@@ -2055,8 +2061,8 @@ window.FP_CONTENT = {
           "options": [
             "Clay",
             "Granite",
-            "Marble",
-            "Slate"
+            "Slate",
+            "Marble"
           ],
           "answer": 0,
           "why": "Soft rocks such as clay wear away quickly."
@@ -2066,12 +2072,12 @@ window.FP_CONTENT = {
           "kind": "Sentence completion · choose a word",
           "q": "In a bay, wave energy is focused, so the sides of the bay are eroded ______.",
           "options": [
-            "faster",
-            "more slowly",
+            "only in winter",
             "less often",
-            "only in winter"
+            "more slowly",
+            "faster"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "A bay focuses wave energy, so its sides erode faster."
         },
         {
@@ -2153,12 +2159,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "What can granite do?",
           "options": [
-            "Resist waves for centuries",
-            "Wear away in one winter",
+            "Absorb wave energy like a beach",
             "Move along the shoreline",
-            "Absorb wave energy like a beach"
+            "Resist waves for centuries",
+            "Wear away in one winter"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "Granite can resist waves for centuries."
         }
       ],
@@ -2243,14 +2249,14 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph A.",
           "q": "Paragraph A",
           "options": [
-            "Why cities once destroyed their wetlands",
-            "How a wetland protects a city from flooding",
+            "Why wetlands increase pollution",
             "Wildlife and children benefit from wetlands",
+            "Why cities once destroyed their wetlands",
             "Why wetlands deserve public investment",
             "How to build houses on wetlands",
-            "Why wetlands increase pollution"
+            "How a wetland protects a city from flooding"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "Paragraph A explains how wetlands were drained and built on."
         },
         {
@@ -2259,14 +2265,14 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph B.",
           "q": "Paragraph B",
           "options": [
-            "Why cities once destroyed their wetlands",
-            "How a wetland protects a city from flooding",
+            "Why wetlands increase pollution",
             "Wildlife and children benefit from wetlands",
+            "Why cities once destroyed their wetlands",
             "Why wetlands deserve public investment",
             "How to build houses on wetlands",
-            "Why wetlands increase pollution"
+            "How a wetland protects a city from flooding"
           ],
-          "answer": 1,
+          "answer": 5,
           "why": "Paragraph B describes the sponge effect and flood protection."
         },
         {
@@ -2275,14 +2281,14 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph C.",
           "q": "Paragraph C",
           "options": [
-            "Why cities once destroyed their wetlands",
-            "How a wetland protects a city from flooding",
+            "Why wetlands increase pollution",
             "Wildlife and children benefit from wetlands",
+            "Why cities once destroyed their wetlands",
             "Why wetlands deserve public investment",
             "How to build houses on wetlands",
-            "Why wetlands increase pollution"
+            "How a wetland protects a city from flooding"
           ],
-          "answer": 2,
+          "answer": 1,
           "why": "Paragraph C focuses on wildlife returning and children learning."
         },
         {
@@ -2291,12 +2297,12 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph D.",
           "q": "Paragraph D",
           "options": [
-            "Why cities once destroyed their wetlands",
-            "How a wetland protects a city from flooding",
+            "Why wetlands increase pollution",
             "Wildlife and children benefit from wetlands",
+            "Why cities once destroyed their wetlands",
             "Why wetlands deserve public investment",
             "How to build houses on wetlands",
-            "Why wetlands increase pollution"
+            "How a wetland protects a city from flooding"
           ],
           "answer": 3,
           "why": "Paragraph D argues wetlands are essential public infrastructure."
@@ -2328,14 +2334,14 @@ window.FP_CONTENT = {
         {
           "type": "tfng",
           "kind": "True / False / Not Given",
-          "q": "Dragonflies return to wetlands within a few years.",
+          "q": "Most wetland restoration is paid for by national governments.",
           "options": [
             "True",
             "False",
             "Not Given"
           ],
           "answer": 2,
-          "why": "The passage says dragonflies return and frogs re-establish within a few seasons; it does not specify a number of years for dragonflies."
+          "why": "Costs are discussed in paragraph D, but who pays for restoration is not stated."
         },
         {
           "type": "wordbank",
@@ -2343,9 +2349,9 @@ window.FP_CONTENT = {
           "q": "Planners now see a wetland as a giant ______ that slows flood water.",
           "options": [
             "sponge",
+            "car park",
             "road",
-            "school",
-            "car park"
+            "school"
           ],
           "answer": 0,
           "why": "Paragraph B compares a wetland to a giant sponge."
@@ -2355,12 +2361,12 @@ window.FP_CONTENT = {
           "kind": "Sentence completion · choose a word",
           "q": "Supporters argue homes on flood plains merely transfer costs to ______.",
           "options": [
-            "insurers",
             "farmers",
-            "teachers",
-            "tourists"
+            "tourists",
+            "insurers",
+            "teachers"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "Supporters say building there transfers costs to insurers and taxpayers."
         },
         {
@@ -2378,25 +2384,25 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "What is the main purpose of the passage?",
           "options": [
-            "To explain why cities should restore wetlands",
             "To describe how to build houses on wetlands",
+            "To advertise a new wetland park entrance fee",
             "To compare different types of flood barriers",
-            "To advertise a new wetland park entrance fee"
+            "To explain why cities should restore wetlands"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "The passage argues for restoring wetlands as public infrastructure."
         },
         {
           "type": "tfng",
           "kind": "True / False / Not Given",
-          "q": "Wetlands became biological deserts in concrete channels.",
+          "q": "Restored wetlands attract more visitors than traditional city parks.",
           "options": [
             "True",
             "False",
             "Not Given"
           ],
-          "answer": 0,
-          "why": "Paragraph A describes the ecological price in cities."
+          "answer": 2,
+          "why": "Paragraph C mentions boardwalks for children, but visitor numbers are not compared."
         },
         {
           "type": "tfng",
@@ -2451,12 +2457,12 @@ window.FP_CONTENT = {
           "kind": "Sentence completion · choose a word",
           "q": "Libraries now offer ______ classes and job clubs, not just book lending.",
           "options": [
-            "language",
             "driving",
-            "cooking",
-            "dancing"
+            "language",
+            "dancing",
+            "cooking"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "Adults join language classes, job clubs and workshops."
         },
         {
@@ -2464,12 +2470,12 @@ window.FP_CONTENT = {
           "kind": "Sentence completion · choose a word",
           "q": "For many people the library is the only warm, free indoor ______.",
           "options": [
-            "space",
-            "ticket",
             "garden",
-            "office"
+            "office",
+            "ticket",
+            "space"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "The library is the only warm, free indoor space."
         },
         {
@@ -2512,12 +2518,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "Which statement is TRUE according to the passage?",
           "options": [
-            "Library visits have risen in well-run libraries",
-            "Libraries now only lend digital books",
+            "Children no longer use libraries",
             "Councils have stopped closing any branches",
-            "Children no longer use libraries"
+            "Library visits have risen in well-run libraries",
+            "Libraries now only lend digital books"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "The passage states visits to well-run libraries have risen."
         },
         {
@@ -2550,9 +2556,9 @@ window.FP_CONTENT = {
           "q": "Digital skills ______ help adults use modern services.",
           "options": [
             "workshops",
+            "uniforms",
             "tickets",
-            "gardens",
-            "uniforms"
+            "gardens"
           ],
           "answer": 0,
           "why": "Paragraph B mentions digital-skills workshops."
@@ -2574,14 +2580,14 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph A.",
           "q": "Paragraph A",
           "options": [
-            "Bees pollinate a third of our food",
-            "Several pressures threaten bee colonies",
+            "Farmers welcome every pesticide",
             "Possible solutions and their costs",
-            "The economic cost of inaction",
+            "Several pressures threaten bee colonies",
             "Bees only pollinate wildflowers",
-            "Farmers welcome every pesticide"
+            "Bees pollinate a third of our food",
+            "The economic cost of inaction"
           ],
-          "answer": 0,
+          "answer": 4,
           "why": "Paragraph A states bees pollinate one in three mouthfuls of food."
         },
         {
@@ -2590,14 +2596,14 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph B.",
           "q": "Paragraph B",
           "options": [
-            "Bees pollinate a third of our food",
-            "Several pressures threaten bee colonies",
+            "Farmers welcome every pesticide",
             "Possible solutions and their costs",
-            "The economic cost of inaction",
+            "Several pressures threaten bee colonies",
             "Bees only pollinate wildflowers",
-            "Farmers welcome every pesticide"
+            "Bees pollinate a third of our food",
+            "The economic cost of inaction"
           ],
-          "answer": 1,
+          "answer": 2,
           "why": "Paragraph B lists parasites, pesticides, habitat loss and climate change."
         },
         {
@@ -2606,14 +2612,14 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph C.",
           "q": "Paragraph C",
           "options": [
-            "Bees pollinate a third of our food",
-            "Several pressures threaten bee colonies",
+            "Farmers welcome every pesticide",
             "Possible solutions and their costs",
-            "The economic cost of inaction",
+            "Several pressures threaten bee colonies",
             "Bees only pollinate wildflowers",
-            "Farmers welcome every pesticide"
+            "Bees pollinate a third of our food",
+            "The economic cost of inaction"
           ],
-          "answer": 2,
+          "answer": 1,
           "why": "Paragraph C discusses solutions and why they have costs."
         },
         {
@@ -2622,14 +2628,14 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph D.",
           "q": "Paragraph D",
           "options": [
-            "Bees pollinate a third of our food",
-            "Several pressures threaten bee colonies",
+            "Farmers welcome every pesticide",
             "Possible solutions and their costs",
-            "The economic cost of inaction",
+            "Several pressures threaten bee colonies",
             "Bees only pollinate wildflowers",
-            "Farmers welcome every pesticide"
+            "Bees pollinate a third of our food",
+            "The economic cost of inaction"
           ],
-          "answer": 3,
+          "answer": 5,
           "why": "Paragraph D warns of falling yields and rising prices."
         },
         {
@@ -2673,12 +2679,12 @@ window.FP_CONTENT = {
           "kind": "Sentence completion · choose a word",
           "q": "Solutions may include varied crops, fewer chemicals and ______ habitats.",
           "options": [
-            "connected",
             "urban",
+            "connected",
             "frozen",
             "plastic"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "Connected habitats let bees travel between feeding grounds."
         },
         {
@@ -2723,9 +2729,9 @@ window.FP_CONTENT = {
           "q": "What does the writer suggest is the best approach?",
           "options": [
             "A combination of measures",
-            "Banning all farming near bees",
             "Only removing pesticides",
-            "Doing nothing until bees recover"
+            "Doing nothing until bees recover",
+            "Banning all farming near bees"
           ],
           "answer": 0,
           "why": "Paragraph C recommends a combination of measures."
@@ -2765,14 +2771,14 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph A.",
               "q": "Paragraph A",
               "options": [
-                "Why cities once destroyed their wetlands",
-                "How a wetland protects a city from flooding",
+                "Why wetlands increase pollution",
                 "Wildlife and children benefit from wetlands",
+                "Why cities once destroyed their wetlands",
                 "Why wetlands deserve public investment",
                 "How to build houses on wetlands",
-                "Why wetlands increase pollution"
+                "How a wetland protects a city from flooding"
               ],
-              "answer": 0,
+              "answer": 2,
               "why": "Paragraph A explains how wetlands were drained and built on."
             },
             {
@@ -2781,14 +2787,14 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph B.",
               "q": "Paragraph B",
               "options": [
-                "Why cities once destroyed their wetlands",
-                "How a wetland protects a city from flooding",
+                "Why wetlands increase pollution",
                 "Wildlife and children benefit from wetlands",
+                "Why cities once destroyed their wetlands",
                 "Why wetlands deserve public investment",
                 "How to build houses on wetlands",
-                "Why wetlands increase pollution"
+                "How a wetland protects a city from flooding"
               ],
-              "answer": 1,
+              "answer": 5,
               "why": "Paragraph B describes the sponge effect and flood protection."
             },
             {
@@ -2797,14 +2803,14 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph C.",
               "q": "Paragraph C",
               "options": [
-                "Why cities once destroyed their wetlands",
-                "How a wetland protects a city from flooding",
+                "Why wetlands increase pollution",
                 "Wildlife and children benefit from wetlands",
+                "Why cities once destroyed their wetlands",
                 "Why wetlands deserve public investment",
                 "How to build houses on wetlands",
-                "Why wetlands increase pollution"
+                "How a wetland protects a city from flooding"
               ],
-              "answer": 2,
+              "answer": 1,
               "why": "Paragraph C focuses on wildlife returning and children learning."
             },
             {
@@ -2813,12 +2819,12 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph D.",
               "q": "Paragraph D",
               "options": [
-                "Why cities once destroyed their wetlands",
-                "How a wetland protects a city from flooding",
+                "Why wetlands increase pollution",
                 "Wildlife and children benefit from wetlands",
+                "Why cities once destroyed their wetlands",
                 "Why wetlands deserve public investment",
                 "How to build houses on wetlands",
-                "Why wetlands increase pollution"
+                "How a wetland protects a city from flooding"
               ],
               "answer": 3,
               "why": "Paragraph D argues wetlands are essential public infrastructure."
@@ -2850,14 +2856,14 @@ window.FP_CONTENT = {
             {
               "type": "tfng",
               "kind": "True / False / Not Given",
-              "q": "Dragonflies return to wetlands within a few years.",
+              "q": "Most wetland restoration is paid for by national governments.",
               "options": [
                 "True",
                 "False",
                 "Not Given"
               ],
               "answer": 2,
-              "why": "The passage says dragonflies return and frogs re-establish within a few seasons; it does not specify a number of years for dragonflies."
+              "why": "Costs are discussed in paragraph D, but who pays for restoration is not stated."
             },
             {
               "type": "wordbank",
@@ -2865,9 +2871,9 @@ window.FP_CONTENT = {
               "q": "Planners now see a wetland as a giant ______ that slows flood water.",
               "options": [
                 "sponge",
+                "car park",
                 "road",
-                "school",
-                "car park"
+                "school"
               ],
               "answer": 0,
               "why": "Paragraph B compares a wetland to a giant sponge."
@@ -2877,12 +2883,12 @@ window.FP_CONTENT = {
               "kind": "Sentence completion · choose a word",
               "q": "Supporters argue homes on flood plains merely transfer costs to ______.",
               "options": [
-                "insurers",
                 "farmers",
-                "teachers",
-                "tourists"
+                "tourists",
+                "insurers",
+                "teachers"
               ],
-              "answer": 0,
+              "answer": 2,
               "why": "Supporters say building there transfers costs to insurers and taxpayers."
             },
             {
@@ -2900,25 +2906,25 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "What is the main purpose of the passage?",
               "options": [
-                "To explain why cities should restore wetlands",
                 "To describe how to build houses on wetlands",
+                "To advertise a new wetland park entrance fee",
                 "To compare different types of flood barriers",
-                "To advertise a new wetland park entrance fee"
+                "To explain why cities should restore wetlands"
               ],
-              "answer": 0,
+              "answer": 3,
               "why": "The passage argues for restoring wetlands as public infrastructure."
             },
             {
               "type": "tfng",
               "kind": "True / False / Not Given",
-              "q": "Wetlands became biological deserts in concrete channels.",
+              "q": "Restored wetlands attract more visitors than traditional city parks.",
               "options": [
                 "True",
                 "False",
                 "Not Given"
               ],
-              "answer": 0,
-              "why": "Paragraph A describes the ecological price in cities."
+              "answer": 2,
+              "why": "Paragraph C mentions boardwalks for children, but visitor numbers are not compared."
             },
             {
               "type": "tfng",
@@ -2980,12 +2986,12 @@ window.FP_CONTENT = {
               "kind": "Sentence completion · choose a word",
               "q": "Libraries now offer ______ classes and job clubs, not just book lending.",
               "options": [
-                "language",
                 "driving",
-                "cooking",
-                "dancing"
+                "language",
+                "dancing",
+                "cooking"
               ],
-              "answer": 0,
+              "answer": 1,
               "why": "Adults join language classes, job clubs and workshops."
             },
             {
@@ -2993,12 +2999,12 @@ window.FP_CONTENT = {
               "kind": "Sentence completion · choose a word",
               "q": "For many people the library is the only warm, free indoor ______.",
               "options": [
-                "space",
-                "ticket",
                 "garden",
-                "office"
+                "office",
+                "ticket",
+                "space"
               ],
-              "answer": 0,
+              "answer": 3,
               "why": "The library is the only warm, free indoor space."
             },
             {
@@ -3041,12 +3047,12 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "Which statement is TRUE according to the passage?",
               "options": [
-                "Library visits have risen in well-run libraries",
-                "Libraries now only lend digital books",
+                "Children no longer use libraries",
                 "Councils have stopped closing any branches",
-                "Children no longer use libraries"
+                "Library visits have risen in well-run libraries",
+                "Libraries now only lend digital books"
               ],
-              "answer": 0,
+              "answer": 2,
               "why": "The passage states visits to well-run libraries have risen."
             },
             {
@@ -3079,9 +3085,9 @@ window.FP_CONTENT = {
               "q": "Digital skills ______ help adults use modern services.",
               "options": [
                 "workshops",
+                "uniforms",
                 "tickets",
-                "gardens",
-                "uniforms"
+                "gardens"
               ],
               "answer": 0,
               "why": "Paragraph B mentions digital-skills workshops."
@@ -3110,14 +3116,14 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph A.",
               "q": "Paragraph A",
               "options": [
-                "Bees pollinate a third of our food",
-                "Several pressures threaten bee colonies",
+                "Farmers welcome every pesticide",
                 "Possible solutions and their costs",
-                "The economic cost of inaction",
+                "Several pressures threaten bee colonies",
                 "Bees only pollinate wildflowers",
-                "Farmers welcome every pesticide"
+                "Bees pollinate a third of our food",
+                "The economic cost of inaction"
               ],
-              "answer": 0,
+              "answer": 4,
               "why": "Paragraph A states bees pollinate one in three mouthfuls of food."
             },
             {
@@ -3126,14 +3132,14 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph B.",
               "q": "Paragraph B",
               "options": [
-                "Bees pollinate a third of our food",
-                "Several pressures threaten bee colonies",
+                "Farmers welcome every pesticide",
                 "Possible solutions and their costs",
-                "The economic cost of inaction",
+                "Several pressures threaten bee colonies",
                 "Bees only pollinate wildflowers",
-                "Farmers welcome every pesticide"
+                "Bees pollinate a third of our food",
+                "The economic cost of inaction"
               ],
-              "answer": 1,
+              "answer": 2,
               "why": "Paragraph B lists parasites, pesticides, habitat loss and climate change."
             },
             {
@@ -3142,14 +3148,14 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph C.",
               "q": "Paragraph C",
               "options": [
-                "Bees pollinate a third of our food",
-                "Several pressures threaten bee colonies",
+                "Farmers welcome every pesticide",
                 "Possible solutions and their costs",
-                "The economic cost of inaction",
+                "Several pressures threaten bee colonies",
                 "Bees only pollinate wildflowers",
-                "Farmers welcome every pesticide"
+                "Bees pollinate a third of our food",
+                "The economic cost of inaction"
               ],
-              "answer": 2,
+              "answer": 1,
               "why": "Paragraph C discusses solutions and why they have costs."
             },
             {
@@ -3158,14 +3164,14 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph D.",
               "q": "Paragraph D",
               "options": [
-                "Bees pollinate a third of our food",
-                "Several pressures threaten bee colonies",
+                "Farmers welcome every pesticide",
                 "Possible solutions and their costs",
-                "The economic cost of inaction",
+                "Several pressures threaten bee colonies",
                 "Bees only pollinate wildflowers",
-                "Farmers welcome every pesticide"
+                "Bees pollinate a third of our food",
+                "The economic cost of inaction"
               ],
-              "answer": 3,
+              "answer": 5,
               "why": "Paragraph D warns of falling yields and rising prices."
             },
             {
@@ -3209,12 +3215,12 @@ window.FP_CONTENT = {
               "kind": "Sentence completion · choose a word",
               "q": "Solutions may include varied crops, fewer chemicals and ______ habitats.",
               "options": [
-                "connected",
                 "urban",
+                "connected",
                 "frozen",
                 "plastic"
               ],
-              "answer": 0,
+              "answer": 1,
               "why": "Connected habitats let bees travel between feeding grounds."
             },
             {
@@ -3259,9 +3265,9 @@ window.FP_CONTENT = {
               "q": "What does the writer suggest is the best approach?",
               "options": [
                 "A combination of measures",
-                "Banning all farming near bees",
                 "Only removing pesticides",
-                "Doing nothing until bees recover"
+                "Doing nothing until bees recover",
+                "Banning all farming near bees"
               ],
               "answer": 0,
               "why": "Paragraph C recommends a combination of measures."
@@ -3372,14 +3378,14 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph A.",
           "q": "Paragraph A",
           "options": [
-            "Sleep was once thought to be brain downtime",
-            "Sleep strengthens memory after learning",
-            "Sleep cleans waste from the brain",
             "Modern habits damage sleep",
+            "Sleep cleans waste from the brain",
+            "Sleep was once thought to be brain downtime",
             "Dreams predict the future",
+            "Sleep strengthens memory after learning",
             "Sleep replaces exercise completely"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "Paragraph A contrasts the old downtime view with modern findings."
         },
         {
@@ -3388,14 +3394,14 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph B.",
           "q": "Paragraph B",
           "options": [
-            "Sleep was once thought to be brain downtime",
-            "Sleep strengthens memory after learning",
-            "Sleep cleans waste from the brain",
             "Modern habits damage sleep",
+            "Sleep cleans waste from the brain",
+            "Sleep was once thought to be brain downtime",
             "Dreams predict the future",
+            "Sleep strengthens memory after learning",
             "Sleep replaces exercise completely"
           ],
-          "answer": 1,
+          "answer": 4,
           "why": "Paragraph B explains memory transfer during deep sleep."
         },
         {
@@ -3404,14 +3410,14 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph C.",
           "q": "Paragraph C",
           "options": [
-            "Sleep was once thought to be brain downtime",
-            "Sleep strengthens memory after learning",
-            "Sleep cleans waste from the brain",
             "Modern habits damage sleep",
+            "Sleep cleans waste from the brain",
+            "Sleep was once thought to be brain downtime",
             "Dreams predict the future",
+            "Sleep strengthens memory after learning",
             "Sleep replaces exercise completely"
           ],
-          "answer": 2,
+          "answer": 1,
           "why": "Paragraph C describes waste clearance during sleep."
         },
         {
@@ -3420,14 +3426,14 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph D.",
           "q": "Paragraph D",
           "options": [
-            "Sleep was once thought to be brain downtime",
-            "Sleep strengthens memory after learning",
-            "Sleep cleans waste from the brain",
             "Modern habits damage sleep",
+            "Sleep cleans waste from the brain",
+            "Sleep was once thought to be brain downtime",
             "Dreams predict the future",
+            "Sleep strengthens memory after learning",
             "Sleep replaces exercise completely"
           ],
-          "answer": 3,
+          "answer": 0,
           "why": "Paragraph D lists modern habits that harm sleep."
         },
         {
@@ -3472,9 +3478,9 @@ window.FP_CONTENT = {
           "q": "Deep sleep transfers information to ______ storage.",
           "options": [
             "long-term",
-            "short-term",
+            "secret",
             "digital",
-            "secret"
+            "short-term"
           ],
           "answer": 0,
           "why": "Information moves to long-term storage."
@@ -3484,12 +3490,12 @@ window.FP_CONTENT = {
           "kind": "Sentence completion · choose a word",
           "q": "Artificial light and screens can ______ the body's clock.",
           "options": [
-            "delay",
-            "remove",
+            "copy",
             "freeze",
-            "copy"
+            "remove",
+            "delay"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "Artificial light delays the body's clock."
         },
         {
@@ -3521,25 +3527,25 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "What is the writer's main message?",
           "options": [
-            "Regular sleep supports learning and brain health",
             "Dreams can predict the future",
-            "Sleep is a luxury for students",
-            "Staying awake improves memory"
+            "Regular sleep supports learning and brain health",
+            "Staying awake improves memory",
+            "Sleep is a luxury for students"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "Paragraph D presents regular sleep as essential."
         },
         {
           "type": "tfng",
           "kind": "Yes / No / Not Given",
-          "q": "Sleeping minds rehearse memories and may solve problems.",
+          "q": "Sleeping in the afternoon is as effective as sleeping at night.",
           "options": [
             "Yes",
             "No",
             "Not Given"
           ],
-          "answer": 0,
-          "why": "Paragraph A says sleeping minds rehearse and solve problems."
+          "answer": 2,
+          "why": "Daytime sleep is never discussed."
         },
         {
           "type": "tfng",
@@ -3582,12 +3588,12 @@ window.FP_CONTENT = {
           "kind": "Sentence completion · choose a word",
           "q": "Ship electronics can go ______ in a storm.",
           "options": [
-            "dark",
             "silent",
-            "famous",
-            "cheap"
+            "cheap",
+            "dark",
+            "famous"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "Paragraph B says electronics can go dark in a storm."
         },
         {
@@ -3642,12 +3648,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "Why do authorities keep lighthouses?",
           "options": [
-            "As reliable backup when technology fails",
             "Only for tourists",
-            "Because satellites are banned at sea",
-            "To replace satellite navigation"
+            "To replace satellite navigation",
+            "As reliable backup when technology fails",
+            "Because satellites are banned at sea"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "Paragraph B explains reliability as the reason."
         },
         {
@@ -3665,26 +3671,26 @@ window.FP_CONTENT = {
         {
           "type": "tfng",
           "kind": "Yes / No / Not Given",
-          "q": "Lighthouses are also valued as cultural landmarks.",
+          "q": "Most lighthouses should be opened to tourists.",
           "options": [
             "Yes",
             "No",
             "Not Given"
           ],
-          "answer": 0,
-          "why": "Paragraph D gives the cultural argument."
+          "answer": 2,
+          "why": "Paragraph D calls them landmarks but gives no view about opening them to tourists."
         },
         {
           "type": "wordbank",
           "kind": "Sentence completion · choose a word",
           "q": "Soldiers and sailors trust lighthouses because they exist without ______.",
           "options": [
-            "power supply",
             "software",
+            "all of these",
             "subscriptions",
-            "all of these"
+            "power supply"
           ],
-          "answer": 3,
+          "answer": 1,
           "why": "Paragraph B lists no power supply, software or subscription."
         },
         {
@@ -3692,12 +3698,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "According to Paragraph C, modern lighthouses are cheaper because:",
           "options": [
-            "Solar power and automation replaced keepers",
             "They are built from cheaper stone",
+            "They flash less often",
             "Ships pay subscriptions",
-            "They flash less often"
+            "Solar power and automation replaced keepers"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "Solar panels, LEDs and sensors reduce costs."
         },
         {
@@ -3718,14 +3724,14 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph A.",
           "q": "Paragraph A",
           "options": [
-            "Street art was once treated as vandalism",
             "Cities now commission street artists",
-            "Some residents fear gentrification",
-            "Young painters keep the energy alive",
             "Street art only exists illegally",
-            "Tourists dislike murals"
+            "Tourists dislike murals",
+            "Some residents fear gentrification",
+            "Street art was once treated as vandalism",
+            "Young painters keep the energy alive"
           ],
-          "answer": 0,
+          "answer": 4,
           "why": "Paragraph A describes murals being painted over and artists fined."
         },
         {
@@ -3734,14 +3740,14 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph B.",
           "q": "Paragraph B",
           "options": [
-            "Street art was once treated as vandalism",
             "Cities now commission street artists",
-            "Some residents fear gentrification",
-            "Young painters keep the energy alive",
             "Street art only exists illegally",
-            "Tourists dislike murals"
+            "Tourists dislike murals",
+            "Some residents fear gentrification",
+            "Street art was once treated as vandalism",
+            "Young painters keep the energy alive"
           ],
-          "answer": 1,
+          "answer": 0,
           "why": "Paragraph B explains companies and councils commissioning artists."
         },
         {
@@ -3750,14 +3756,14 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph C.",
           "q": "Paragraph C",
           "options": [
-            "Street art was once treated as vandalism",
             "Cities now commission street artists",
-            "Some residents fear gentrification",
-            "Young painters keep the energy alive",
             "Street art only exists illegally",
-            "Tourists dislike murals"
+            "Tourists dislike murals",
+            "Some residents fear gentrification",
+            "Street art was once treated as vandalism",
+            "Young painters keep the energy alive"
           ],
-          "answer": 2,
+          "answer": 3,
           "why": "Paragraph C raises fears about rents and community displacement."
         },
         {
@@ -3766,14 +3772,14 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph D.",
           "q": "Paragraph D",
           "options": [
-            "Street art was once treated as vandalism",
             "Cities now commission street artists",
-            "Some residents fear gentrification",
-            "Young painters keep the energy alive",
             "Street art only exists illegally",
-            "Tourists dislike murals"
+            "Tourists dislike murals",
+            "Some residents fear gentrification",
+            "Street art was once treated as vandalism",
+            "Young painters keep the energy alive"
           ],
-          "answer": 3,
+          "answer": 5,
           "why": "Paragraph D notes young painters continue and people share photos."
         },
         {
@@ -3803,26 +3809,26 @@ window.FP_CONTENT = {
         {
           "type": "tfng",
           "kind": "True / False / Not Given",
-          "q": "Some residents worry murals raise rents.",
+          "q": "Street artists now earn more than traditional painters.",
           "options": [
             "True",
             "False",
             "Not Given"
           ],
-          "answer": 0,
-          "why": "Paragraph C says residents fear rising rents."
+          "answer": 2,
+          "why": "Commissions are mentioned, but incomes are not compared."
         },
         {
           "type": "wordbank",
           "kind": "Sentence completion · choose a word",
           "q": "A mural can turn a dull underpass into a tourist ______.",
           "options": [
-            "destination",
+            "office",
             "car park",
             "prison",
-            "office"
+            "destination"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "A mural turns an underpass into a destination."
         },
         {
@@ -3830,12 +3836,12 @@ window.FP_CONTENT = {
           "kind": "Sentence completion · choose a word",
           "q": "Street artists now deal with budgets, contracts and ______.",
           "options": [
+            "secret walls",
             "committees",
             "paint brushes only",
-            "police fines only",
-            "secret walls"
+            "police fines only"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "Paragraph C mentions budgets, contracts and committees."
         },
         {
@@ -3879,9 +3885,9 @@ window.FP_CONTENT = {
           "q": "What is the writer's attitude to street art today?",
           "options": [
             "Positive but aware of new problems",
+            "Certain it will disappear",
             "Completely negative",
-            "Indifferent",
-            "Certain it will disappear"
+            "Indifferent"
           ],
           "answer": 0,
           "why": "The passage is broadly positive while noting gentrification concerns."
@@ -3899,14 +3905,14 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph A.",
               "q": "Paragraph A",
               "options": [
-                "Sleep was once thought to be brain downtime",
-                "Sleep strengthens memory after learning",
-                "Sleep cleans waste from the brain",
                 "Modern habits damage sleep",
+                "Sleep cleans waste from the brain",
+                "Sleep was once thought to be brain downtime",
                 "Dreams predict the future",
+                "Sleep strengthens memory after learning",
                 "Sleep replaces exercise completely"
               ],
-              "answer": 0,
+              "answer": 2,
               "why": "Paragraph A contrasts the old downtime view with modern findings."
             },
             {
@@ -3915,14 +3921,14 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph B.",
               "q": "Paragraph B",
               "options": [
-                "Sleep was once thought to be brain downtime",
-                "Sleep strengthens memory after learning",
-                "Sleep cleans waste from the brain",
                 "Modern habits damage sleep",
+                "Sleep cleans waste from the brain",
+                "Sleep was once thought to be brain downtime",
                 "Dreams predict the future",
+                "Sleep strengthens memory after learning",
                 "Sleep replaces exercise completely"
               ],
-              "answer": 1,
+              "answer": 4,
               "why": "Paragraph B explains memory transfer during deep sleep."
             },
             {
@@ -3931,14 +3937,14 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph C.",
               "q": "Paragraph C",
               "options": [
-                "Sleep was once thought to be brain downtime",
-                "Sleep strengthens memory after learning",
-                "Sleep cleans waste from the brain",
                 "Modern habits damage sleep",
+                "Sleep cleans waste from the brain",
+                "Sleep was once thought to be brain downtime",
                 "Dreams predict the future",
+                "Sleep strengthens memory after learning",
                 "Sleep replaces exercise completely"
               ],
-              "answer": 2,
+              "answer": 1,
               "why": "Paragraph C describes waste clearance during sleep."
             },
             {
@@ -3947,14 +3953,14 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph D.",
               "q": "Paragraph D",
               "options": [
-                "Sleep was once thought to be brain downtime",
-                "Sleep strengthens memory after learning",
-                "Sleep cleans waste from the brain",
                 "Modern habits damage sleep",
+                "Sleep cleans waste from the brain",
+                "Sleep was once thought to be brain downtime",
                 "Dreams predict the future",
+                "Sleep strengthens memory after learning",
                 "Sleep replaces exercise completely"
               ],
-              "answer": 3,
+              "answer": 0,
               "why": "Paragraph D lists modern habits that harm sleep."
             },
             {
@@ -3999,9 +4005,9 @@ window.FP_CONTENT = {
               "q": "Deep sleep transfers information to ______ storage.",
               "options": [
                 "long-term",
-                "short-term",
+                "secret",
                 "digital",
-                "secret"
+                "short-term"
               ],
               "answer": 0,
               "why": "Information moves to long-term storage."
@@ -4011,12 +4017,12 @@ window.FP_CONTENT = {
               "kind": "Sentence completion · choose a word",
               "q": "Artificial light and screens can ______ the body's clock.",
               "options": [
-                "delay",
-                "remove",
+                "copy",
                 "freeze",
-                "copy"
+                "remove",
+                "delay"
               ],
-              "answer": 0,
+              "answer": 3,
               "why": "Artificial light delays the body's clock."
             },
             {
@@ -4048,25 +4054,25 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "What is the writer's main message?",
               "options": [
-                "Regular sleep supports learning and brain health",
                 "Dreams can predict the future",
-                "Sleep is a luxury for students",
-                "Staying awake improves memory"
+                "Regular sleep supports learning and brain health",
+                "Staying awake improves memory",
+                "Sleep is a luxury for students"
               ],
-              "answer": 0,
+              "answer": 1,
               "why": "Paragraph D presents regular sleep as essential."
             },
             {
               "type": "tfng",
               "kind": "Yes / No / Not Given",
-              "q": "Sleeping minds rehearse memories and may solve problems.",
+              "q": "Sleeping in the afternoon is as effective as sleeping at night.",
               "options": [
                 "Yes",
                 "No",
                 "Not Given"
               ],
-              "answer": 0,
-              "why": "Paragraph A says sleeping minds rehearse and solve problems."
+              "answer": 2,
+              "why": "Daytime sleep is never discussed."
             }
           ]
         },
@@ -4116,12 +4122,12 @@ window.FP_CONTENT = {
               "kind": "Sentence completion · choose a word",
               "q": "Ship electronics can go ______ in a storm.",
               "options": [
-                "dark",
                 "silent",
-                "famous",
-                "cheap"
+                "cheap",
+                "dark",
+                "famous"
               ],
-              "answer": 0,
+              "answer": 2,
               "why": "Paragraph B says electronics can go dark in a storm."
             },
             {
@@ -4176,12 +4182,12 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "Why do authorities keep lighthouses?",
               "options": [
-                "As reliable backup when technology fails",
                 "Only for tourists",
-                "Because satellites are banned at sea",
-                "To replace satellite navigation"
+                "To replace satellite navigation",
+                "As reliable backup when technology fails",
+                "Because satellites are banned at sea"
               ],
-              "answer": 0,
+              "answer": 2,
               "why": "Paragraph B explains reliability as the reason."
             },
             {
@@ -4199,26 +4205,26 @@ window.FP_CONTENT = {
             {
               "type": "tfng",
               "kind": "Yes / No / Not Given",
-              "q": "Lighthouses are also valued as cultural landmarks.",
+              "q": "Most lighthouses should be opened to tourists.",
               "options": [
                 "Yes",
                 "No",
                 "Not Given"
               ],
-              "answer": 0,
-              "why": "Paragraph D gives the cultural argument."
+              "answer": 2,
+              "why": "Paragraph D calls them landmarks but gives no view about opening them to tourists."
             },
             {
               "type": "wordbank",
               "kind": "Sentence completion · choose a word",
               "q": "Soldiers and sailors trust lighthouses because they exist without ______.",
               "options": [
-                "power supply",
                 "software",
+                "all of these",
                 "subscriptions",
-                "all of these"
+                "power supply"
               ],
-              "answer": 3,
+              "answer": 1,
               "why": "Paragraph B lists no power supply, software or subscription."
             },
             {
@@ -4226,12 +4232,12 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "According to Paragraph C, modern lighthouses are cheaper because:",
               "options": [
-                "Solar power and automation replaced keepers",
                 "They are built from cheaper stone",
+                "They flash less often",
                 "Ships pay subscriptions",
-                "They flash less often"
+                "Solar power and automation replaced keepers"
               ],
-              "answer": 0,
+              "answer": 3,
               "why": "Solar panels, LEDs and sensors reduce costs."
             },
             {
@@ -4259,14 +4265,14 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph A.",
               "q": "Paragraph A",
               "options": [
-                "Street art was once treated as vandalism",
                 "Cities now commission street artists",
-                "Some residents fear gentrification",
-                "Young painters keep the energy alive",
                 "Street art only exists illegally",
-                "Tourists dislike murals"
+                "Tourists dislike murals",
+                "Some residents fear gentrification",
+                "Street art was once treated as vandalism",
+                "Young painters keep the energy alive"
               ],
-              "answer": 0,
+              "answer": 4,
               "why": "Paragraph A describes murals being painted over and artists fined."
             },
             {
@@ -4275,14 +4281,14 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph B.",
               "q": "Paragraph B",
               "options": [
-                "Street art was once treated as vandalism",
                 "Cities now commission street artists",
-                "Some residents fear gentrification",
-                "Young painters keep the energy alive",
                 "Street art only exists illegally",
-                "Tourists dislike murals"
+                "Tourists dislike murals",
+                "Some residents fear gentrification",
+                "Street art was once treated as vandalism",
+                "Young painters keep the energy alive"
               ],
-              "answer": 1,
+              "answer": 0,
               "why": "Paragraph B explains companies and councils commissioning artists."
             },
             {
@@ -4291,14 +4297,14 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph C.",
               "q": "Paragraph C",
               "options": [
-                "Street art was once treated as vandalism",
                 "Cities now commission street artists",
-                "Some residents fear gentrification",
-                "Young painters keep the energy alive",
                 "Street art only exists illegally",
-                "Tourists dislike murals"
+                "Tourists dislike murals",
+                "Some residents fear gentrification",
+                "Street art was once treated as vandalism",
+                "Young painters keep the energy alive"
               ],
-              "answer": 2,
+              "answer": 3,
               "why": "Paragraph C raises fears about rents and community displacement."
             },
             {
@@ -4307,14 +4313,14 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph D.",
               "q": "Paragraph D",
               "options": [
-                "Street art was once treated as vandalism",
                 "Cities now commission street artists",
-                "Some residents fear gentrification",
-                "Young painters keep the energy alive",
                 "Street art only exists illegally",
-                "Tourists dislike murals"
+                "Tourists dislike murals",
+                "Some residents fear gentrification",
+                "Street art was once treated as vandalism",
+                "Young painters keep the energy alive"
               ],
-              "answer": 3,
+              "answer": 5,
               "why": "Paragraph D notes young painters continue and people share photos."
             },
             {
@@ -4344,26 +4350,26 @@ window.FP_CONTENT = {
             {
               "type": "tfng",
               "kind": "True / False / Not Given",
-              "q": "Some residents worry murals raise rents.",
+              "q": "Street artists now earn more than traditional painters.",
               "options": [
                 "True",
                 "False",
                 "Not Given"
               ],
-              "answer": 0,
-              "why": "Paragraph C says residents fear rising rents."
+              "answer": 2,
+              "why": "Commissions are mentioned, but incomes are not compared."
             },
             {
               "type": "wordbank",
               "kind": "Sentence completion · choose a word",
               "q": "A mural can turn a dull underpass into a tourist ______.",
               "options": [
-                "destination",
+                "office",
                 "car park",
                 "prison",
-                "office"
+                "destination"
               ],
-              "answer": 0,
+              "answer": 3,
               "why": "A mural turns an underpass into a destination."
             },
             {
@@ -4371,12 +4377,12 @@ window.FP_CONTENT = {
               "kind": "Sentence completion · choose a word",
               "q": "Street artists now deal with budgets, contracts and ______.",
               "options": [
+                "secret walls",
                 "committees",
                 "paint brushes only",
-                "police fines only",
-                "secret walls"
+                "police fines only"
               ],
-              "answer": 0,
+              "answer": 1,
               "why": "Paragraph C mentions budgets, contracts and committees."
             },
             {
@@ -4420,9 +4426,9 @@ window.FP_CONTENT = {
               "q": "What is the writer's attitude to street art today?",
               "options": [
                 "Positive but aware of new problems",
+                "Certain it will disappear",
                 "Completely negative",
-                "Indifferent",
-                "Certain it will disappear"
+                "Indifferent"
               ],
               "answer": 0,
               "why": "The passage is broadly positive while noting gentrification concerns."
@@ -4511,14 +4517,14 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph A.",
           "q": "Paragraph A",
           "options": [
-            "Noodles began in ancient China",
-            "Noodle traditions adapted along trade routes",
             "Instant noodles changed modern eating",
+            "Noodle traditions adapted along trade routes",
+            "Pasta and noodles are unrelated",
+            "Noodles began in ancient China",
             "Noodles link ancient craft and industry",
-            "Noodles were invented in 1958",
-            "Pasta and noodles are unrelated"
+            "Noodles were invented in 1958"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "Paragraph A traces wheat noodles in China over 2000 years ago."
         },
         {
@@ -4527,12 +4533,12 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph B.",
           "q": "Paragraph B",
           "options": [
-            "Noodles began in ancient China",
-            "Noodle traditions adapted along trade routes",
             "Instant noodles changed modern eating",
+            "Noodle traditions adapted along trade routes",
+            "Pasta and noodles are unrelated",
+            "Noodles began in ancient China",
             "Noodles link ancient craft and industry",
-            "Noodles were invented in 1958",
-            "Pasta and noodles are unrelated"
+            "Noodles were invented in 1958"
           ],
           "answer": 1,
           "why": "Paragraph B compares Persian and Italian adaptations."
@@ -4543,14 +4549,14 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph C.",
           "q": "Paragraph C",
           "options": [
-            "Noodles began in ancient China",
-            "Noodle traditions adapted along trade routes",
             "Instant noodles changed modern eating",
+            "Noodle traditions adapted along trade routes",
+            "Pasta and noodles are unrelated",
+            "Noodles began in ancient China",
             "Noodles link ancient craft and industry",
-            "Noodles were invented in 1958",
-            "Pasta and noodles are unrelated"
+            "Noodles were invented in 1958"
           ],
-          "answer": 2,
+          "answer": 0,
           "why": "Paragraph C describes instant noodles from Japan in 1958."
         },
         {
@@ -4559,14 +4565,14 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph D.",
           "q": "Paragraph D",
           "options": [
-            "Noodles began in ancient China",
-            "Noodle traditions adapted along trade routes",
             "Instant noodles changed modern eating",
+            "Noodle traditions adapted along trade routes",
+            "Pasta and noodles are unrelated",
+            "Noodles began in ancient China",
             "Noodles link ancient craft and industry",
-            "Noodles were invented in 1958",
-            "Pasta and noodles are unrelated"
+            "Noodles were invented in 1958"
           ],
-          "answer": 3,
+          "answer": 4,
           "why": "Paragraph D notes factories and hand-pulled noodles today."
         },
         {
@@ -4584,14 +4590,14 @@ window.FP_CONTENT = {
         {
           "type": "tfng",
           "kind": "True / False / Not Given",
-          "q": "Italian pasta and Chinese noodles share the same basic principle.",
+          "q": "Persian cooks taught Italians how to make pasta.",
           "options": [
             "True",
             "False",
             "Not Given"
           ],
-          "answer": 0,
-          "why": "Paragraph B says the principle is identical."
+          "answer": 2,
+          "why": "Paragraph B describes both traditions but does not say one taught the other."
         },
         {
           "type": "tfng",
@@ -4610,12 +4616,12 @@ window.FP_CONTENT = {
           "kind": "Sentence completion · choose a word",
           "q": "Hand-pulled noodles are made by stretching ______ repeatedly.",
           "options": [
-            "dough",
-            "metal",
+            "paper",
             "rice",
-            "paper"
+            "metal",
+            "dough"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "Paragraph B describes stretching dough repeatedly."
         },
         {
@@ -4625,8 +4631,8 @@ window.FP_CONTENT = {
           "options": [
             "water",
             "oil",
-            "salt",
-            "milk"
+            "milk",
+            "salt"
           ],
           "answer": 0,
           "why": "They need only hot water."
@@ -4683,12 +4689,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "What connects ancient and modern noodle-making?",
           "options": [
-            "Flour, water and patience",
-            "Electric factories only",
+            "Imported Italian machinery",
             "Secret government recipes",
-            "Imported Italian machinery"
+            "Flour, water and patience",
+            "Electric factories only"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "Paragraph B names flour, water and patience."
         },
         {
@@ -4718,26 +4724,26 @@ window.FP_CONTENT = {
         {
           "type": "tfng",
           "kind": "True / False / Not Given",
-          "q": "Restored rivers attract insects and birds again.",
+          "q": "Restored rivers are cheaper to maintain than concrete channels.",
           "options": [
             "True",
             "False",
             "Not Given"
           ],
-          "answer": 0,
-          "why": "Paragraph B says insects return and herons nest again."
+          "answer": 2,
+          "why": "Maintenance costs are not mentioned."
         },
         {
           "type": "wordbank",
           "kind": "Sentence completion · choose a word",
           "q": "Restoration reconnects ______ plains beside rivers.",
           "options": [
+            "railway",
             "flood",
-            "airport",
             "office",
-            "railway"
+            "airport"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "Paragraph B mentions reconnecting flood plains."
         },
         {
@@ -4792,12 +4798,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "What does Paragraph D conclude?",
           "options": [
-            "Rivers are treated as living systems again",
             "Concrete channels are always best",
             "Farmers oppose all restoration",
+            "Rivers are treated as living systems again",
             "Daylighting streams is illegal"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "Paragraph D concludes rivers are living systems, not merely drains."
         },
         {
@@ -4829,12 +4835,12 @@ window.FP_CONTENT = {
           "kind": "Sentence completion · choose a word",
           "q": "Removing concrete lets water ______ and sediment settle.",
           "options": [
-            "slow",
-            "freeze",
             "boil",
-            "hide"
+            "hide",
+            "freeze",
+            "slow"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "Paragraph B says water slows and sediment settles."
         },
         {
@@ -4853,14 +4859,14 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph A.",
           "q": "Paragraph A",
           "options": [
-            "The journey to Mars takes months",
-            "Sleeping without gravity is difficult",
-            "Designers borrow from submarines and Antarctic stations",
-            "Psychology may matter more than technology",
             "Astronauts sleep standing up",
-            "Plants are forbidden in space"
+            "The journey to Mars takes months",
+            "Designers borrow from submarines and Antarctic stations",
+            "Sleeping without gravity is difficult",
+            "Plants are forbidden in space",
+            "Psychology may matter more than technology"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "Paragraph A gives the seven-month journey and confined living."
         },
         {
@@ -4869,14 +4875,14 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph B.",
           "q": "Paragraph B",
           "options": [
-            "The journey to Mars takes months",
-            "Sleeping without gravity is difficult",
-            "Designers borrow from submarines and Antarctic stations",
-            "Psychology may matter more than technology",
             "Astronauts sleep standing up",
-            "Plants are forbidden in space"
+            "The journey to Mars takes months",
+            "Designers borrow from submarines and Antarctic stations",
+            "Sleeping without gravity is difficult",
+            "Plants are forbidden in space",
+            "Psychology may matter more than technology"
           ],
-          "answer": 1,
+          "answer": 3,
           "why": "Paragraph B discusses sleeping pods and circadian rhythms."
         },
         {
@@ -4885,12 +4891,12 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph C.",
           "q": "Paragraph C",
           "options": [
-            "The journey to Mars takes months",
-            "Sleeping without gravity is difficult",
-            "Designers borrow from submarines and Antarctic stations",
-            "Psychology may matter more than technology",
             "Astronauts sleep standing up",
-            "Plants are forbidden in space"
+            "The journey to Mars takes months",
+            "Designers borrow from submarines and Antarctic stations",
+            "Sleeping without gravity is difficult",
+            "Plants are forbidden in space",
+            "Psychology may matter more than technology"
           ],
           "answer": 2,
           "why": "Paragraph C borrows from submarines and Antarctic stations."
@@ -4901,14 +4907,14 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph D.",
           "q": "Paragraph D",
           "options": [
-            "The journey to Mars takes months",
-            "Sleeping without gravity is difficult",
-            "Designers borrow from submarines and Antarctic stations",
-            "Psychology may matter more than technology",
             "Astronauts sleep standing up",
-            "Plants are forbidden in space"
+            "The journey to Mars takes months",
+            "Designers borrow from submarines and Antarctic stations",
+            "Sleeping without gravity is difficult",
+            "Plants are forbidden in space",
+            "Psychology may matter more than technology"
           ],
-          "answer": 3,
+          "answer": 5,
           "why": "Paragraph D warns conflict may be hardest, but design helps."
         },
         {
@@ -4938,26 +4944,26 @@ window.FP_CONTENT = {
         {
           "type": "tfng",
           "kind": "True / False / Not Given",
-          "q": "Plants in spacecraft improve air quality.",
+          "q": "Astronauts sleep fewer hours in space than they do on Earth.",
           "options": [
             "True",
             "False",
             "Not Given"
           ],
-          "answer": 0,
-          "why": "Paragraph C says plants improve air and provide food."
+          "answer": 2,
+          "why": "Paragraph B says sleep is a challenge, but gives no number of hours."
         },
         {
           "type": "wordbank",
           "kind": "Sentence completion · choose a word",
           "q": "Without gravity, astronauts ______ instead of lying in beds.",
           "options": [
-            "float",
             "dig",
-            "swim",
-            "hide"
+            "float",
+            "hide",
+            "swim"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "Paragraph B says astronauts float."
         },
         {
@@ -4965,12 +4971,12 @@ window.FP_CONTENT = {
           "kind": "Sentence completion · choose a word",
           "q": "Communal meals help protect crew ______.",
           "options": [
-            "morale",
             "fuel",
             "memory",
-            "gravity"
+            "gravity",
+            "morale"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "Paragraph C says communal meals protect morale."
         },
         {
@@ -5011,12 +5017,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "What is the hardest potential problem, according to psychologists?",
           "options": [
+            "Too much sunlight",
             "Conflict within the crew",
             "Lack of gravity",
-            "Shortage of food",
-            "Too much sunlight"
+            "Shortage of food"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "Paragraph D warns conflict may be the hardest problem."
         }
       ],
@@ -5032,14 +5038,14 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph A.",
               "q": "Paragraph A",
               "options": [
-                "Noodles began in ancient China",
-                "Noodle traditions adapted along trade routes",
                 "Instant noodles changed modern eating",
+                "Noodle traditions adapted along trade routes",
+                "Pasta and noodles are unrelated",
+                "Noodles began in ancient China",
                 "Noodles link ancient craft and industry",
-                "Noodles were invented in 1958",
-                "Pasta and noodles are unrelated"
+                "Noodles were invented in 1958"
               ],
-              "answer": 0,
+              "answer": 3,
               "why": "Paragraph A traces wheat noodles in China over 2000 years ago."
             },
             {
@@ -5048,12 +5054,12 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph B.",
               "q": "Paragraph B",
               "options": [
-                "Noodles began in ancient China",
-                "Noodle traditions adapted along trade routes",
                 "Instant noodles changed modern eating",
+                "Noodle traditions adapted along trade routes",
+                "Pasta and noodles are unrelated",
+                "Noodles began in ancient China",
                 "Noodles link ancient craft and industry",
-                "Noodles were invented in 1958",
-                "Pasta and noodles are unrelated"
+                "Noodles were invented in 1958"
               ],
               "answer": 1,
               "why": "Paragraph B compares Persian and Italian adaptations."
@@ -5064,14 +5070,14 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph C.",
               "q": "Paragraph C",
               "options": [
-                "Noodles began in ancient China",
-                "Noodle traditions adapted along trade routes",
                 "Instant noodles changed modern eating",
+                "Noodle traditions adapted along trade routes",
+                "Pasta and noodles are unrelated",
+                "Noodles began in ancient China",
                 "Noodles link ancient craft and industry",
-                "Noodles were invented in 1958",
-                "Pasta and noodles are unrelated"
+                "Noodles were invented in 1958"
               ],
-              "answer": 2,
+              "answer": 0,
               "why": "Paragraph C describes instant noodles from Japan in 1958."
             },
             {
@@ -5080,14 +5086,14 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph D.",
               "q": "Paragraph D",
               "options": [
-                "Noodles began in ancient China",
-                "Noodle traditions adapted along trade routes",
                 "Instant noodles changed modern eating",
+                "Noodle traditions adapted along trade routes",
+                "Pasta and noodles are unrelated",
+                "Noodles began in ancient China",
                 "Noodles link ancient craft and industry",
-                "Noodles were invented in 1958",
-                "Pasta and noodles are unrelated"
+                "Noodles were invented in 1958"
               ],
-              "answer": 3,
+              "answer": 4,
               "why": "Paragraph D notes factories and hand-pulled noodles today."
             },
             {
@@ -5105,14 +5111,14 @@ window.FP_CONTENT = {
             {
               "type": "tfng",
               "kind": "True / False / Not Given",
-              "q": "Italian pasta and Chinese noodles share the same basic principle.",
+              "q": "Persian cooks taught Italians how to make pasta.",
               "options": [
                 "True",
                 "False",
                 "Not Given"
               ],
-              "answer": 0,
-              "why": "Paragraph B says the principle is identical."
+              "answer": 2,
+              "why": "Paragraph B describes both traditions but does not say one taught the other."
             },
             {
               "type": "tfng",
@@ -5131,12 +5137,12 @@ window.FP_CONTENT = {
               "kind": "Sentence completion · choose a word",
               "q": "Hand-pulled noodles are made by stretching ______ repeatedly.",
               "options": [
-                "dough",
-                "metal",
+                "paper",
                 "rice",
-                "paper"
+                "metal",
+                "dough"
               ],
-              "answer": 0,
+              "answer": 3,
               "why": "Paragraph B describes stretching dough repeatedly."
             },
             {
@@ -5146,8 +5152,8 @@ window.FP_CONTENT = {
               "options": [
                 "water",
                 "oil",
-                "salt",
-                "milk"
+                "milk",
+                "salt"
               ],
               "answer": 0,
               "why": "They need only hot water."
@@ -5204,12 +5210,12 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "What connects ancient and modern noodle-making?",
               "options": [
-                "Flour, water and patience",
-                "Electric factories only",
+                "Imported Italian machinery",
                 "Secret government recipes",
-                "Imported Italian machinery"
+                "Flour, water and patience",
+                "Electric factories only"
               ],
-              "answer": 0,
+              "answer": 2,
               "why": "Paragraph B names flour, water and patience."
             }
           ]
@@ -5246,26 +5252,26 @@ window.FP_CONTENT = {
             {
               "type": "tfng",
               "kind": "True / False / Not Given",
-              "q": "Restored rivers attract insects and birds again.",
+              "q": "Restored rivers are cheaper to maintain than concrete channels.",
               "options": [
                 "True",
                 "False",
                 "Not Given"
               ],
-              "answer": 0,
-              "why": "Paragraph B says insects return and herons nest again."
+              "answer": 2,
+              "why": "Maintenance costs are not mentioned."
             },
             {
               "type": "wordbank",
               "kind": "Sentence completion · choose a word",
               "q": "Restoration reconnects ______ plains beside rivers.",
               "options": [
+                "railway",
                 "flood",
-                "airport",
                 "office",
-                "railway"
+                "airport"
               ],
-              "answer": 0,
+              "answer": 1,
               "why": "Paragraph B mentions reconnecting flood plains."
             },
             {
@@ -5320,12 +5326,12 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "What does Paragraph D conclude?",
               "options": [
-                "Rivers are treated as living systems again",
                 "Concrete channels are always best",
                 "Farmers oppose all restoration",
+                "Rivers are treated as living systems again",
                 "Daylighting streams is illegal"
               ],
-              "answer": 0,
+              "answer": 2,
               "why": "Paragraph D concludes rivers are living systems, not merely drains."
             },
             {
@@ -5357,12 +5363,12 @@ window.FP_CONTENT = {
               "kind": "Sentence completion · choose a word",
               "q": "Removing concrete lets water ______ and sediment settle.",
               "options": [
-                "slow",
-                "freeze",
                 "boil",
-                "hide"
+                "hide",
+                "freeze",
+                "slow"
               ],
-              "answer": 0,
+              "answer": 3,
               "why": "Paragraph B says water slows and sediment settles."
             },
             {
@@ -5388,14 +5394,14 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph A.",
               "q": "Paragraph A",
               "options": [
-                "The journey to Mars takes months",
-                "Sleeping without gravity is difficult",
-                "Designers borrow from submarines and Antarctic stations",
-                "Psychology may matter more than technology",
                 "Astronauts sleep standing up",
-                "Plants are forbidden in space"
+                "The journey to Mars takes months",
+                "Designers borrow from submarines and Antarctic stations",
+                "Sleeping without gravity is difficult",
+                "Plants are forbidden in space",
+                "Psychology may matter more than technology"
               ],
-              "answer": 0,
+              "answer": 1,
               "why": "Paragraph A gives the seven-month journey and confined living."
             },
             {
@@ -5404,14 +5410,14 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph B.",
               "q": "Paragraph B",
               "options": [
-                "The journey to Mars takes months",
-                "Sleeping without gravity is difficult",
-                "Designers borrow from submarines and Antarctic stations",
-                "Psychology may matter more than technology",
                 "Astronauts sleep standing up",
-                "Plants are forbidden in space"
+                "The journey to Mars takes months",
+                "Designers borrow from submarines and Antarctic stations",
+                "Sleeping without gravity is difficult",
+                "Plants are forbidden in space",
+                "Psychology may matter more than technology"
               ],
-              "answer": 1,
+              "answer": 3,
               "why": "Paragraph B discusses sleeping pods and circadian rhythms."
             },
             {
@@ -5420,12 +5426,12 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph C.",
               "q": "Paragraph C",
               "options": [
-                "The journey to Mars takes months",
-                "Sleeping without gravity is difficult",
-                "Designers borrow from submarines and Antarctic stations",
-                "Psychology may matter more than technology",
                 "Astronauts sleep standing up",
-                "Plants are forbidden in space"
+                "The journey to Mars takes months",
+                "Designers borrow from submarines and Antarctic stations",
+                "Sleeping without gravity is difficult",
+                "Plants are forbidden in space",
+                "Psychology may matter more than technology"
               ],
               "answer": 2,
               "why": "Paragraph C borrows from submarines and Antarctic stations."
@@ -5436,14 +5442,14 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph D.",
               "q": "Paragraph D",
               "options": [
-                "The journey to Mars takes months",
-                "Sleeping without gravity is difficult",
-                "Designers borrow from submarines and Antarctic stations",
-                "Psychology may matter more than technology",
                 "Astronauts sleep standing up",
-                "Plants are forbidden in space"
+                "The journey to Mars takes months",
+                "Designers borrow from submarines and Antarctic stations",
+                "Sleeping without gravity is difficult",
+                "Plants are forbidden in space",
+                "Psychology may matter more than technology"
               ],
-              "answer": 3,
+              "answer": 5,
               "why": "Paragraph D warns conflict may be hardest, but design helps."
             },
             {
@@ -5473,26 +5479,26 @@ window.FP_CONTENT = {
             {
               "type": "tfng",
               "kind": "True / False / Not Given",
-              "q": "Plants in spacecraft improve air quality.",
+              "q": "Astronauts sleep fewer hours in space than they do on Earth.",
               "options": [
                 "True",
                 "False",
                 "Not Given"
               ],
-              "answer": 0,
-              "why": "Paragraph C says plants improve air and provide food."
+              "answer": 2,
+              "why": "Paragraph B says sleep is a challenge, but gives no number of hours."
             },
             {
               "type": "wordbank",
               "kind": "Sentence completion · choose a word",
               "q": "Without gravity, astronauts ______ instead of lying in beds.",
               "options": [
-                "float",
                 "dig",
-                "swim",
-                "hide"
+                "float",
+                "hide",
+                "swim"
               ],
-              "answer": 0,
+              "answer": 1,
               "why": "Paragraph B says astronauts float."
             },
             {
@@ -5500,12 +5506,12 @@ window.FP_CONTENT = {
               "kind": "Sentence completion · choose a word",
               "q": "Communal meals help protect crew ______.",
               "options": [
-                "morale",
                 "fuel",
                 "memory",
-                "gravity"
+                "gravity",
+                "morale"
               ],
-              "answer": 0,
+              "answer": 3,
               "why": "Paragraph C says communal meals protect morale."
             },
             {
@@ -5546,12 +5552,12 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "What is the hardest potential problem, according to psychologists?",
               "options": [
+                "Too much sunlight",
                 "Conflict within the crew",
                 "Lack of gravity",
-                "Shortage of food",
-                "Too much sunlight"
+                "Shortage of food"
               ],
-              "answer": 0,
+              "answer": 1,
               "why": "Paragraph D warns conflict may be the hardest problem."
             }
           ]
@@ -5638,14 +5644,14 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph A.",
           "q": "Paragraph A",
           "options": [
-            "Honey has been eaten for thousands of years",
-            "Commercial hives travel to pollinate crops",
-            "Shoppers want to know honey's origin",
-            "Beekeeping needs balance to survive",
             "Honey was invented in supermarkets",
-            "Bees dislike flowers"
+            "Shoppers want to know honey's origin",
+            "Honey has been eaten for thousands of years",
+            "Bees dislike flowers",
+            "Commercial hives travel to pollinate crops",
+            "Beekeeping needs balance to survive"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "Paragraph A traces honey gathering over 9,000 years."
         },
         {
@@ -5654,14 +5660,14 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph B.",
           "q": "Paragraph B",
           "options": [
-            "Honey has been eaten for thousands of years",
-            "Commercial hives travel to pollinate crops",
-            "Shoppers want to know honey's origin",
-            "Beekeeping needs balance to survive",
             "Honey was invented in supermarkets",
-            "Bees dislike flowers"
+            "Shoppers want to know honey's origin",
+            "Honey has been eaten for thousands of years",
+            "Bees dislike flowers",
+            "Commercial hives travel to pollinate crops",
+            "Beekeeping needs balance to survive"
           ],
-          "answer": 1,
+          "answer": 4,
           "why": "Paragraph B describes trucked commercial hives pollinating orchards."
         },
         {
@@ -5670,14 +5676,14 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph C.",
           "q": "Paragraph C",
           "options": [
-            "Honey has been eaten for thousands of years",
-            "Commercial hives travel to pollinate crops",
-            "Shoppers want to know honey's origin",
-            "Beekeeping needs balance to survive",
             "Honey was invented in supermarkets",
-            "Bees dislike flowers"
+            "Shoppers want to know honey's origin",
+            "Honey has been eaten for thousands of years",
+            "Bees dislike flowers",
+            "Commercial hives travel to pollinate crops",
+            "Beekeeping needs balance to survive"
           ],
-          "answer": 2,
+          "answer": 1,
           "why": "Paragraph C covers single-origin labelling and traceability."
         },
         {
@@ -5686,14 +5692,14 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph D.",
           "q": "Paragraph D",
           "options": [
-            "Honey has been eaten for thousands of years",
-            "Commercial hives travel to pollinate crops",
-            "Shoppers want to know honey's origin",
-            "Beekeeping needs balance to survive",
             "Honey was invented in supermarkets",
-            "Bees dislike flowers"
+            "Shoppers want to know honey's origin",
+            "Honey has been eaten for thousands of years",
+            "Bees dislike flowers",
+            "Commercial hives travel to pollinate crops",
+            "Beekeeping needs balance to survive"
           ],
-          "answer": 3,
+          "answer": 5,
           "why": "Paragraph D argues for balance between hives and orchards."
         },
         {
@@ -5711,14 +5717,14 @@ window.FP_CONTENT = {
         {
           "type": "tfng",
           "kind": "True / False / Not Given",
-          "q": "A colony can produce 30 kilograms in a good season.",
+          "q": "Honey was more expensive than meat in early societies.",
           "options": [
             "True",
             "False",
             "Not Given"
           ],
-          "answer": 0,
-          "why": "Paragraph B states 30 kilograms."
+          "answer": 2,
+          "why": "Paragraph A says sweetness was rare; prices are not compared."
         },
         {
           "type": "tfng",
@@ -5737,12 +5743,12 @@ window.FP_CONTENT = {
           "kind": "Sentence completion · choose a word",
           "q": "Honey served both as food and as ______.",
           "options": [
-            "medicine",
-            "fuel",
             "paper",
-            "paint"
+            "paint",
+            "fuel",
+            "medicine"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "Paragraph A says food and medicine."
         },
         {
@@ -5751,9 +5757,9 @@ window.FP_CONTENT = {
           "q": "Consumers ask where honey ______ from.",
           "options": [
             "comes",
-            "goes",
+            "shines",
             "falls",
-            "shines"
+            "goes"
           ],
           "answer": 0,
           "why": "Customers ask where honey comes from."
@@ -5796,12 +5802,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "What does the writer conclude?",
           "options": [
-            "Beekeeping needs balance to survive",
-            "Honey should be banned",
             "Bees should never travel",
-            "Supermarkets invented honey"
+            "Supermarkets invented honey",
+            "Beekeeping needs balance to survive",
+            "Honey should be banned"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "Paragraph D concludes balance is needed."
         },
         {
@@ -5831,14 +5837,14 @@ window.FP_CONTENT = {
         {
           "type": "tfng",
           "kind": "True / False / Not Given",
-          "q": "Protected lanes encouraged nervous riders to cycle.",
+          "q": "Protected cycle lanes were cheaper to build than planners expected.",
           "options": [
             "True",
             "False",
             "Not Given"
           ],
-          "answer": 0,
-          "why": "Paragraph B says protected lanes encouraged the majority to try."
+          "answer": 2,
+          "why": "Paragraph B says the lanes encouraged riders; building costs are not given."
         },
         {
           "type": "tfng",
@@ -5857,12 +5863,12 @@ window.FP_CONTENT = {
           "kind": "Sentence completion · choose a word",
           "q": "A cycle lane moves more people using a fraction of the ______.",
           "options": [
+            "colour",
             "space",
-            "time",
             "noise",
-            "colour"
+            "time"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "Paragraph C says a fraction of the space."
         },
         {
@@ -5870,12 +5876,12 @@ window.FP_CONTENT = {
           "kind": "Sentence completion · choose a word",
           "q": "Secure parking at ______ supports cycling commuters.",
           "options": [
-            "stations",
-            "schools only",
             "mountains",
-            "rivers"
+            "rivers",
+            "stations",
+            "schools only"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "Paragraph B mentions parking at stations."
         },
         {
@@ -5917,9 +5923,9 @@ window.FP_CONTENT = {
           "q": "What was the turning point for cycling?",
           "options": [
             "Safety through protected lanes",
+            "Banning cars completely",
             "Cheaper bicycles",
-            "Higher fuel prices alone",
-            "Banning cars completely"
+            "Higher fuel prices alone"
           ],
           "answer": 0,
           "why": "Paragraph B identifies safety as the turning point."
@@ -5953,12 +5959,12 @@ window.FP_CONTENT = {
           "kind": "Sentence completion · choose a word",
           "q": "Cars produce ______ that bicycles do not.",
           "options": [
-            "exhaust",
-            "music",
             "colour",
-            "shade"
+            "music",
+            "shade",
+            "exhaust"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "Paragraph C contrasts car exhaust with cycles."
         },
         {
@@ -5978,14 +5984,14 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph A.",
           "q": "Paragraph A",
           "options": [
-            "Old-growth forests are now rare",
             "Young forests are maturing and being protected",
-            "Old forests store carbon cheaply to protect",
+            "Dead trees are useless to wildlife",
+            "Old-growth forests are now rare",
             "Forests must still serve people sustainably",
             "Logging has increased old forests",
-            "Dead trees are useless to wildlife"
+            "Old forests store carbon cheaply to protect"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "Paragraph A describes rare old-growth forests."
         },
         {
@@ -5994,14 +6000,14 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph B.",
           "q": "Paragraph B",
           "options": [
-            "Old-growth forests are now rare",
             "Young forests are maturing and being protected",
-            "Old forests store carbon cheaply to protect",
+            "Dead trees are useless to wildlife",
+            "Old-growth forests are now rare",
             "Forests must still serve people sustainably",
             "Logging has increased old forests",
-            "Dead trees are useless to wildlife"
+            "Old forests store carbon cheaply to protect"
           ],
-          "answer": 1,
+          "answer": 0,
           "why": "Paragraph B covers protection and maturing young forests."
         },
         {
@@ -6010,14 +6016,14 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph C.",
           "q": "Paragraph C",
           "options": [
-            "Old-growth forests are now rare",
             "Young forests are maturing and being protected",
-            "Old forests store carbon cheaply to protect",
+            "Dead trees are useless to wildlife",
+            "Old-growth forests are now rare",
             "Forests must still serve people sustainably",
             "Logging has increased old forests",
-            "Dead trees are useless to wildlife"
+            "Old forests store carbon cheaply to protect"
           ],
-          "answer": 2,
+          "answer": 5,
           "why": "Paragraph C gives the carbon argument for protection."
         },
         {
@@ -6026,12 +6032,12 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph D.",
           "q": "Paragraph D",
           "options": [
-            "Old-growth forests are now rare",
             "Young forests are maturing and being protected",
-            "Old forests store carbon cheaply to protect",
+            "Dead trees are useless to wildlife",
+            "Old-growth forests are now rare",
             "Forests must still serve people sustainably",
             "Logging has increased old forests",
-            "Dead trees are useless to wildlife"
+            "Old forests store carbon cheaply to protect"
           ],
           "answer": 3,
           "why": "Paragraph D balances timber needs with ecology."
@@ -6051,14 +6057,14 @@ window.FP_CONTENT = {
         {
           "type": "tfng",
           "kind": "True / False / Not Given",
-          "q": "Standing dead trees help nesting birds.",
+          "q": "Old-growth forests contain more animal species than any other habitat.",
           "options": [
             "True",
             "False",
             "Not Given"
           ],
-          "answer": 0,
-          "why": "Paragraph B says dead trees serve nesting birds."
+          "answer": 2,
+          "why": "Wildlife is mentioned in paragraph B, but habitats are not compared."
         },
         {
           "type": "tfng",
@@ -6077,12 +6083,12 @@ window.FP_CONTENT = {
           "kind": "Sentence completion · choose a word",
           "q": "Young forests develop gaps in the ______ for wildflowers.",
           "options": [
-            "canopy",
-            "soil",
             "river",
-            "roof"
+            "canopy",
+            "roof",
+            "soil"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "Paragraph B mentions canopy gaps."
         },
         {
@@ -6090,12 +6096,12 @@ window.FP_CONTENT = {
           "kind": "Sentence completion · choose a word",
           "q": "Clearing old forests releases stored ______ quickly.",
           "options": [
-            "carbon",
-            "seeds",
             "rain",
-            "shade"
+            "carbon",
+            "shade",
+            "seeds"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "Paragraph C says clearing releases carbon."
         },
         {
@@ -6137,12 +6143,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "Why protect old forests for climate reasons?",
           "options": [
-            "They store carbon that is expensive to replace",
             "They grow fastest",
+            "They produce the most timber",
             "They need no protection money",
-            "They produce the most timber"
+            "They store carbon that is expensive to replace"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "Paragraph C argues protection is cheaper per tonne."
         }
       ],
@@ -6158,14 +6164,14 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph A.",
               "q": "Paragraph A",
               "options": [
-                "Honey has been eaten for thousands of years",
-                "Commercial hives travel to pollinate crops",
-                "Shoppers want to know honey's origin",
-                "Beekeeping needs balance to survive",
                 "Honey was invented in supermarkets",
-                "Bees dislike flowers"
+                "Shoppers want to know honey's origin",
+                "Honey has been eaten for thousands of years",
+                "Bees dislike flowers",
+                "Commercial hives travel to pollinate crops",
+                "Beekeeping needs balance to survive"
               ],
-              "answer": 0,
+              "answer": 2,
               "why": "Paragraph A traces honey gathering over 9,000 years."
             },
             {
@@ -6174,14 +6180,14 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph B.",
               "q": "Paragraph B",
               "options": [
-                "Honey has been eaten for thousands of years",
-                "Commercial hives travel to pollinate crops",
-                "Shoppers want to know honey's origin",
-                "Beekeeping needs balance to survive",
                 "Honey was invented in supermarkets",
-                "Bees dislike flowers"
+                "Shoppers want to know honey's origin",
+                "Honey has been eaten for thousands of years",
+                "Bees dislike flowers",
+                "Commercial hives travel to pollinate crops",
+                "Beekeeping needs balance to survive"
               ],
-              "answer": 1,
+              "answer": 4,
               "why": "Paragraph B describes trucked commercial hives pollinating orchards."
             },
             {
@@ -6190,14 +6196,14 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph C.",
               "q": "Paragraph C",
               "options": [
-                "Honey has been eaten for thousands of years",
-                "Commercial hives travel to pollinate crops",
-                "Shoppers want to know honey's origin",
-                "Beekeeping needs balance to survive",
                 "Honey was invented in supermarkets",
-                "Bees dislike flowers"
+                "Shoppers want to know honey's origin",
+                "Honey has been eaten for thousands of years",
+                "Bees dislike flowers",
+                "Commercial hives travel to pollinate crops",
+                "Beekeeping needs balance to survive"
               ],
-              "answer": 2,
+              "answer": 1,
               "why": "Paragraph C covers single-origin labelling and traceability."
             },
             {
@@ -6206,14 +6212,14 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph D.",
               "q": "Paragraph D",
               "options": [
-                "Honey has been eaten for thousands of years",
-                "Commercial hives travel to pollinate crops",
-                "Shoppers want to know honey's origin",
-                "Beekeeping needs balance to survive",
                 "Honey was invented in supermarkets",
-                "Bees dislike flowers"
+                "Shoppers want to know honey's origin",
+                "Honey has been eaten for thousands of years",
+                "Bees dislike flowers",
+                "Commercial hives travel to pollinate crops",
+                "Beekeeping needs balance to survive"
               ],
-              "answer": 3,
+              "answer": 5,
               "why": "Paragraph D argues for balance between hives and orchards."
             },
             {
@@ -6231,14 +6237,14 @@ window.FP_CONTENT = {
             {
               "type": "tfng",
               "kind": "True / False / Not Given",
-              "q": "A colony can produce 30 kilograms in a good season.",
+              "q": "Honey was more expensive than meat in early societies.",
               "options": [
                 "True",
                 "False",
                 "Not Given"
               ],
-              "answer": 0,
-              "why": "Paragraph B states 30 kilograms."
+              "answer": 2,
+              "why": "Paragraph A says sweetness was rare; prices are not compared."
             },
             {
               "type": "tfng",
@@ -6257,12 +6263,12 @@ window.FP_CONTENT = {
               "kind": "Sentence completion · choose a word",
               "q": "Honey served both as food and as ______.",
               "options": [
-                "medicine",
-                "fuel",
                 "paper",
-                "paint"
+                "paint",
+                "fuel",
+                "medicine"
               ],
-              "answer": 0,
+              "answer": 3,
               "why": "Paragraph A says food and medicine."
             },
             {
@@ -6271,9 +6277,9 @@ window.FP_CONTENT = {
               "q": "Consumers ask where honey ______ from.",
               "options": [
                 "comes",
-                "goes",
+                "shines",
                 "falls",
-                "shines"
+                "goes"
               ],
               "answer": 0,
               "why": "Customers ask where honey comes from."
@@ -6316,12 +6322,12 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "What does the writer conclude?",
               "options": [
-                "Beekeeping needs balance to survive",
-                "Honey should be banned",
                 "Bees should never travel",
-                "Supermarkets invented honey"
+                "Supermarkets invented honey",
+                "Beekeeping needs balance to survive",
+                "Honey should be banned"
               ],
-              "answer": 0,
+              "answer": 2,
               "why": "Paragraph D concludes balance is needed."
             },
             {
@@ -6358,14 +6364,14 @@ window.FP_CONTENT = {
             {
               "type": "tfng",
               "kind": "True / False / Not Given",
-              "q": "Protected lanes encouraged nervous riders to cycle.",
+              "q": "Protected cycle lanes were cheaper to build than planners expected.",
               "options": [
                 "True",
                 "False",
                 "Not Given"
               ],
-              "answer": 0,
-              "why": "Paragraph B says protected lanes encouraged the majority to try."
+              "answer": 2,
+              "why": "Paragraph B says the lanes encouraged riders; building costs are not given."
             },
             {
               "type": "tfng",
@@ -6384,12 +6390,12 @@ window.FP_CONTENT = {
               "kind": "Sentence completion · choose a word",
               "q": "A cycle lane moves more people using a fraction of the ______.",
               "options": [
+                "colour",
                 "space",
-                "time",
                 "noise",
-                "colour"
+                "time"
               ],
-              "answer": 0,
+              "answer": 1,
               "why": "Paragraph C says a fraction of the space."
             },
             {
@@ -6397,12 +6403,12 @@ window.FP_CONTENT = {
               "kind": "Sentence completion · choose a word",
               "q": "Secure parking at ______ supports cycling commuters.",
               "options": [
-                "stations",
-                "schools only",
                 "mountains",
-                "rivers"
+                "rivers",
+                "stations",
+                "schools only"
               ],
-              "answer": 0,
+              "answer": 2,
               "why": "Paragraph B mentions parking at stations."
             },
             {
@@ -6444,9 +6450,9 @@ window.FP_CONTENT = {
               "q": "What was the turning point for cycling?",
               "options": [
                 "Safety through protected lanes",
+                "Banning cars completely",
                 "Cheaper bicycles",
-                "Higher fuel prices alone",
-                "Banning cars completely"
+                "Higher fuel prices alone"
               ],
               "answer": 0,
               "why": "Paragraph B identifies safety as the turning point."
@@ -6480,12 +6486,12 @@ window.FP_CONTENT = {
               "kind": "Sentence completion · choose a word",
               "q": "Cars produce ______ that bicycles do not.",
               "options": [
-                "exhaust",
-                "music",
                 "colour",
-                "shade"
+                "music",
+                "shade",
+                "exhaust"
               ],
-              "answer": 0,
+              "answer": 3,
               "why": "Paragraph C contrasts car exhaust with cycles."
             },
             {
@@ -6512,14 +6518,14 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph A.",
               "q": "Paragraph A",
               "options": [
-                "Old-growth forests are now rare",
                 "Young forests are maturing and being protected",
-                "Old forests store carbon cheaply to protect",
+                "Dead trees are useless to wildlife",
+                "Old-growth forests are now rare",
                 "Forests must still serve people sustainably",
                 "Logging has increased old forests",
-                "Dead trees are useless to wildlife"
+                "Old forests store carbon cheaply to protect"
               ],
-              "answer": 0,
+              "answer": 2,
               "why": "Paragraph A describes rare old-growth forests."
             },
             {
@@ -6528,14 +6534,14 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph B.",
               "q": "Paragraph B",
               "options": [
-                "Old-growth forests are now rare",
                 "Young forests are maturing and being protected",
-                "Old forests store carbon cheaply to protect",
+                "Dead trees are useless to wildlife",
+                "Old-growth forests are now rare",
                 "Forests must still serve people sustainably",
                 "Logging has increased old forests",
-                "Dead trees are useless to wildlife"
+                "Old forests store carbon cheaply to protect"
               ],
-              "answer": 1,
+              "answer": 0,
               "why": "Paragraph B covers protection and maturing young forests."
             },
             {
@@ -6544,14 +6550,14 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph C.",
               "q": "Paragraph C",
               "options": [
-                "Old-growth forests are now rare",
                 "Young forests are maturing and being protected",
-                "Old forests store carbon cheaply to protect",
+                "Dead trees are useless to wildlife",
+                "Old-growth forests are now rare",
                 "Forests must still serve people sustainably",
                 "Logging has increased old forests",
-                "Dead trees are useless to wildlife"
+                "Old forests store carbon cheaply to protect"
               ],
-              "answer": 2,
+              "answer": 5,
               "why": "Paragraph C gives the carbon argument for protection."
             },
             {
@@ -6560,12 +6566,12 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph D.",
               "q": "Paragraph D",
               "options": [
-                "Old-growth forests are now rare",
                 "Young forests are maturing and being protected",
-                "Old forests store carbon cheaply to protect",
+                "Dead trees are useless to wildlife",
+                "Old-growth forests are now rare",
                 "Forests must still serve people sustainably",
                 "Logging has increased old forests",
-                "Dead trees are useless to wildlife"
+                "Old forests store carbon cheaply to protect"
               ],
               "answer": 3,
               "why": "Paragraph D balances timber needs with ecology."
@@ -6585,14 +6591,14 @@ window.FP_CONTENT = {
             {
               "type": "tfng",
               "kind": "True / False / Not Given",
-              "q": "Standing dead trees help nesting birds.",
+              "q": "Old-growth forests contain more animal species than any other habitat.",
               "options": [
                 "True",
                 "False",
                 "Not Given"
               ],
-              "answer": 0,
-              "why": "Paragraph B says dead trees serve nesting birds."
+              "answer": 2,
+              "why": "Wildlife is mentioned in paragraph B, but habitats are not compared."
             },
             {
               "type": "tfng",
@@ -6611,12 +6617,12 @@ window.FP_CONTENT = {
               "kind": "Sentence completion · choose a word",
               "q": "Young forests develop gaps in the ______ for wildflowers.",
               "options": [
-                "canopy",
-                "soil",
                 "river",
-                "roof"
+                "canopy",
+                "roof",
+                "soil"
               ],
-              "answer": 0,
+              "answer": 1,
               "why": "Paragraph B mentions canopy gaps."
             },
             {
@@ -6624,12 +6630,12 @@ window.FP_CONTENT = {
               "kind": "Sentence completion · choose a word",
               "q": "Clearing old forests releases stored ______ quickly.",
               "options": [
-                "carbon",
-                "seeds",
                 "rain",
-                "shade"
+                "carbon",
+                "shade",
+                "seeds"
               ],
-              "answer": 0,
+              "answer": 1,
               "why": "Paragraph C says clearing releases carbon."
             },
             {
@@ -6671,12 +6677,12 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "Why protect old forests for climate reasons?",
               "options": [
-                "They store carbon that is expensive to replace",
                 "They grow fastest",
+                "They produce the most timber",
                 "They need no protection money",
-                "They produce the most timber"
+                "They store carbon that is expensive to replace"
               ],
-              "answer": 0,
+              "answer": 3,
               "why": "Paragraph C argues protection is cheaper per tonne."
             }
           ]
@@ -6766,9 +6772,9 @@ window.FP_CONTENT = {
             "Museums traditionally close before workers finish",
             "Evenings change how visitors experience art",
             "Late openings create staffing and cost problems",
-            "Late openings bring cultural and economic benefits",
+            "Children dislike museums at night",
             "Museums should close at midnight",
-            "Children dislike museums at night"
+            "Late openings bring cultural and economic benefits"
           ],
           "answer": 0,
           "why": "Paragraph A contrasts daytime hours with late openings."
@@ -6782,9 +6788,9 @@ window.FP_CONTENT = {
             "Museums traditionally close before workers finish",
             "Evenings change how visitors experience art",
             "Late openings create staffing and cost problems",
-            "Late openings bring cultural and economic benefits",
+            "Children dislike museums at night",
             "Museums should close at midnight",
-            "Children dislike museums at night"
+            "Late openings bring cultural and economic benefits"
           ],
           "answer": 1,
           "why": "Paragraph B explains how evenings change the experience."
@@ -6798,9 +6804,9 @@ window.FP_CONTENT = {
             "Museums traditionally close before workers finish",
             "Evenings change how visitors experience art",
             "Late openings create staffing and cost problems",
-            "Late openings bring cultural and economic benefits",
+            "Children dislike museums at night",
             "Museums should close at midnight",
-            "Children dislike museums at night"
+            "Late openings bring cultural and economic benefits"
           ],
           "answer": 2,
           "why": "Paragraph C lists staffing, security and fragility costs."
@@ -6814,11 +6820,11 @@ window.FP_CONTENT = {
             "Museums traditionally close before workers finish",
             "Evenings change how visitors experience art",
             "Late openings create staffing and cost problems",
-            "Late openings bring cultural and economic benefits",
+            "Children dislike museums at night",
             "Museums should close at midnight",
-            "Children dislike museums at night"
+            "Late openings bring cultural and economic benefits"
           ],
-          "answer": 3,
+          "answer": 5,
           "why": "Paragraph D covers economic and cultural benefits."
         },
         {
@@ -6848,26 +6854,26 @@ window.FP_CONTENT = {
         {
           "type": "tfng",
           "kind": "True / False / Not Given",
-          "q": "Some museums open late only monthly.",
+          "q": "The first late openings took place in the United States.",
           "options": [
             "True",
             "False",
             "Not Given"
           ],
-          "answer": 0,
-          "why": "Paragraph C mentions monthly openings."
+          "answer": 2,
+          "why": "The passage does not say where late openings began."
         },
         {
           "type": "wordbank",
           "kind": "Sentence completion · choose a word",
           "q": "Evening visitors may experience paintings less like ______.",
           "options": [
+            "shopping",
             "homework",
-            "parties",
             "lessons only",
-            "shopping"
+            "parties"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "Paragraph B compares art to homework."
         },
         {
@@ -6877,8 +6883,8 @@ window.FP_CONTENT = {
           "options": [
             "sales",
             "paintings",
-            "security",
-            "tickets only"
+            "tickets only",
+            "security"
           ],
           "answer": 0,
           "why": "Paragraph D mentions café sales."
@@ -6921,12 +6927,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "What is the writer's overall view of late openings?",
           "options": [
-            "They can be worthwhile despite costs",
-            "They should replace daytime opening",
             "They are only for tourists",
-            "They damage all artworks"
+            "They damage all artworks",
+            "They can be worthwhile despite costs",
+            "They should replace daytime opening"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "Paragraph D weighs costs against cultural value."
         },
         {
@@ -6980,12 +6986,12 @@ window.FP_CONTENT = {
           "kind": "Sentence completion · choose a word",
           "q": "Every flat map ______ something about the Earth.",
           "options": [
-            "distorts",
             "collects",
             "celebrates",
-            "erases"
+            "erases",
+            "distorts"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "Paragraph A says every flat map distorts something."
         },
         {
@@ -6993,12 +6999,12 @@ window.FP_CONTENT = {
           "kind": "Sentence completion · choose a word",
           "q": "Online tiles stretch cities near the ______.",
           "options": [
-            "edges",
             "centre only",
             "equator only",
+            "edges",
             "top only"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "Paragraph B mentions stretching at the edges."
         },
         {
@@ -7050,14 +7056,14 @@ window.FP_CONTENT = {
         {
           "type": "tfng",
           "kind": "True / False / Not Given",
-          "q": "Different projections choose different distortions.",
+          "q": "Equal-area maps are now used in most schools.",
           "options": [
             "True",
             "False",
             "Not Given"
           ],
-          "answer": 0,
-          "why": "Paragraph A says mapmakers choose different lies."
+          "answer": 2,
+          "why": "Paragraph C says teachers show several projections, not which one is most common."
         },
         {
           "type": "tfng",
@@ -7076,12 +7082,12 @@ window.FP_CONTENT = {
           "kind": "Sentence completion · choose a word",
           "q": "A good reader asks 'accurate for ______?'",
           "options": [
-            "what",
             "whom",
+            "what",
             "when",
             "where"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "Paragraph D ends with 'accurate for what?'."
         },
         {
@@ -7100,14 +7106,14 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph A.",
           "q": "Paragraph A",
           "options": [
-            "Soil microbes outnumber people on Earth",
-            "Industrial farming simplifies soil life",
             "Measuring soil biology is still difficult",
-            "Healthy soil benefits climate, water and food",
+            "Soil microbes outnumber people on Earth",
             "Microbes harm all crops",
-            "Farmers ignore soil biology"
+            "Industrial farming simplifies soil life",
+            "Farmers ignore soil biology",
+            "Healthy soil benefits climate, water and food"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "Paragraph A introduces the vast microbial world in soil."
         },
         {
@@ -7116,14 +7122,14 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph B.",
           "q": "Paragraph B",
           "options": [
-            "Soil microbes outnumber people on Earth",
-            "Industrial farming simplifies soil life",
             "Measuring soil biology is still difficult",
-            "Healthy soil benefits climate, water and food",
+            "Soil microbes outnumber people on Earth",
             "Microbes harm all crops",
-            "Farmers ignore soil biology"
+            "Industrial farming simplifies soil life",
+            "Farmers ignore soil biology",
+            "Healthy soil benefits climate, water and food"
           ],
-          "answer": 1,
+          "answer": 3,
           "why": "Paragraph B contrasts industrial simplification with diverse farming."
         },
         {
@@ -7132,14 +7138,14 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph C.",
           "q": "Paragraph C",
           "options": [
-            "Soil microbes outnumber people on Earth",
-            "Industrial farming simplifies soil life",
             "Measuring soil biology is still difficult",
-            "Healthy soil benefits climate, water and food",
+            "Soil microbes outnumber people on Earth",
             "Microbes harm all crops",
-            "Farmers ignore soil biology"
+            "Industrial farming simplifies soil life",
+            "Farmers ignore soil biology",
+            "Healthy soil benefits climate, water and food"
           ],
-          "answer": 2,
+          "answer": 0,
           "why": "Paragraph C describes measurement bottlenecks and new tests."
         },
         {
@@ -7148,14 +7154,14 @@ window.FP_CONTENT = {
           "instruction": "Choose the correct heading for paragraph D.",
           "q": "Paragraph D",
           "options": [
-            "Soil microbes outnumber people on Earth",
-            "Industrial farming simplifies soil life",
             "Measuring soil biology is still difficult",
-            "Healthy soil benefits climate, water and food",
+            "Soil microbes outnumber people on Earth",
             "Microbes harm all crops",
-            "Farmers ignore soil biology"
+            "Industrial farming simplifies soil life",
+            "Farmers ignore soil biology",
+            "Healthy soil benefits climate, water and food"
           ],
-          "answer": 3,
+          "answer": 5,
           "why": "Paragraph D links soil health to climate, water and food."
         },
         {
@@ -7173,14 +7179,14 @@ window.FP_CONTENT = {
         {
           "type": "tfng",
           "kind": "True / False / Not Given",
-          "q": "Deep tillage favours a narrow set of organisms.",
+          "q": "Portable soil tests are more accurate than DNA sequencing.",
           "options": [
             "True",
             "False",
             "Not Given"
           ],
-          "answer": 0,
-          "why": "Paragraph B says monoculture and tillage favour narrow sets."
+          "answer": 2,
+          "why": "Paragraph C says portable tests are fast; accuracy is not compared."
         },
         {
           "type": "tfng",
@@ -7199,12 +7205,12 @@ window.FP_CONTENT = {
           "kind": "Sentence completion · choose a word",
           "q": "Bacteria ______ nitrogen that plants need.",
           "options": [
-            "fix",
-            "sell",
+            "copy",
             "hide",
-            "copy"
+            "sell",
+            "fix"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "Paragraph A says bacteria fix nitrogen."
         },
         {
@@ -7212,12 +7218,12 @@ window.FP_CONTENT = {
           "kind": "Sentence completion · choose a word",
           "q": "Portable tests estimate microbial ______ in the field.",
           "options": [
-            "biomass",
             "colour",
+            "age",
             "weight only",
-            "age"
+            "biomass"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "Paragraph C mentions microbial biomass."
         },
         {
@@ -7258,12 +7264,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "According to the passage, soil microbes are important because they:",
           "options": [
-            "Support farming, climate and water systems",
-            "Replace all fertilisers completely",
+            "Harm plant roots",
             "Only live in laboratories",
-            "Harm plant roots"
+            "Support farming, climate and water systems",
+            "Replace all fertilisers completely"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "Paragraphs A and D describe their wide importance."
         }
       ],
@@ -7282,9 +7288,9 @@ window.FP_CONTENT = {
                 "Museums traditionally close before workers finish",
                 "Evenings change how visitors experience art",
                 "Late openings create staffing and cost problems",
-                "Late openings bring cultural and economic benefits",
+                "Children dislike museums at night",
                 "Museums should close at midnight",
-                "Children dislike museums at night"
+                "Late openings bring cultural and economic benefits"
               ],
               "answer": 0,
               "why": "Paragraph A contrasts daytime hours with late openings."
@@ -7298,9 +7304,9 @@ window.FP_CONTENT = {
                 "Museums traditionally close before workers finish",
                 "Evenings change how visitors experience art",
                 "Late openings create staffing and cost problems",
-                "Late openings bring cultural and economic benefits",
+                "Children dislike museums at night",
                 "Museums should close at midnight",
-                "Children dislike museums at night"
+                "Late openings bring cultural and economic benefits"
               ],
               "answer": 1,
               "why": "Paragraph B explains how evenings change the experience."
@@ -7314,9 +7320,9 @@ window.FP_CONTENT = {
                 "Museums traditionally close before workers finish",
                 "Evenings change how visitors experience art",
                 "Late openings create staffing and cost problems",
-                "Late openings bring cultural and economic benefits",
+                "Children dislike museums at night",
                 "Museums should close at midnight",
-                "Children dislike museums at night"
+                "Late openings bring cultural and economic benefits"
               ],
               "answer": 2,
               "why": "Paragraph C lists staffing, security and fragility costs."
@@ -7330,11 +7336,11 @@ window.FP_CONTENT = {
                 "Museums traditionally close before workers finish",
                 "Evenings change how visitors experience art",
                 "Late openings create staffing and cost problems",
-                "Late openings bring cultural and economic benefits",
+                "Children dislike museums at night",
                 "Museums should close at midnight",
-                "Children dislike museums at night"
+                "Late openings bring cultural and economic benefits"
               ],
-              "answer": 3,
+              "answer": 5,
               "why": "Paragraph D covers economic and cultural benefits."
             },
             {
@@ -7364,26 +7370,26 @@ window.FP_CONTENT = {
             {
               "type": "tfng",
               "kind": "True / False / Not Given",
-              "q": "Some museums open late only monthly.",
+              "q": "The first late openings took place in the United States.",
               "options": [
                 "True",
                 "False",
                 "Not Given"
               ],
-              "answer": 0,
-              "why": "Paragraph C mentions monthly openings."
+              "answer": 2,
+              "why": "The passage does not say where late openings began."
             },
             {
               "type": "wordbank",
               "kind": "Sentence completion · choose a word",
               "q": "Evening visitors may experience paintings less like ______.",
               "options": [
+                "shopping",
                 "homework",
-                "parties",
                 "lessons only",
-                "shopping"
+                "parties"
               ],
-              "answer": 0,
+              "answer": 1,
               "why": "Paragraph B compares art to homework."
             },
             {
@@ -7393,8 +7399,8 @@ window.FP_CONTENT = {
               "options": [
                 "sales",
                 "paintings",
-                "security",
-                "tickets only"
+                "tickets only",
+                "security"
               ],
               "answer": 0,
               "why": "Paragraph D mentions café sales."
@@ -7437,12 +7443,12 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "What is the writer's overall view of late openings?",
               "options": [
-                "They can be worthwhile despite costs",
-                "They should replace daytime opening",
                 "They are only for tourists",
-                "They damage all artworks"
+                "They damage all artworks",
+                "They can be worthwhile despite costs",
+                "They should replace daytime opening"
               ],
-              "answer": 0,
+              "answer": 2,
               "why": "Paragraph D weighs costs against cultural value."
             },
             {
@@ -7503,12 +7509,12 @@ window.FP_CONTENT = {
               "kind": "Sentence completion · choose a word",
               "q": "Every flat map ______ something about the Earth.",
               "options": [
-                "distorts",
                 "collects",
                 "celebrates",
-                "erases"
+                "erases",
+                "distorts"
               ],
-              "answer": 0,
+              "answer": 3,
               "why": "Paragraph A says every flat map distorts something."
             },
             {
@@ -7516,12 +7522,12 @@ window.FP_CONTENT = {
               "kind": "Sentence completion · choose a word",
               "q": "Online tiles stretch cities near the ______.",
               "options": [
-                "edges",
                 "centre only",
                 "equator only",
+                "edges",
                 "top only"
               ],
-              "answer": 0,
+              "answer": 2,
               "why": "Paragraph B mentions stretching at the edges."
             },
             {
@@ -7573,14 +7579,14 @@ window.FP_CONTENT = {
             {
               "type": "tfng",
               "kind": "True / False / Not Given",
-              "q": "Different projections choose different distortions.",
+              "q": "Equal-area maps are now used in most schools.",
               "options": [
                 "True",
                 "False",
                 "Not Given"
               ],
-              "answer": 0,
-              "why": "Paragraph A says mapmakers choose different lies."
+              "answer": 2,
+              "why": "Paragraph C says teachers show several projections, not which one is most common."
             },
             {
               "type": "tfng",
@@ -7599,12 +7605,12 @@ window.FP_CONTENT = {
               "kind": "Sentence completion · choose a word",
               "q": "A good reader asks 'accurate for ______?'",
               "options": [
-                "what",
                 "whom",
+                "what",
                 "when",
                 "where"
               ],
-              "answer": 0,
+              "answer": 1,
               "why": "Paragraph D ends with 'accurate for what?'."
             },
             {
@@ -7630,14 +7636,14 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph A.",
               "q": "Paragraph A",
               "options": [
-                "Soil microbes outnumber people on Earth",
-                "Industrial farming simplifies soil life",
                 "Measuring soil biology is still difficult",
-                "Healthy soil benefits climate, water and food",
+                "Soil microbes outnumber people on Earth",
                 "Microbes harm all crops",
-                "Farmers ignore soil biology"
+                "Industrial farming simplifies soil life",
+                "Farmers ignore soil biology",
+                "Healthy soil benefits climate, water and food"
               ],
-              "answer": 0,
+              "answer": 1,
               "why": "Paragraph A introduces the vast microbial world in soil."
             },
             {
@@ -7646,14 +7652,14 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph B.",
               "q": "Paragraph B",
               "options": [
-                "Soil microbes outnumber people on Earth",
-                "Industrial farming simplifies soil life",
                 "Measuring soil biology is still difficult",
-                "Healthy soil benefits climate, water and food",
+                "Soil microbes outnumber people on Earth",
                 "Microbes harm all crops",
-                "Farmers ignore soil biology"
+                "Industrial farming simplifies soil life",
+                "Farmers ignore soil biology",
+                "Healthy soil benefits climate, water and food"
               ],
-              "answer": 1,
+              "answer": 3,
               "why": "Paragraph B contrasts industrial simplification with diverse farming."
             },
             {
@@ -7662,14 +7668,14 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph C.",
               "q": "Paragraph C",
               "options": [
-                "Soil microbes outnumber people on Earth",
-                "Industrial farming simplifies soil life",
                 "Measuring soil biology is still difficult",
-                "Healthy soil benefits climate, water and food",
+                "Soil microbes outnumber people on Earth",
                 "Microbes harm all crops",
-                "Farmers ignore soil biology"
+                "Industrial farming simplifies soil life",
+                "Farmers ignore soil biology",
+                "Healthy soil benefits climate, water and food"
               ],
-              "answer": 2,
+              "answer": 0,
               "why": "Paragraph C describes measurement bottlenecks and new tests."
             },
             {
@@ -7678,14 +7684,14 @@ window.FP_CONTENT = {
               "instruction": "Choose the correct heading for paragraph D.",
               "q": "Paragraph D",
               "options": [
-                "Soil microbes outnumber people on Earth",
-                "Industrial farming simplifies soil life",
                 "Measuring soil biology is still difficult",
-                "Healthy soil benefits climate, water and food",
+                "Soil microbes outnumber people on Earth",
                 "Microbes harm all crops",
-                "Farmers ignore soil biology"
+                "Industrial farming simplifies soil life",
+                "Farmers ignore soil biology",
+                "Healthy soil benefits climate, water and food"
               ],
-              "answer": 3,
+              "answer": 5,
               "why": "Paragraph D links soil health to climate, water and food."
             },
             {
@@ -7703,14 +7709,14 @@ window.FP_CONTENT = {
             {
               "type": "tfng",
               "kind": "True / False / Not Given",
-              "q": "Deep tillage favours a narrow set of organisms.",
+              "q": "Portable soil tests are more accurate than DNA sequencing.",
               "options": [
                 "True",
                 "False",
                 "Not Given"
               ],
-              "answer": 0,
-              "why": "Paragraph B says monoculture and tillage favour narrow sets."
+              "answer": 2,
+              "why": "Paragraph C says portable tests are fast; accuracy is not compared."
             },
             {
               "type": "tfng",
@@ -7729,12 +7735,12 @@ window.FP_CONTENT = {
               "kind": "Sentence completion · choose a word",
               "q": "Bacteria ______ nitrogen that plants need.",
               "options": [
-                "fix",
-                "sell",
+                "copy",
                 "hide",
-                "copy"
+                "sell",
+                "fix"
               ],
-              "answer": 0,
+              "answer": 3,
               "why": "Paragraph A says bacteria fix nitrogen."
             },
             {
@@ -7742,12 +7748,12 @@ window.FP_CONTENT = {
               "kind": "Sentence completion · choose a word",
               "q": "Portable tests estimate microbial ______ in the field.",
               "options": [
-                "biomass",
                 "colour",
+                "age",
                 "weight only",
-                "age"
+                "biomass"
               ],
-              "answer": 0,
+              "answer": 3,
               "why": "Paragraph C mentions microbial biomass."
             },
             {
@@ -7788,12 +7794,12 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "According to the passage, soil microbes are important because they:",
               "options": [
-                "Support farming, climate and water systems",
-                "Replace all fertilisers completely",
+                "Harm plant roots",
                 "Only live in laboratories",
-                "Harm plant roots"
+                "Support farming, climate and water systems",
+                "Replace all fertilisers completely"
               ],
-              "answer": 0,
+              "answer": 2,
               "why": "Paragraphs A and D describe their wide importance."
             }
           ]
@@ -7868,6 +7874,1178 @@ window.FP_CONTENT = {
       "about": "Original Academic-style paper: late museums, map projections and soil microbes. Not official IELTS material."
     },
     {
+      "id": "read-aral-07",
+      "skill": "Reading",
+      "title": "Academic Reading Mock 07 · Exam length",
+      "level": "Upper-Intermediate · Advanced",
+      "duration": 60,
+      "examLength": true,
+      "passages": [
+        {
+          "title": "The sea that walked away",
+          "category": "Environment",
+          "passage": "<p><b>A.</b> In 1960 the Aral Sea, lying between what are now Kazakhstan and Uzbekistan, was the fourth-largest lake in the world. It covered roughly 68,000 square kilometres, an area larger than Latvia, and supported fishing fleets on both its northern and southern shores. In the Uzbek port of Moynaq, canneries worked through the year and ferries carried passengers across open water. Anyone standing on the harbour wall then would have found it hard to believe that, within a single lifetime, the nearest water would be more than a hundred kilometres away.</p><p><b>B.</b> The lake had no outlet. It was filled by two great rivers, the Amu Darya and the Syr Darya, which begin as snow and ice in the mountains to the south-east and cross some of the driest land in Asia. Under natural conditions the water they delivered each year was balanced almost exactly by the water that evaporated from the surface. A system of this kind is stable only as long as nothing interferes with the supply, and in the middle of the twentieth century the supply was interfered with on an enormous scale.</p><p><b>C.</b> Soviet planners wanted the region to grow cotton. Cotton needs a long, hot summer, which Central Asia has, and a great deal of water, which for the most part it does not. Engineers therefore extended canals into the desert to bring the rivers to the fields. In terms of production the scheme succeeded, and cotton became the foundation of the regional economy. The canals, however, were often simple trenches dug in sand, without any lining, and a large share of the water soaked away before it reached a single plant. By the 1980s, in some years, almost none of the flow of either river arrived at the lake.</p><p><b>D.</b> The shoreline began to retreat. As the volume of water fell, the salt dissolved in it became more concentrated, and by the end of the century the southern part of the lake was considerably saltier than the ocean. Native freshwater species could not survive. The commercial catch, which had been measured in tens of thousands of tonnes a year, collapsed to nothing by the early 1980s. For a short time the canneries at Moynaq were kept open with fish brought by rail from distant seas, but this was a political gesture rather than a business, and it did not last. Trawlers were left where they had settled, and their rusting hulls still stand in rows on what has become desert.</p><p><b>E.</b> The damage was not limited to fishing. The exposed seabed, now known as the Aralkum, is covered with a crust of salt mixed with the residue of agricultural chemicals washed down the rivers over decades. Strong winds lift this material and carry it for hundreds of kilometres, where it settles on crops and is breathed in by people. Doctors in the surrounding districts have recorded high rates of respiratory illness and anaemia. Even the weather altered. A large body of water moderates the temperature of the land around it; with that influence gone, local summers became hotter, winters colder and the growing season shorter.</p><p><b>F.</b> Recovery has been possible in one place. In 2005 Kazakhstan, with support from the World Bank, completed the Kokaral dam, a low barrier thirteen kilometres long that separates the small northern part of the lake from the much larger southern basin. Water from the Syr Darya, which had been spilling southwards and evaporating, was held back instead. The results arrived faster than engineers had predicted: the level rose by more than three metres within about a year. Salinity dropped, freshwater fish returned from the river, and by the following decade annual catches had climbed back to several thousand tonnes. Villages that had been emptying began to attract families again.</p><p><b>G.</b> No comparable solution exists in the south, where the basin is broader and shallower and the Amu Darya rarely reaches it at all. There, efforts have turned from restoring the water to managing the land. Uzbekistan has planted large areas of the dry seabed with saxaul, a hardy desert shrub whose roots hold the surface in place. A mature plant can fix several tonnes of sand, and its branches slow the wind near the ground. Nobody involved claims that a forest of shrubs replaces a sea. What it may do is reduce the dust, and for the communities downwind that is the more urgent goal.</p><p><b>H.</b> The Aral Sea is frequently presented as a natural tragedy, yet nothing about it was natural, and very little was unforeseen. Some of the planners who approved the canals expected the lake to shrink and judged that cotton was worth more than fish. Its real lesson may therefore concern accounting rather than engineering: the benefits of the project were counted carefully and the costs were noted, then set aside.</p>",
+          "questions": [
+            {
+              "type": "tfng",
+              "kind": "True / False / Not Given",
+              "q": "In 1960 only three lakes in the world were larger than the Aral Sea.",
+              "options": [
+                "True",
+                "False",
+                "Not Given"
+              ],
+              "answer": 0,
+              "why": "Paragraph A: it was the fourth-largest lake in the world, so exactly three were larger."
+            },
+            {
+              "type": "tfng",
+              "kind": "True / False / Not Given",
+              "q": "A third river flowed out of the Aral Sea and carried salt away.",
+              "options": [
+                "True",
+                "False",
+                "Not Given"
+              ],
+              "answer": 1,
+              "why": "Paragraph B: \"The lake had no outlet.\""
+            },
+            {
+              "type": "tfng",
+              "kind": "True / False / Not Given",
+              "q": "Cotton was grown in the region for the first time in the twentieth century.",
+              "options": [
+                "True",
+                "False",
+                "Not Given"
+              ],
+              "answer": 2,
+              "why": "Paragraph C says planners wanted cotton grown, but never says whether it had been grown there earlier."
+            },
+            {
+              "type": "tfng",
+              "kind": "True / False / Not Given",
+              "q": "Much of the water in the canals was lost before it reached the fields.",
+              "options": [
+                "True",
+                "False",
+                "Not Given"
+              ],
+              "answer": 0,
+              "why": "Paragraph C: the unlined canals let a large share soak away before it reached a plant."
+            },
+            {
+              "type": "tfng",
+              "kind": "True / False / Not Given",
+              "q": "The canneries at Moynaq closed as soon as the local catch disappeared.",
+              "options": [
+                "True",
+                "False",
+                "Not Given"
+              ],
+              "answer": 1,
+              "why": "Paragraph D: they were kept open for a short time with fish brought by rail."
+            },
+            {
+              "type": "tfng",
+              "kind": "True / False / Not Given",
+              "q": "The Kokaral dam cost less than engineers had expected.",
+              "options": [
+                "True",
+                "False",
+                "Not Given"
+              ],
+              "answer": 2,
+              "why": "Paragraph F says results came faster than predicted; the cost is not mentioned."
+            },
+            {
+              "type": "tfng",
+              "kind": "True / False / Not Given",
+              "q": "Uzbekistan is trying to refill the southern basin with water.",
+              "options": [
+                "True",
+                "False",
+                "Not Given"
+              ],
+              "answer": 1,
+              "why": "Paragraph G: efforts have turned from restoring the water to managing the land."
+            },
+            {
+              "type": "fill",
+              "kind": "Completion · write your answer",
+              "instruction": "Write NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage.",
+              "q": "The dry seabed is covered by a crust of ______ and chemical residue.",
+              "answerText": "salt",
+              "aliases": [
+                "salt"
+              ],
+              "why": "Paragraph E: \"a crust of salt mixed with the residue of agricultural chemicals\"."
+            },
+            {
+              "type": "fill",
+              "kind": "Completion · write your answer",
+              "instruction": "Write NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage.",
+              "q": "Without the lake, the local growing season became ______.",
+              "answerText": "shorter",
+              "aliases": [
+                "shorter"
+              ],
+              "why": "Paragraph E: summers hotter, winters colder \"and the growing season shorter\"."
+            },
+            {
+              "type": "fill",
+              "kind": "Completion · write your answer",
+              "instruction": "Write NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage.",
+              "q": "The Kokaral dam is ______ kilometres long.",
+              "answerText": "thirteen",
+              "aliases": [
+                "13",
+                "thirteen"
+              ],
+              "why": "Paragraph F: \"a low barrier thirteen kilometres long\"."
+            },
+            {
+              "type": "fill",
+              "kind": "Completion · write your answer",
+              "instruction": "Write NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage.",
+              "q": "After the dam was built, the water level rose by more than three ______.",
+              "answerText": "metres",
+              "aliases": [
+                "meters",
+                "metres",
+                "metre",
+                "meter"
+              ],
+              "why": "Paragraph F: \"the level rose by more than three metres\"."
+            },
+            {
+              "type": "fill",
+              "kind": "Completion · write your answer",
+              "instruction": "Write NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage.",
+              "q": "The ______ of the saxaul shrub hold the sandy surface in place.",
+              "answerText": "roots",
+              "aliases": [
+                "root",
+                "roots"
+              ],
+              "why": "Paragraph G: \"whose roots hold the surface in place\"."
+            },
+            {
+              "type": "fill",
+              "kind": "Completion · write your answer",
+              "instruction": "Write NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage.",
+              "q": "The writer suggests that the main lesson is about ______, not engineering.",
+              "answerText": "accounting",
+              "aliases": [
+                "accounting"
+              ],
+              "why": "Paragraph H: the lesson \"may concern accounting rather than engineering\"."
+            }
+          ]
+        },
+        {
+          "title": "The case for forgetting",
+          "category": "Psychology & learning",
+          "passage": "<p><b>A.</b> In the early 1880s a German scholar named Hermann Ebbinghaus began an experiment with only one participant: himself. He composed more than two thousand syllables that carried no meaning, arranged them in lists, and learned each list until he could recite it perfectly. Then he waited, for twenty minutes, an hour, a day, a month, and measured how much effort it took to learn the same list again. The pattern he found has since been repeated many times. Memory fades steeply at first and then more and more slowly. Within a day, most of what he had learned was gone; what remained after a week, however, tended to stay. Ebbinghaus also noticed something less famous and more useful. When he spread his practice over several days, he needed far fewer repetitions than when he completed it in a single session.</p><p><b>B.</b> This second discovery, now called the spacing effect, is among the most reliable findings in the study of learning. It is also among the most widely ignored, and the reason is that it feels wrong. A student who reads a chapter three times in one evening finds the third reading smooth and easy, and interprets this fluency as knowledge. It is not. The text has become familiar, which is a different thing from being available when the book is closed. A student who returns to the chapter after four days finds the experience uncomfortable, because much of it has slipped away, and concludes that the method has failed. In fact the effort of recovering what has almost been lost is precisely what makes it stronger.</p><p><b>C.</b> Psychologists have a name for obstacles of this type: desirable difficulties. The best studied is the act of retrieval. In a well-known American study published in 2006, one group of students read a short passage repeatedly, while another read it once and then tried to write down everything they could recall. Five minutes later, those who had reread the passage did slightly better. A week later the position was reversed, and by a wide margin. Being tested had not simply revealed what the second group knew; it had changed what they knew. This is why many researchers now argue that a quiz should be regarded as a way of studying and not merely as a way of giving grades.</p><p><b>D.</b> A further difficulty worth adding is variety. Textbooks generally present one type of problem at a time: twenty questions on one rule, followed by twenty on the next. Learners make quick progress, since every question in the set is solved in the same way. An examination, by contrast, does not announce which rule applies. When mathematics students are given the same exercises in a shuffled order, they make more mistakes during practice but perform considerably better in later tests. They have been forced to practise the decision as well as the procedure. Similar benefits have been reported for people learning to identify birds, to recognise the style of a painter and to hit a ball.</p><p><b>E.</b> None of this means that longer gaps are always better. If the interval is so short that nothing has been forgotten, the review is wasted; if it is so long that nothing can be recovered, the learner is starting again. Most research suggests that the ideal gap depends on how long the knowledge must last. Somebody preparing for an examination in a month might return to the material after about a week, whereas somebody who hopes to remember it for years should allow several weeks or even months. Modern flashcard programs automate this calculation. Each time the user answers correctly, the card is postponed a little longer; each time the answer is wrong, it comes back soon.</p><p><b>F.</b> If the evidence is so strong, why do classrooms look much as they did a generation ago? Part of the answer is practical. Courses are organised in units, each finished and examined before the next begins, and a teacher who revisits old material must take time from new material. Part of it is psychological. Methods that slow learners down produce worse results in the short term, and schools, parents and students all tend to judge by what they can see this week. Teachers who have introduced spaced and mixed practice often report that the hardest task is not designing it but persuading their classes to trust it. The learner has to accept that forgetting a little is not the opposite of learning but one of its stages.</p>",
+          "questions": [
+            {
+              "type": "matching",
+              "kind": "Matching headings",
+              "instruction": "Choose the correct heading for paragraph A.",
+              "q": "Paragraph A",
+              "options": [
+                "Mixing topics instead of blocking them",
+                "The role of sleep in forming memories",
+                "An experiment with lists of meaningless syllables",
+                "Why schools have been slow to change",
+                "The danger of leaving gaps that are too long or too short",
+                "How technology has replaced the teacher",
+                "A test that improves what it measures",
+                "Why a comfortable method misleads learners"
+              ],
+              "answer": 2,
+              "why": "Paragraph A describes Ebbinghaus learning lists of syllables without meaning."
+            },
+            {
+              "type": "matching",
+              "kind": "Matching headings",
+              "instruction": "Choose the correct heading for paragraph B.",
+              "q": "Paragraph B",
+              "options": [
+                "Mixing topics instead of blocking them",
+                "The role of sleep in forming memories",
+                "An experiment with lists of meaningless syllables",
+                "Why schools have been slow to change",
+                "The danger of leaving gaps that are too long or too short",
+                "How technology has replaced the teacher",
+                "A test that improves what it measures",
+                "Why a comfortable method misleads learners"
+              ],
+              "answer": 7,
+              "why": "Paragraph B: rereading feels smooth, and that fluency is mistaken for knowledge."
+            },
+            {
+              "type": "matching",
+              "kind": "Matching headings",
+              "instruction": "Choose the correct heading for paragraph C.",
+              "q": "Paragraph C",
+              "options": [
+                "Mixing topics instead of blocking them",
+                "The role of sleep in forming memories",
+                "An experiment with lists of meaningless syllables",
+                "Why schools have been slow to change",
+                "The danger of leaving gaps that are too long or too short",
+                "How technology has replaced the teacher",
+                "A test that improves what it measures",
+                "Why a comfortable method misleads learners"
+              ],
+              "answer": 6,
+              "why": "Paragraph C: being tested changed — improved — what students knew."
+            },
+            {
+              "type": "matching",
+              "kind": "Matching headings",
+              "instruction": "Choose the correct heading for paragraph D.",
+              "q": "Paragraph D",
+              "options": [
+                "Mixing topics instead of blocking them",
+                "The role of sleep in forming memories",
+                "An experiment with lists of meaningless syllables",
+                "Why schools have been slow to change",
+                "The danger of leaving gaps that are too long or too short",
+                "How technology has replaced the teacher",
+                "A test that improves what it measures",
+                "Why a comfortable method misleads learners"
+              ],
+              "answer": 0,
+              "why": "Paragraph D compares shuffled exercises with blocks of one problem type."
+            },
+            {
+              "type": "matching",
+              "kind": "Matching headings",
+              "instruction": "Choose the correct heading for paragraph E.",
+              "q": "Paragraph E",
+              "options": [
+                "Mixing topics instead of blocking them",
+                "The role of sleep in forming memories",
+                "An experiment with lists of meaningless syllables",
+                "Why schools have been slow to change",
+                "The danger of leaving gaps that are too long or too short",
+                "How technology has replaced the teacher",
+                "A test that improves what it measures",
+                "Why a comfortable method misleads learners"
+              ],
+              "answer": 4,
+              "why": "Paragraph E: gaps that are too short waste the review; too long means starting again."
+            },
+            {
+              "type": "matching",
+              "kind": "Matching headings",
+              "instruction": "Choose the correct heading for paragraph F.",
+              "q": "Paragraph F",
+              "options": [
+                "Mixing topics instead of blocking them",
+                "The role of sleep in forming memories",
+                "An experiment with lists of meaningless syllables",
+                "Why schools have been slow to change",
+                "The danger of leaving gaps that are too long or too short",
+                "How technology has replaced the teacher",
+                "A test that improves what it measures",
+                "Why a comfortable method misleads learners"
+              ],
+              "answer": 3,
+              "why": "Paragraph F explains practical and psychological reasons classrooms have not changed."
+            },
+            {
+              "type": "mcq",
+              "kind": "Multiple choice",
+              "q": "What did Ebbinghaus find about the speed of forgetting?",
+              "options": [
+                "It is constant from day to day",
+                "It is fastest soon after learning",
+                "It depends on the meaning of the material",
+                "It increases after about a week"
+              ],
+              "answer": 1,
+              "why": "Paragraph A: memory \"fades steeply at first and then more and more slowly\"."
+            },
+            {
+              "type": "mcq",
+              "kind": "Multiple choice",
+              "q": "In the 2006 study, the students who reread the passage",
+              "options": [
+                "refused to take the final test",
+                "wrote down what they remembered",
+                "performed better after five minutes",
+                "performed better after a week"
+              ],
+              "answer": 2,
+              "why": "Paragraph C: five minutes later, those who had reread did slightly better; a week later this reversed."
+            },
+            {
+              "type": "mcq",
+              "kind": "Multiple choice",
+              "q": "Why does a shuffled order of exercises help mathematics students?",
+              "options": [
+                "It reduces the number of mistakes in practice",
+                "It makes practice sessions shorter",
+                "It lets them skip easy questions",
+                "It makes them choose which method to use"
+              ],
+              "answer": 3,
+              "why": "Paragraph D: they practise \"the decision as well as the procedure\"."
+            },
+            {
+              "type": "fill",
+              "kind": "Completion · write your answer",
+              "instruction": "Write NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage.",
+              "q": "Obstacles that improve learning are known as desirable ______.",
+              "answerText": "difficulties",
+              "aliases": [
+                "difficulties",
+                "difficulty"
+              ],
+              "why": "Paragraph C: \"desirable difficulties\"."
+            },
+            {
+              "type": "fill",
+              "kind": "Completion · write your answer",
+              "instruction": "Write NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage.",
+              "q": "The best gap depends on how long the ______ must last.",
+              "answerText": "knowledge",
+              "aliases": [
+                "knowledge"
+              ],
+              "why": "Paragraph E: \"the ideal gap depends on how long the knowledge must last\"."
+            },
+            {
+              "type": "fill",
+              "kind": "Completion · write your answer",
+              "instruction": "Write NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage.",
+              "q": "Flashcard programs ______ a card for longer after each correct answer.",
+              "answerText": "postpone",
+              "aliases": [
+                "postpone",
+                "postponed"
+              ],
+              "why": "Paragraph E: \"the card is postponed a little longer\"."
+            },
+            {
+              "type": "fill",
+              "kind": "Completion · write your answer",
+              "instruction": "Write NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage.",
+              "q": "Teachers say the hardest task is persuading students to ______ the method.",
+              "answerText": "trust",
+              "aliases": [
+                "trust"
+              ],
+              "why": "Paragraph F: \"persuading their classes to trust it\"."
+            }
+          ]
+        },
+        {
+          "title": "Listening to the city",
+          "category": "Society & planning",
+          "passage": "<p><b>A.</b> Ask people what they dislike about living in a city and noise will appear near the top of the list. Ask what they would miss if they moved to the country, and many will describe sounds: a market in the morning, a tram turning a corner, voices below an open window. This contradiction ought to trouble anyone who makes policy about urban noise, yet for most of the past fifty years it has been ignored. Noise has been treated as a form of pollution, to be measured in decibels and reduced wherever possible. I want to argue that this approach, although it has achieved a good deal, is no longer good enough.</p><p><b>B.</b> Let me begin with what it has achieved. The case against excessive noise is beyond serious dispute. Long-term exposure to traffic is associated with disturbed sleep, raised blood pressure and heart disease, and the World Health Organization ranks it among the leading environmental threats to health in Europe. Limits on vehicles, quieter road surfaces and restrictions on night flights have improved millions of lives. Anyone who suggests that such rules are unnecessary has probably never tried to put a child to bed beside a motorway.</p><p><b>C.</b> The weakness of the approach lies in its favourite instrument. A sound-level meter reports how much energy is arriving at a microphone. It does not know whether that energy comes from a fountain or a generator, although the two may produce exactly the same reading, and although nobody has ever paid extra for a hotel room overlooking a generator. Studies in which people rate recorded sounds have shown repeatedly that loudness explains only part of their response. What the sound is, whether it seems to belong in its surroundings, and whether the listener feels any control over it matter at least as much. To manage a city's sound by decibels alone is like judging its restaurants by the weight of the food.</p><p><b>D.</b> An alternative has been developing since the late 1960s, when the Canadian composer R. Murray Schafer popularised the word soundscape to describe the acoustic environment as it is perceived by the people in it. The idea was long regarded as more artistic than practical. That has changed. There is now an international standard defining the term, and in 2018 the government of Wales became one of the first to include soundscapes in a national plan for noise. The questions asked under this approach are different. Instead of asking only how loud a square is, planners walk through it with residents and ask what can be heard, what should be heard, and what is being hidden.</p><p><b>E.</b> The practical results are often modest and inexpensive. A small fountain near a busy road does not make the road quieter, and a meter would in fact record a higher level, but visitors consistently describe the place as calmer because the water draws their attention away from the engines. Trees that attract birds have a comparable influence. In Berlin, a neglected square was improved partly by building low walls from recycled material and by installing benches in which visitors could hear recordings of natural sounds that local people had chosen themselves. None of these measures would have been suggested by a map of decibels.</p><p><b>F.</b> There are objections, and the strongest concerns fairness. If pleasant sound becomes something that is designed, will it be designed only for those who can afford it? The risk is real. Noisy roads and airports are already more likely to be found beside poorer districts, and a fountain is no substitute for a night's sleep. I would answer that the soundscape approach must come after basic protection and never in place of it. A council that offers birdsong to people living under a flight path deserves to be laughed at.</p><p><b>G.</b> A second objection is that taste in sound is personal, so that no plan could please everyone. This is true, and it is equally true of architecture, parks and street lighting, none of which we leave to chance. Disagreement is a reason to consult people, not a reason to ignore the subject. There is also an economic argument for doing so early. Once a concert hall has been built beside a block of flats, the choice is between expensive insulation and permanent conflict; a conversation while both are still drawings costs almost nothing.</p><p><b>H.</b> What I am proposing, then, is not that cities should become silent. A silent city would be a worrying place, and probably an empty one. It is that we should treat sound as we have learned to treat light and space: as something that shapes how people feel and behave, that can be done well or badly, and that deserves the attention of somebody whose job is to listen.</p>",
+          "questions": [
+            {
+              "type": "tfng",
+              "kind": "Yes / No / Not Given",
+              "q": "Policies to reduce noise over the past fifty years have had no real benefits.",
+              "options": [
+                "Yes",
+                "No",
+                "Not Given"
+              ],
+              "answer": 1,
+              "why": "Paragraph B: such rules \"have improved millions of lives\"."
+            },
+            {
+              "type": "tfng",
+              "kind": "Yes / No / Not Given",
+              "q": "Loudness alone does not explain how people react to a sound.",
+              "options": [
+                "Yes",
+                "No",
+                "Not Given"
+              ],
+              "answer": 0,
+              "why": "Paragraph C: loudness explains \"only part of their response\"."
+            },
+            {
+              "type": "tfng",
+              "kind": "Yes / No / Not Given",
+              "q": "Hotel guests usually complain more about fountains than about traffic.",
+              "options": [
+                "Yes",
+                "No",
+                "Not Given"
+              ],
+              "answer": 2,
+              "why": "Hotels are mentioned in paragraph C, but complaints by guests are not discussed."
+            },
+            {
+              "type": "tfng",
+              "kind": "Yes / No / Not Given",
+              "q": "Soundscape design should replace basic protection against noise.",
+              "options": [
+                "Yes",
+                "No",
+                "Not Given"
+              ],
+              "answer": 1,
+              "why": "Paragraph F: it \"must come after basic protection and never in place of it\"."
+            },
+            {
+              "type": "tfng",
+              "kind": "Yes / No / Not Given",
+              "q": "The fact that people disagree about sound is a good reason to ask their opinion.",
+              "options": [
+                "Yes",
+                "No",
+                "Not Given"
+              ],
+              "answer": 0,
+              "why": "Paragraph G: \"Disagreement is a reason to consult people\"."
+            },
+            {
+              "type": "tfng",
+              "kind": "Yes / No / Not Given",
+              "q": "Wales has spent more on soundscapes than any other country.",
+              "options": [
+                "Yes",
+                "No",
+                "Not Given"
+              ],
+              "answer": 2,
+              "why": "Paragraph D mentions the Welsh plan, but gives no information about spending."
+            },
+            {
+              "type": "mcq",
+              "kind": "Multiple choice",
+              "q": "In paragraph A, the writer mentions a market and a tram in order to",
+              "options": [
+                "give examples of sounds people may value",
+                "explain how decibels are measured",
+                "argue that public transport should be quieter",
+                "show that cities are louder than they used to be"
+              ],
+              "answer": 0,
+              "why": "Paragraph A: these are sounds people say they would miss."
+            },
+            {
+              "type": "mcq",
+              "kind": "Multiple choice",
+              "q": "The comparison with restaurants in paragraph C suggests that decibels",
+              "options": [
+                "are more useful indoors",
+                "measure quantity but ignore quality",
+                "are difficult for the public to understand",
+                "are too expensive to measure"
+              ],
+              "answer": 1,
+              "why": "Judging food by weight ignores how good it is — as decibels ignore what a sound is."
+            },
+            {
+              "type": "mcq",
+              "kind": "Multiple choice",
+              "q": "What does the writer say about the fountain near a busy road?",
+              "options": [
+                "It changes what people pay attention to",
+                "It is more effective than planting trees",
+                "It was suggested by a noise map",
+                "It makes the road measurably quieter"
+              ],
+              "answer": 0,
+              "why": "Paragraph E: \"the water draws their attention away from the engines\"."
+            },
+            {
+              "type": "mcq",
+              "kind": "Multiple choice",
+              "q": "What is the writer’s main purpose?",
+              "options": [
+                "To recommend silence in city centres",
+                "To criticise limits on night flights",
+                "To describe the life of R. Murray Schafer",
+                "To argue for a broader way of managing urban sound"
+              ],
+              "answer": 3,
+              "why": "Paragraphs A and H: decibel limits are not enough; sound should be designed as light and space are."
+            },
+            {
+              "type": "matching",
+              "kind": "Matching sentence endings",
+              "instruction": "Complete each sentence with the correct ending.",
+              "q": "The way people respond to sound",
+              "options": [
+                "cannot be measured with a single number.",
+                "is often shared unequally between richer and poorer districts.",
+                "should be left entirely to the police.",
+                "is easier to prevent at the design stage than to remove later.",
+                "has fallen in every large city since the 1970s.",
+                "may be welcomed by the people who live with it."
+              ],
+              "answer": 0,
+              "why": "Paragraph C: its source, setting and the listener’s control matter as well as decibels."
+            },
+            {
+              "type": "matching",
+              "kind": "Matching sentence endings",
+              "instruction": "Complete each sentence with the correct ending.",
+              "q": "City sound",
+              "options": [
+                "cannot be measured with a single number.",
+                "is often shared unequally between richer and poorer districts.",
+                "should be left entirely to the police.",
+                "is easier to prevent at the design stage than to remove later.",
+                "has fallen in every large city since the 1970s.",
+                "may be welcomed by the people who live with it."
+              ],
+              "answer": 5,
+              "why": "Paragraph A: many people would miss the sounds of the city."
+            },
+            {
+              "type": "matching",
+              "kind": "Matching sentence endings",
+              "instruction": "Complete each sentence with the correct ending.",
+              "q": "Exposure to harmful noise",
+              "options": [
+                "cannot be measured with a single number.",
+                "is often shared unequally between richer and poorer districts.",
+                "should be left entirely to the police.",
+                "is easier to prevent at the design stage than to remove later.",
+                "has fallen in every large city since the 1970s.",
+                "may be welcomed by the people who live with it."
+              ],
+              "answer": 1,
+              "why": "Paragraph F: noisy roads and airports are more likely beside poorer districts."
+            },
+            {
+              "type": "matching",
+              "kind": "Matching sentence endings",
+              "instruction": "Complete each sentence with the correct ending.",
+              "q": "Conflict over sound",
+              "options": [
+                "cannot be measured with a single number.",
+                "is often shared unequally between richer and poorer districts.",
+                "should be left entirely to the police.",
+                "is easier to prevent at the design stage than to remove later.",
+                "has fallen in every large city since the 1970s.",
+                "may be welcomed by the people who live with it."
+              ],
+              "answer": 3,
+              "why": "Paragraph G: consulting early costs almost nothing; insulation afterwards is expensive."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "type": "tfng",
+          "kind": "True / False / Not Given",
+          "q": "In 1960 only three lakes in the world were larger than the Aral Sea.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 0,
+          "why": "Paragraph A: it was the fourth-largest lake in the world, so exactly three were larger."
+        },
+        {
+          "type": "tfng",
+          "kind": "True / False / Not Given",
+          "q": "A third river flowed out of the Aral Sea and carried salt away.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 1,
+          "why": "Paragraph B: \"The lake had no outlet.\""
+        },
+        {
+          "type": "tfng",
+          "kind": "True / False / Not Given",
+          "q": "Cotton was grown in the region for the first time in the twentieth century.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 2,
+          "why": "Paragraph C says planners wanted cotton grown, but never says whether it had been grown there earlier."
+        },
+        {
+          "type": "tfng",
+          "kind": "True / False / Not Given",
+          "q": "Much of the water in the canals was lost before it reached the fields.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 0,
+          "why": "Paragraph C: the unlined canals let a large share soak away before it reached a plant."
+        },
+        {
+          "type": "tfng",
+          "kind": "True / False / Not Given",
+          "q": "The canneries at Moynaq closed as soon as the local catch disappeared.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 1,
+          "why": "Paragraph D: they were kept open for a short time with fish brought by rail."
+        },
+        {
+          "type": "tfng",
+          "kind": "True / False / Not Given",
+          "q": "The Kokaral dam cost less than engineers had expected.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 2,
+          "why": "Paragraph F says results came faster than predicted; the cost is not mentioned."
+        },
+        {
+          "type": "tfng",
+          "kind": "True / False / Not Given",
+          "q": "Uzbekistan is trying to refill the southern basin with water.",
+          "options": [
+            "True",
+            "False",
+            "Not Given"
+          ],
+          "answer": 1,
+          "why": "Paragraph G: efforts have turned from restoring the water to managing the land."
+        },
+        {
+          "type": "fill",
+          "kind": "Completion · write your answer",
+          "instruction": "Write NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage.",
+          "q": "The dry seabed is covered by a crust of ______ and chemical residue.",
+          "answerText": "salt",
+          "aliases": [
+            "salt"
+          ],
+          "why": "Paragraph E: \"a crust of salt mixed with the residue of agricultural chemicals\"."
+        },
+        {
+          "type": "fill",
+          "kind": "Completion · write your answer",
+          "instruction": "Write NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage.",
+          "q": "Without the lake, the local growing season became ______.",
+          "answerText": "shorter",
+          "aliases": [
+            "shorter"
+          ],
+          "why": "Paragraph E: summers hotter, winters colder \"and the growing season shorter\"."
+        },
+        {
+          "type": "fill",
+          "kind": "Completion · write your answer",
+          "instruction": "Write NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage.",
+          "q": "The Kokaral dam is ______ kilometres long.",
+          "answerText": "thirteen",
+          "aliases": [
+            "13",
+            "thirteen"
+          ],
+          "why": "Paragraph F: \"a low barrier thirteen kilometres long\"."
+        },
+        {
+          "type": "fill",
+          "kind": "Completion · write your answer",
+          "instruction": "Write NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage.",
+          "q": "After the dam was built, the water level rose by more than three ______.",
+          "answerText": "metres",
+          "aliases": [
+            "meters",
+            "metres",
+            "metre",
+            "meter"
+          ],
+          "why": "Paragraph F: \"the level rose by more than three metres\"."
+        },
+        {
+          "type": "fill",
+          "kind": "Completion · write your answer",
+          "instruction": "Write NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage.",
+          "q": "The ______ of the saxaul shrub hold the sandy surface in place.",
+          "answerText": "roots",
+          "aliases": [
+            "root",
+            "roots"
+          ],
+          "why": "Paragraph G: \"whose roots hold the surface in place\"."
+        },
+        {
+          "type": "fill",
+          "kind": "Completion · write your answer",
+          "instruction": "Write NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage.",
+          "q": "The writer suggests that the main lesson is about ______, not engineering.",
+          "answerText": "accounting",
+          "aliases": [
+            "accounting"
+          ],
+          "why": "Paragraph H: the lesson \"may concern accounting rather than engineering\"."
+        },
+        {
+          "type": "matching",
+          "kind": "Matching headings",
+          "instruction": "Choose the correct heading for paragraph A.",
+          "q": "Paragraph A",
+          "options": [
+            "Mixing topics instead of blocking them",
+            "The role of sleep in forming memories",
+            "An experiment with lists of meaningless syllables",
+            "Why schools have been slow to change",
+            "The danger of leaving gaps that are too long or too short",
+            "How technology has replaced the teacher",
+            "A test that improves what it measures",
+            "Why a comfortable method misleads learners"
+          ],
+          "answer": 2,
+          "why": "Paragraph A describes Ebbinghaus learning lists of syllables without meaning."
+        },
+        {
+          "type": "matching",
+          "kind": "Matching headings",
+          "instruction": "Choose the correct heading for paragraph B.",
+          "q": "Paragraph B",
+          "options": [
+            "Mixing topics instead of blocking them",
+            "The role of sleep in forming memories",
+            "An experiment with lists of meaningless syllables",
+            "Why schools have been slow to change",
+            "The danger of leaving gaps that are too long or too short",
+            "How technology has replaced the teacher",
+            "A test that improves what it measures",
+            "Why a comfortable method misleads learners"
+          ],
+          "answer": 7,
+          "why": "Paragraph B: rereading feels smooth, and that fluency is mistaken for knowledge."
+        },
+        {
+          "type": "matching",
+          "kind": "Matching headings",
+          "instruction": "Choose the correct heading for paragraph C.",
+          "q": "Paragraph C",
+          "options": [
+            "Mixing topics instead of blocking them",
+            "The role of sleep in forming memories",
+            "An experiment with lists of meaningless syllables",
+            "Why schools have been slow to change",
+            "The danger of leaving gaps that are too long or too short",
+            "How technology has replaced the teacher",
+            "A test that improves what it measures",
+            "Why a comfortable method misleads learners"
+          ],
+          "answer": 6,
+          "why": "Paragraph C: being tested changed — improved — what students knew."
+        },
+        {
+          "type": "matching",
+          "kind": "Matching headings",
+          "instruction": "Choose the correct heading for paragraph D.",
+          "q": "Paragraph D",
+          "options": [
+            "Mixing topics instead of blocking them",
+            "The role of sleep in forming memories",
+            "An experiment with lists of meaningless syllables",
+            "Why schools have been slow to change",
+            "The danger of leaving gaps that are too long or too short",
+            "How technology has replaced the teacher",
+            "A test that improves what it measures",
+            "Why a comfortable method misleads learners"
+          ],
+          "answer": 0,
+          "why": "Paragraph D compares shuffled exercises with blocks of one problem type."
+        },
+        {
+          "type": "matching",
+          "kind": "Matching headings",
+          "instruction": "Choose the correct heading for paragraph E.",
+          "q": "Paragraph E",
+          "options": [
+            "Mixing topics instead of blocking them",
+            "The role of sleep in forming memories",
+            "An experiment with lists of meaningless syllables",
+            "Why schools have been slow to change",
+            "The danger of leaving gaps that are too long or too short",
+            "How technology has replaced the teacher",
+            "A test that improves what it measures",
+            "Why a comfortable method misleads learners"
+          ],
+          "answer": 4,
+          "why": "Paragraph E: gaps that are too short waste the review; too long means starting again."
+        },
+        {
+          "type": "matching",
+          "kind": "Matching headings",
+          "instruction": "Choose the correct heading for paragraph F.",
+          "q": "Paragraph F",
+          "options": [
+            "Mixing topics instead of blocking them",
+            "The role of sleep in forming memories",
+            "An experiment with lists of meaningless syllables",
+            "Why schools have been slow to change",
+            "The danger of leaving gaps that are too long or too short",
+            "How technology has replaced the teacher",
+            "A test that improves what it measures",
+            "Why a comfortable method misleads learners"
+          ],
+          "answer": 3,
+          "why": "Paragraph F explains practical and psychological reasons classrooms have not changed."
+        },
+        {
+          "type": "mcq",
+          "kind": "Multiple choice",
+          "q": "What did Ebbinghaus find about the speed of forgetting?",
+          "options": [
+            "It is constant from day to day",
+            "It is fastest soon after learning",
+            "It depends on the meaning of the material",
+            "It increases after about a week"
+          ],
+          "answer": 1,
+          "why": "Paragraph A: memory \"fades steeply at first and then more and more slowly\"."
+        },
+        {
+          "type": "mcq",
+          "kind": "Multiple choice",
+          "q": "In the 2006 study, the students who reread the passage",
+          "options": [
+            "refused to take the final test",
+            "wrote down what they remembered",
+            "performed better after five minutes",
+            "performed better after a week"
+          ],
+          "answer": 2,
+          "why": "Paragraph C: five minutes later, those who had reread did slightly better; a week later this reversed."
+        },
+        {
+          "type": "mcq",
+          "kind": "Multiple choice",
+          "q": "Why does a shuffled order of exercises help mathematics students?",
+          "options": [
+            "It reduces the number of mistakes in practice",
+            "It makes practice sessions shorter",
+            "It lets them skip easy questions",
+            "It makes them choose which method to use"
+          ],
+          "answer": 3,
+          "why": "Paragraph D: they practise \"the decision as well as the procedure\"."
+        },
+        {
+          "type": "fill",
+          "kind": "Completion · write your answer",
+          "instruction": "Write NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage.",
+          "q": "Obstacles that improve learning are known as desirable ______.",
+          "answerText": "difficulties",
+          "aliases": [
+            "difficulties",
+            "difficulty"
+          ],
+          "why": "Paragraph C: \"desirable difficulties\"."
+        },
+        {
+          "type": "fill",
+          "kind": "Completion · write your answer",
+          "instruction": "Write NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage.",
+          "q": "The best gap depends on how long the ______ must last.",
+          "answerText": "knowledge",
+          "aliases": [
+            "knowledge"
+          ],
+          "why": "Paragraph E: \"the ideal gap depends on how long the knowledge must last\"."
+        },
+        {
+          "type": "fill",
+          "kind": "Completion · write your answer",
+          "instruction": "Write NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage.",
+          "q": "Flashcard programs ______ a card for longer after each correct answer.",
+          "answerText": "postpone",
+          "aliases": [
+            "postpone",
+            "postponed"
+          ],
+          "why": "Paragraph E: \"the card is postponed a little longer\"."
+        },
+        {
+          "type": "fill",
+          "kind": "Completion · write your answer",
+          "instruction": "Write NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage.",
+          "q": "Teachers say the hardest task is persuading students to ______ the method.",
+          "answerText": "trust",
+          "aliases": [
+            "trust"
+          ],
+          "why": "Paragraph F: \"persuading their classes to trust it\"."
+        },
+        {
+          "type": "tfng",
+          "kind": "Yes / No / Not Given",
+          "q": "Policies to reduce noise over the past fifty years have had no real benefits.",
+          "options": [
+            "Yes",
+            "No",
+            "Not Given"
+          ],
+          "answer": 1,
+          "why": "Paragraph B: such rules \"have improved millions of lives\"."
+        },
+        {
+          "type": "tfng",
+          "kind": "Yes / No / Not Given",
+          "q": "Loudness alone does not explain how people react to a sound.",
+          "options": [
+            "Yes",
+            "No",
+            "Not Given"
+          ],
+          "answer": 0,
+          "why": "Paragraph C: loudness explains \"only part of their response\"."
+        },
+        {
+          "type": "tfng",
+          "kind": "Yes / No / Not Given",
+          "q": "Hotel guests usually complain more about fountains than about traffic.",
+          "options": [
+            "Yes",
+            "No",
+            "Not Given"
+          ],
+          "answer": 2,
+          "why": "Hotels are mentioned in paragraph C, but complaints by guests are not discussed."
+        },
+        {
+          "type": "tfng",
+          "kind": "Yes / No / Not Given",
+          "q": "Soundscape design should replace basic protection against noise.",
+          "options": [
+            "Yes",
+            "No",
+            "Not Given"
+          ],
+          "answer": 1,
+          "why": "Paragraph F: it \"must come after basic protection and never in place of it\"."
+        },
+        {
+          "type": "tfng",
+          "kind": "Yes / No / Not Given",
+          "q": "The fact that people disagree about sound is a good reason to ask their opinion.",
+          "options": [
+            "Yes",
+            "No",
+            "Not Given"
+          ],
+          "answer": 0,
+          "why": "Paragraph G: \"Disagreement is a reason to consult people\"."
+        },
+        {
+          "type": "tfng",
+          "kind": "Yes / No / Not Given",
+          "q": "Wales has spent more on soundscapes than any other country.",
+          "options": [
+            "Yes",
+            "No",
+            "Not Given"
+          ],
+          "answer": 2,
+          "why": "Paragraph D mentions the Welsh plan, but gives no information about spending."
+        },
+        {
+          "type": "mcq",
+          "kind": "Multiple choice",
+          "q": "In paragraph A, the writer mentions a market and a tram in order to",
+          "options": [
+            "give examples of sounds people may value",
+            "explain how decibels are measured",
+            "argue that public transport should be quieter",
+            "show that cities are louder than they used to be"
+          ],
+          "answer": 0,
+          "why": "Paragraph A: these are sounds people say they would miss."
+        },
+        {
+          "type": "mcq",
+          "kind": "Multiple choice",
+          "q": "The comparison with restaurants in paragraph C suggests that decibels",
+          "options": [
+            "are more useful indoors",
+            "measure quantity but ignore quality",
+            "are difficult for the public to understand",
+            "are too expensive to measure"
+          ],
+          "answer": 1,
+          "why": "Judging food by weight ignores how good it is — as decibels ignore what a sound is."
+        },
+        {
+          "type": "mcq",
+          "kind": "Multiple choice",
+          "q": "What does the writer say about the fountain near a busy road?",
+          "options": [
+            "It changes what people pay attention to",
+            "It is more effective than planting trees",
+            "It was suggested by a noise map",
+            "It makes the road measurably quieter"
+          ],
+          "answer": 0,
+          "why": "Paragraph E: \"the water draws their attention away from the engines\"."
+        },
+        {
+          "type": "mcq",
+          "kind": "Multiple choice",
+          "q": "What is the writer’s main purpose?",
+          "options": [
+            "To recommend silence in city centres",
+            "To criticise limits on night flights",
+            "To describe the life of R. Murray Schafer",
+            "To argue for a broader way of managing urban sound"
+          ],
+          "answer": 3,
+          "why": "Paragraphs A and H: decibel limits are not enough; sound should be designed as light and space are."
+        },
+        {
+          "type": "matching",
+          "kind": "Matching sentence endings",
+          "instruction": "Complete each sentence with the correct ending.",
+          "q": "The way people respond to sound",
+          "options": [
+            "cannot be measured with a single number.",
+            "is often shared unequally between richer and poorer districts.",
+            "should be left entirely to the police.",
+            "is easier to prevent at the design stage than to remove later.",
+            "has fallen in every large city since the 1970s.",
+            "may be welcomed by the people who live with it."
+          ],
+          "answer": 0,
+          "why": "Paragraph C: its source, setting and the listener’s control matter as well as decibels."
+        },
+        {
+          "type": "matching",
+          "kind": "Matching sentence endings",
+          "instruction": "Complete each sentence with the correct ending.",
+          "q": "City sound",
+          "options": [
+            "cannot be measured with a single number.",
+            "is often shared unequally between richer and poorer districts.",
+            "should be left entirely to the police.",
+            "is easier to prevent at the design stage than to remove later.",
+            "has fallen in every large city since the 1970s.",
+            "may be welcomed by the people who live with it."
+          ],
+          "answer": 5,
+          "why": "Paragraph A: many people would miss the sounds of the city."
+        },
+        {
+          "type": "matching",
+          "kind": "Matching sentence endings",
+          "instruction": "Complete each sentence with the correct ending.",
+          "q": "Exposure to harmful noise",
+          "options": [
+            "cannot be measured with a single number.",
+            "is often shared unequally between richer and poorer districts.",
+            "should be left entirely to the police.",
+            "is easier to prevent at the design stage than to remove later.",
+            "has fallen in every large city since the 1970s.",
+            "may be welcomed by the people who live with it."
+          ],
+          "answer": 1,
+          "why": "Paragraph F: noisy roads and airports are more likely beside poorer districts."
+        },
+        {
+          "type": "matching",
+          "kind": "Matching sentence endings",
+          "instruction": "Complete each sentence with the correct ending.",
+          "q": "Conflict over sound",
+          "options": [
+            "cannot be measured with a single number.",
+            "is often shared unequally between richer and poorer districts.",
+            "should be left entirely to the police.",
+            "is easier to prevent at the design stage than to remove later.",
+            "has fallen in every large city since the 1970s.",
+            "may be welcomed by the people who live with it."
+          ],
+          "answer": 3,
+          "why": "Paragraph G: consulting early costs almost nothing; insulation afterwards is expensive."
+        }
+      ],
+      "rawBand": [
+        [
+          39,
+          9
+        ],
+        [
+          37,
+          8.5
+        ],
+        [
+          35,
+          8
+        ],
+        [
+          32,
+          7.5
+        ],
+        [
+          30,
+          7
+        ],
+        [
+          27,
+          6.5
+        ],
+        [
+          23,
+          6
+        ],
+        [
+          19,
+          5.5
+        ],
+        [
+          15,
+          5
+        ],
+        [
+          13,
+          4.5
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          8,
+          3.5
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          4,
+          2.5
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "about": "Three original passages of real exam length (700–900 words) and 40 questions. Not official IELTS material."
+    },
+    {
       "id": "listen-gym-02",
       "skill": "Listening",
       "title": "Academic Listening Mock 02",
@@ -7925,9 +9103,9 @@ window.FP_CONTENT = {
           "q": "Members must bring their own ______.",
           "options": [
             "towel",
-            "water bottle",
+            "lock",
             "gym shoes",
-            "lock"
+            "water bottle"
           ],
           "answer": 0,
           "why": "Please bring your own towel."
@@ -7937,12 +9115,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "When do classes start?",
           "options": [
-            "On the hour",
             "Half past the hour",
+            "On the hour",
             "Every two hours",
             "Only in the evening"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "Classes run every hour on the hour."
         },
         {
@@ -7980,12 +9158,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "Where will staff show new members first?",
           "options": [
-            "The weights room",
-            "The pool",
             "The café",
-            "The car park"
+            "The pool",
+            "The car park",
+            "The weights room"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "Staff show you the weights room on your first visit."
         },
         {
@@ -7993,12 +9171,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "Where does the tour meet?",
           "options": [
-            "Outside the main gate",
             "At the cathedral",
-            "In the market square",
-            "By the river"
+            "By the river",
+            "Outside the main gate",
+            "In the market square"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "Meet outside the main gate at ten."
         },
         {
@@ -8027,11 +9205,11 @@ window.FP_CONTENT = {
           "q": "How long does the tour last?",
           "options": [
             "One hour",
+            "Half an hour",
             "Two hours",
-            "Three hours",
-            "Half an hour"
+            "Three hours"
           ],
-          "answer": 1,
+          "answer": 2,
           "why": "The tour lasts about two hours."
         },
         {
@@ -8050,12 +9228,12 @@ window.FP_CONTENT = {
           "kind": "Sentence completion · choose a word",
           "q": "Photography is not allowed inside the cathedral during ______.",
           "options": [
+            "nights",
             "services",
-            "tours",
             "lunches",
-            "nights"
+            "tours"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "Not during services."
         },
         {
@@ -8093,12 +9271,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "What is the second stop mentioned?",
           "options": [
-            "The guildhall quarter",
-            "The old mill",
             "The fountain",
-            "The market square"
+            "The market square",
+            "The old mill",
+            "The guildhall quarter"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "After the cathedral comes the guildhall quarter."
         },
         {
@@ -8133,8 +9311,8 @@ window.FP_CONTENT = {
             "Liam",
             "Neither"
           ],
-          "answer": 1,
-          "why": "Liam says he can contact the international office."
+          "answer": 0,
+          "why": "Mia says she can contact the international office."
         },
         {
           "type": "matching",
@@ -8145,8 +9323,8 @@ window.FP_CONTENT = {
             "Liam",
             "Neither"
           ],
-          "answer": 0,
-          "why": "Mia will draft the first version."
+          "answer": 1,
+          "why": "Liam will draft the first version."
         },
         {
           "type": "fill",
@@ -8197,12 +9375,12 @@ window.FP_CONTENT = {
           "q": "What must they check about lectures?",
           "options": [
             "Whether they are in English",
-            "Whether they start at nine",
             "Whether books are free",
-            "Whether exams are oral"
+            "Whether exams are oral",
+            "Whether they start at nine"
           ],
           "answer": 0,
-          "why": "Liam says check whether lectures are in English."
+          "why": "Mia says check whether lectures are in English."
         },
         {
           "type": "fill",
@@ -8220,12 +9398,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "What is an urban heat island?",
           "options": [
-            "A city warmer than surrounding countryside",
-            "An island near a city",
             "A park in a city centre",
+            "An island near a city",
+            "A city warmer than surrounding countryside",
             "A quarry near a town"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "Cities are several degrees warmer than countryside."
         },
         {
@@ -8265,12 +9443,12 @@ window.FP_CONTENT = {
           "kind": "Sentence completion · choose a word",
           "q": "Street trees and green walls ______ surfaces.",
           "options": [
-            "shade",
             "hide",
+            "move",
             "paint",
-            "move"
+            "shade"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "Trees shade surfaces."
         },
         {
@@ -8320,12 +9498,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "What is the main solution suggested?",
           "options": [
+            "Building taller skyscrapers",
             "Planting trees and greening cities",
             "Banning all vehicles",
-            "Painting buildings dark",
-            "Building taller skyscrapers"
+            "Painting buildings dark"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "Trees, green walls and pale roofs are recommended."
         }
       ],
@@ -8387,9 +9565,9 @@ window.FP_CONTENT = {
               "q": "Members must bring their own ______.",
               "options": [
                 "towel",
-                "water bottle",
+                "lock",
                 "gym shoes",
-                "lock"
+                "water bottle"
               ],
               "answer": 0,
               "why": "Please bring your own towel."
@@ -8399,12 +9577,12 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "When do classes start?",
               "options": [
-                "On the hour",
                 "Half past the hour",
+                "On the hour",
                 "Every two hours",
                 "Only in the evening"
               ],
-              "answer": 0,
+              "answer": 1,
               "why": "Classes run every hour on the hour."
             },
             {
@@ -8442,12 +9620,12 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "Where will staff show new members first?",
               "options": [
-                "The weights room",
-                "The pool",
                 "The café",
-                "The car park"
+                "The pool",
+                "The car park",
+                "The weights room"
               ],
-              "answer": 0,
+              "answer": 3,
               "why": "Staff show you the weights room on your first visit."
             }
           ],
@@ -8470,12 +9648,12 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "Where does the tour meet?",
               "options": [
-                "Outside the main gate",
                 "At the cathedral",
-                "In the market square",
-                "By the river"
+                "By the river",
+                "Outside the main gate",
+                "In the market square"
               ],
-              "answer": 0,
+              "answer": 2,
               "why": "Meet outside the main gate at ten."
             },
             {
@@ -8504,11 +9682,11 @@ window.FP_CONTENT = {
               "q": "How long does the tour last?",
               "options": [
                 "One hour",
+                "Half an hour",
                 "Two hours",
-                "Three hours",
-                "Half an hour"
+                "Three hours"
               ],
-              "answer": 1,
+              "answer": 2,
               "why": "The tour lasts about two hours."
             },
             {
@@ -8527,12 +9705,12 @@ window.FP_CONTENT = {
               "kind": "Sentence completion · choose a word",
               "q": "Photography is not allowed inside the cathedral during ______.",
               "options": [
+                "nights",
                 "services",
-                "tours",
                 "lunches",
-                "nights"
+                "tours"
               ],
-              "answer": 0,
+              "answer": 1,
               "why": "Not during services."
             },
             {
@@ -8570,12 +9748,12 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "What is the second stop mentioned?",
               "options": [
-                "The guildhall quarter",
-                "The old mill",
                 "The fountain",
-                "The market square"
+                "The market square",
+                "The old mill",
+                "The guildhall quarter"
               ],
-              "answer": 0,
+              "answer": 3,
               "why": "After the cathedral comes the guildhall quarter."
             }
           ],
@@ -8590,11 +9768,11 @@ window.FP_CONTENT = {
         {
           "title": "Section 3 · Student exchange discussion",
           "voice": "en-GB",
-          "voice1": "f",
-          "voice2": "m",
+          "voice1": "m",
+          "voice2": "f",
           "script1": "For the exchange application, I think we should choose a university with a strong design course. It also needs cheap student housing nearby. How about a city with a good transport network? We can apply to three universities to be safe. The deadline is the end of February, so we must write our personal statements this month. I will draft the first version this weekend.",
           "script2": "Right. Deadline is important. We also need reference letters from our design tutor. He said he can write them by Friday. Accommodation costs differ a lot between cities, so let us compare rents as well. I can contact the international office tomorrow. We should also check whether lectures are in English. And remember, the exchange lasts one semester, not a full year.",
-          "script": "Mia: For the exchange application, I think we should choose a university with a strong design course. Liam: Right. Deadline is important. Mia: It also needs cheap student housing nearby. Liam: We also need reference letters from our design tutor. Mia: How about a city with a good transport network? Liam: He said he can write them by Friday. Mia: We can apply to three universities to be safe. Liam: Accommodation costs differ a lot between cities, so let us compare rents as well. Mia: The deadline is the end of February, so we must write our personal statements this month. Liam: I can contact the international office tomorrow. Mia: I will draft the first version this weekend. Liam: We should also check whether lectures are in English. And remember, the exchange lasts one semester, not a full year.",
+          "script": "Liam: For the exchange application, I think we should choose a university with a strong design course. Mia: Right. Deadline is important. Liam: It also needs cheap student housing nearby. Mia: We also need reference letters from our design tutor. Liam: How about a city with a good transport network? Mia: He said he can write them by Friday. Liam: We can apply to three universities to be safe. Mia: Accommodation costs differ a lot between cities, so let us compare rents as well. Liam: The deadline is the end of February, so we must write our personal statements this month. Mia: I can contact the international office tomorrow. Liam: I will draft the first version this weekend. Mia: We should also check whether lectures are in English. And remember, the exchange lasts one semester, not a full year.",
           "questions": [
             {
               "type": "fill",
@@ -8628,8 +9806,8 @@ window.FP_CONTENT = {
                 "Liam",
                 "Neither"
               ],
-              "answer": 1,
-              "why": "Liam says he can contact the international office."
+              "answer": 0,
+              "why": "Mia says she can contact the international office."
             },
             {
               "type": "matching",
@@ -8640,8 +9818,8 @@ window.FP_CONTENT = {
                 "Liam",
                 "Neither"
               ],
-              "answer": 0,
-              "why": "Mia will draft the first version."
+              "answer": 1,
+              "why": "Liam will draft the first version."
             },
             {
               "type": "fill",
@@ -8692,12 +9870,12 @@ window.FP_CONTENT = {
               "q": "What must they check about lectures?",
               "options": [
                 "Whether they are in English",
-                "Whether they start at nine",
                 "Whether books are free",
-                "Whether exams are oral"
+                "Whether exams are oral",
+                "Whether they start at nine"
               ],
               "answer": 0,
-              "why": "Liam says check whether lectures are in English."
+              "why": "Mia says check whether lectures are in English."
             },
             {
               "type": "fill",
@@ -8713,15 +9891,9 @@ window.FP_CONTENT = {
           ],
           "audioFiles": {
             "f": [
-              "N1-3F-1.mp3",
-              "N1-3F-2.mp3",
-              "N1-3F-3.mp3"
+              "N1-3D.mp3"
             ],
-            "m": [
-              "N1-3M-1.mp3",
-              "N1-3M-2.mp3",
-              "N1-3M-3.mp3"
-            ]
+            "m": []
           }
         },
         {
@@ -8735,12 +9907,12 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "What is an urban heat island?",
               "options": [
-                "A city warmer than surrounding countryside",
-                "An island near a city",
                 "A park in a city centre",
+                "An island near a city",
+                "A city warmer than surrounding countryside",
                 "A quarry near a town"
               ],
-              "answer": 0,
+              "answer": 2,
               "why": "Cities are several degrees warmer than countryside."
             },
             {
@@ -8780,12 +9952,12 @@ window.FP_CONTENT = {
               "kind": "Sentence completion · choose a word",
               "q": "Street trees and green walls ______ surfaces.",
               "options": [
-                "shade",
                 "hide",
+                "move",
                 "paint",
-                "move"
+                "shade"
               ],
-              "answer": 0,
+              "answer": 3,
               "why": "Trees shade surfaces."
             },
             {
@@ -8835,21 +10007,21 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "What is the main solution suggested?",
               "options": [
+                "Building taller skyscrapers",
                 "Planting trees and greening cities",
                 "Banning all vehicles",
-                "Painting buildings dark",
-                "Building taller skyscrapers"
+                "Painting buildings dark"
               ],
-              "answer": 0,
+              "answer": 1,
               "why": "Trees, green walls and pale roofs are recommended."
             }
           ],
           "audioFiles": [
-            "N1-3M-1.mp3",
-            "N1-3M-2.mp3",
-            "N1-3M-3.mp3",
-            "N1-3M-4.mp3",
-            "N1-3M-5.mp3"
+            "N1-4-1.mp3",
+            "N1-4-2.mp3",
+            "N1-4-3.mp3",
+            "N1-4-4.mp3",
+            "N1-4-5.mp3"
           ]
         }
       ],
@@ -8987,9 +10159,9 @@ window.FP_CONTENT = {
           "q": "Computers must be booked in ______ slots.",
           "options": [
             "thirty-minute",
-            "hour-long",
             "five-minute",
-            "all-day"
+            "all-day",
+            "hour-long"
           ],
           "answer": 0,
           "why": "Thirty-minute slots."
@@ -9030,12 +10202,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "How can members renew books free?",
           "options": [
-            "Online",
-            "By phone only",
+            "By post",
             "In person only",
-            "By post"
+            "By phone only",
+            "Online"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "Renewals are free online."
         },
         {
@@ -9043,12 +10215,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "Where is parking for visitors?",
           "options": [
-            "In the lower field",
             "By the barn",
+            "In the lower field",
             "At the orchard",
             "In the village"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "Parking is in the lower field."
         },
         {
@@ -9088,12 +10260,12 @@ window.FP_CONTENT = {
           "kind": "Sentence completion · choose a word",
           "q": "Boot washing stations are beside every animal ______.",
           "options": [
-            "pen",
-            "gate",
             "shop",
+            "gate",
+            "pen",
             "barn"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "Beside every animal pen."
         },
         {
@@ -9132,12 +10304,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "Where are picnics welcome?",
           "options": [
-            "On the lawn by the orchard",
             "In the animal pens",
             "By the machinery yard",
-            "Inside the barn"
+            "Inside the barn",
+            "On the lawn by the orchard"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "Picnics on the lawn by the orchard."
         },
         {
@@ -9164,7 +10336,7 @@ window.FP_CONTENT = {
         {
           "type": "fill",
           "kind": "Completion · write your answer",
-          "q": "Mia will open with the ______ results.",
+          "q": "Liam will open with the ______ results.",
           "answerText": "survey",
           "aliases": [
             "survey"
@@ -9174,7 +10346,7 @@ window.FP_CONTENT = {
         {
           "type": "fill",
           "kind": "Completion · write your answer",
-          "q": "Liam will give the closing ______.",
+          "q": "Mia will give the closing ______.",
           "answerText": "summary",
           "aliases": [
             "summary"
@@ -9191,8 +10363,8 @@ window.FP_CONTENT = {
             "Liam",
             "Neither"
           ],
-          "answer": 0,
-          "why": "Liam suggests Mia takes costs."
+          "answer": 1,
+          "why": "Mia suggests Liam takes costs."
         },
         {
           "type": "matching",
@@ -9203,8 +10375,8 @@ window.FP_CONTENT = {
             "Liam",
             "Neither"
           ],
-          "answer": 1,
-          "why": "Liam will bring printed notes."
+          "answer": 0,
+          "why": "Mia will bring printed notes."
         },
         {
           "type": "fill",
@@ -9253,12 +10425,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "Why do uniforms help poorer pupils?",
           "options": [
-            "Less pressure to buy expensive clothes",
             "Free school meals",
-            "Shorter school days",
-            "Fewer exams"
+            "Fewer exams",
+            "Less pressure to buy expensive clothes",
+            "Shorter school days"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "Poorer families feel less pressure to buy clothes."
         },
         {
@@ -9266,12 +10438,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "What are ocean currents compared to?",
           "options": [
+            "Sea mountains",
             "Rivers inside the sea",
             "Underwater roads",
-            "Sea mountains",
             "Floating forests"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "Currents are rivers inside the sea."
         },
         {
@@ -9311,9 +10483,9 @@ window.FP_CONTENT = {
           "q": "Currents move nutrients, supporting ______ grounds.",
           "options": [
             "fishing",
-            "swimming",
+            "diving",
             "surfing",
-            "diving"
+            "swimming"
           ],
           "answer": 0,
           "why": "Fishing grounds cluster where currents meet."
@@ -9343,12 +10515,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "Why does understanding currents help shipping?",
           "options": [
+            "Bigger ships",
             "Safer route planning",
-            "Faster internet at sea",
             "Cheaper fuel everywhere",
-            "Bigger ships"
+            "Faster internet at sea"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "It helps plan shipping routes safely."
         },
         {
@@ -9438,9 +10610,9 @@ window.FP_CONTENT = {
               "q": "Computers must be booked in ______ slots.",
               "options": [
                 "thirty-minute",
-                "hour-long",
                 "five-minute",
-                "all-day"
+                "all-day",
+                "hour-long"
               ],
               "answer": 0,
               "why": "Thirty-minute slots."
@@ -9481,12 +10653,12 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "How can members renew books free?",
               "options": [
-                "Online",
-                "By phone only",
+                "By post",
                 "In person only",
-                "By post"
+                "By phone only",
+                "Online"
               ],
-              "answer": 0,
+              "answer": 3,
               "why": "Renewals are free online."
             }
           ],
@@ -9508,12 +10680,12 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "Where is parking for visitors?",
               "options": [
-                "In the lower field",
                 "By the barn",
+                "In the lower field",
                 "At the orchard",
                 "In the village"
               ],
-              "answer": 0,
+              "answer": 1,
               "why": "Parking is in the lower field."
             },
             {
@@ -9553,12 +10725,12 @@ window.FP_CONTENT = {
               "kind": "Sentence completion · choose a word",
               "q": "Boot washing stations are beside every animal ______.",
               "options": [
-                "pen",
-                "gate",
                 "shop",
+                "gate",
+                "pen",
                 "barn"
               ],
-              "answer": 0,
+              "answer": 2,
               "why": "Beside every animal pen."
             },
             {
@@ -9597,12 +10769,12 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "Where are picnics welcome?",
               "options": [
-                "On the lawn by the orchard",
                 "In the animal pens",
                 "By the machinery yard",
-                "Inside the barn"
+                "Inside the barn",
+                "On the lawn by the orchard"
               ],
-              "answer": 0,
+              "answer": 3,
               "why": "Picnics on the lawn by the orchard."
             },
             {
@@ -9627,11 +10799,11 @@ window.FP_CONTENT = {
         {
           "title": "Section 3 · Preparing a debate",
           "voice": "en-GB",
-          "voice1": "f",
-          "voice2": "m",
+          "voice1": "m",
+          "voice2": "f",
           "script1": "For the debate, I think we should argue that school uniforms increase equality. Pupils from poorer families feel less pressure to buy expensive clothes. We also need statistics: a survey last year found most students prefer uniforms. I will open with that survey. We should prepare answers to three likely counter-arguments.",
           "script2": "Good plan. I will close with a summary and a call for fairness. Let us split the research: you take costs, I will take discipline. We rehearse on Tuesday after classes. The debate is worth twenty percent of the course mark, so we should practise delivery, not just content. I will bring printed notes for both of us.",
-          "script": "Mia: For the debate, I think we should argue that school uniforms increase equality. Liam: Good plan. Mia: Pupils from poorer families feel less pressure to buy expensive clothes. Liam: I will close with a summary and a call for fairness. Mia: We also need statistics: a survey last year found most students prefer uniforms. Liam: Let us split the research: you take costs, I will take discipline. Mia: I will open with that survey. Liam: We rehearse on Tuesday after classes. Mia: We should prepare answers to three likely counter-arguments. Liam: The debate is worth twenty percent of the course mark, so we should practise delivery, not just content. I will bring printed notes for both of us.",
+          "script": "Liam: For the debate, I think we should argue that school uniforms increase equality. Mia: Good plan. Liam: Pupils from poorer families feel less pressure to buy expensive clothes. Mia: I will close with a summary and a call for fairness. Liam: We also need statistics: a survey last year found most students prefer uniforms. Mia: Let us split the research: you take costs, I will take discipline. Liam: I will open with that survey. Mia: We rehearse on Tuesday after classes. Liam: We should prepare answers to three likely counter-arguments. Mia: The debate is worth twenty percent of the course mark, so we should practise delivery, not just content. I will bring printed notes for both of us.",
           "questions": [
             {
               "type": "fill",
@@ -9646,7 +10818,7 @@ window.FP_CONTENT = {
             {
               "type": "fill",
               "kind": "Completion · write your answer",
-              "q": "Mia will open with the ______ results.",
+              "q": "Liam will open with the ______ results.",
               "answerText": "survey",
               "aliases": [
                 "survey"
@@ -9656,7 +10828,7 @@ window.FP_CONTENT = {
             {
               "type": "fill",
               "kind": "Completion · write your answer",
-              "q": "Liam will give the closing ______.",
+              "q": "Mia will give the closing ______.",
               "answerText": "summary",
               "aliases": [
                 "summary"
@@ -9673,8 +10845,8 @@ window.FP_CONTENT = {
                 "Liam",
                 "Neither"
               ],
-              "answer": 0,
-              "why": "Liam suggests Mia takes costs."
+              "answer": 1,
+              "why": "Mia suggests Liam takes costs."
             },
             {
               "type": "matching",
@@ -9685,8 +10857,8 @@ window.FP_CONTENT = {
                 "Liam",
                 "Neither"
               ],
-              "answer": 1,
-              "why": "Liam will bring printed notes."
+              "answer": 0,
+              "why": "Mia will bring printed notes."
             },
             {
               "type": "fill",
@@ -9735,43 +10907,39 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "Why do uniforms help poorer pupils?",
               "options": [
-                "Less pressure to buy expensive clothes",
                 "Free school meals",
-                "Shorter school days",
-                "Fewer exams"
+                "Fewer exams",
+                "Less pressure to buy expensive clothes",
+                "Shorter school days"
               ],
-              "answer": 0,
+              "answer": 2,
               "why": "Poorer families feel less pressure to buy clothes."
             }
           ],
           "audioFiles": {
             "f": [
-              "N2-3F-1.mp3",
-              "N2-3F-2.mp3"
+              "N2-3D.mp3"
             ],
-            "m": [
-              "N2-3M-1.mp3",
-              "N2-3M-2.mp3"
-            ]
+            "m": []
           }
         },
         {
           "title": "Section 4 · Lecture: ocean currents",
           "voice": "en-GB",
           "voice1": "m",
-          "script": "Ocean currents are rivers inside the sea. Wind drives surface currents, while temperature and salt differences drive deep circulation. The Gulf Stream carries warm water from the tropics towards northern Europe, keeping winters milder than they would otherwise be. Currents also move nutrients, which is why fishinggrounds cluster where currents meet. When currents shift, weather patterns shift with them: rainfall changes, and some coasts dry while others flood. Scientists track currents with floats, satellites and drifters. Understanding them helps forecast storms, manage fisheries and plan shipping routes safely.",
+          "script": "Ocean currents are rivers inside the sea. Wind drives surface currents, while temperature and salt differences drive deep circulation. The Gulf Stream carries warm water from the tropics towards northern Europe, keeping winters milder than they would otherwise be. Currents also move nutrients, which is why fishing grounds cluster where currents meet. When currents shift, weather patterns shift with them: rainfall changes, and some coasts dry while others flood. Scientists track currents with floats, satellites and drifters. Understanding them helps forecast storms, manage fisheries and plan shipping routes safely.",
           "questions": [
             {
               "type": "mcq",
               "kind": "Multiple choice",
               "q": "What are ocean currents compared to?",
               "options": [
+                "Sea mountains",
                 "Rivers inside the sea",
                 "Underwater roads",
-                "Sea mountains",
                 "Floating forests"
               ],
-              "answer": 0,
+              "answer": 1,
               "why": "Currents are rivers inside the sea."
             },
             {
@@ -9811,9 +10979,9 @@ window.FP_CONTENT = {
               "q": "Currents move nutrients, supporting ______ grounds.",
               "options": [
                 "fishing",
-                "swimming",
+                "diving",
                 "surfing",
-                "diving"
+                "swimming"
               ],
               "answer": 0,
               "why": "Fishing grounds cluster where currents meet."
@@ -9843,12 +11011,12 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "Why does understanding currents help shipping?",
               "options": [
+                "Bigger ships",
                 "Safer route planning",
-                "Faster internet at sea",
                 "Cheaper fuel everywhere",
-                "Bigger ships"
+                "Faster internet at sea"
               ],
-              "answer": 0,
+              "answer": 1,
               "why": "It helps plan shipping routes safely."
             },
             {
@@ -9873,11 +11041,11 @@ window.FP_CONTENT = {
             }
           ],
           "audioFiles": [
-            "N2-3M-1.mp3",
-            "N2-3M-2.mp3",
-            "N2-3M-3.mp3",
-            "N2-3M-4.mp3",
-            "N2-3M-5.mp3"
+            "N2-4-1.mp3",
+            "N2-4-2.mp3",
+            "N2-4-3.mp3",
+            "N2-4-4.mp3",
+            "N2-4-5.mp3"
           ]
         }
       ],
@@ -9995,12 +11163,12 @@ window.FP_CONTENT = {
           "kind": "Sentence completion · choose a word",
           "q": "Parking is free in the private ______.",
           "options": [
-            "car park",
             "station",
             "restaurant",
+            "car park",
             "pool"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "Free in our private car park."
         },
         {
@@ -10042,12 +11210,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "What free service is offered from the station?",
           "options": [
-            "A shuttle",
             "A taxi",
+            "A guide",
             "A bicycle",
-            "A guide"
+            "A shuttle"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "A free shuttle from the station."
         },
         {
@@ -10078,8 +11246,8 @@ window.FP_CONTENT = {
           "options": [
             "Modern art",
             "Ancient Egypt",
-            "Local history",
-            "None of them"
+            "None of them",
+            "Local history"
           ],
           "answer": 0,
           "why": "Photography allowed in the modern gallery only."
@@ -10120,12 +11288,12 @@ window.FP_CONTENT = {
           "kind": "Sentence completion · choose a word",
           "q": "Audio guides are available in five ______.",
           "options": [
+            "rooms",
             "languages",
             "galleries",
-            "cafés",
-            "rooms"
+            "cafés"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "Five languages."
         },
         {
@@ -10175,12 +11343,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "Why must visitors not touch exhibits?",
           "options": [
-            "Oils from hands damage surfaces",
-            "Exhibits are fragile glass",
+            "Cameras are banned",
             "Guides forbid photography",
-            "Cameras are banned"
+            "Exhibits are fragile glass",
+            "Oils from hands damage surfaces"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "Oils from hands damage ancient surfaces."
         },
         {
@@ -10214,8 +11382,8 @@ window.FP_CONTENT = {
             "Liam",
             "Neither"
           ],
-          "answer": 0,
-          "why": "Mia will make posters."
+          "answer": 1,
+          "why": "Liam will make posters."
         },
         {
           "type": "matching",
@@ -10226,8 +11394,8 @@ window.FP_CONTENT = {
             "Liam",
             "Neither"
           ],
-          "answer": 1,
-          "why": "Liam can book the hall tomorrow."
+          "answer": 0,
+          "why": "Mia can book the hall tomorrow."
         },
         {
           "type": "fill",
@@ -10286,12 +11454,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "What does the hall need?",
           "options": [
-            "A kitchen and tables",
             "A stage and lights",
-            "A projector",
-            "A garden"
+            "A kitchen and tables",
+            "A garden",
+            "A projector"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "A hall with a kitchen and tables."
         },
         {
@@ -10344,12 +11512,12 @@ window.FP_CONTENT = {
           "kind": "Sentence completion · choose a word",
           "q": "Dams can release ______ on demand.",
           "options": [
-            "water",
             "steam",
             "sunlight",
+            "water",
             "wind"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "Dams release water on demand."
         },
         {
@@ -10387,12 +11555,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "When do geothermal plants run?",
           "options": [
-            "Day and night steadily",
-            "Only at noon",
             "Only in summer",
-            "Only when windy"
+            "Only at noon",
+            "Only when windy",
+            "Day and night steadily"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "Geothermal runs steadily day and night."
         },
         {
@@ -10452,12 +11620,12 @@ window.FP_CONTENT = {
               "kind": "Sentence completion · choose a word",
               "q": "Parking is free in the private ______.",
               "options": [
-                "car park",
                 "station",
                 "restaurant",
+                "car park",
                 "pool"
               ],
-              "answer": 0,
+              "answer": 2,
               "why": "Free in our private car park."
             },
             {
@@ -10499,12 +11667,12 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "What free service is offered from the station?",
               "options": [
-                "A shuttle",
                 "A taxi",
+                "A guide",
                 "A bicycle",
-                "A guide"
+                "A shuttle"
               ],
-              "answer": 0,
+              "answer": 3,
               "why": "A free shuttle from the station."
             },
             {
@@ -10548,8 +11716,8 @@ window.FP_CONTENT = {
               "options": [
                 "Modern art",
                 "Ancient Egypt",
-                "Local history",
-                "None of them"
+                "None of them",
+                "Local history"
               ],
               "answer": 0,
               "why": "Photography allowed in the modern gallery only."
@@ -10590,12 +11758,12 @@ window.FP_CONTENT = {
               "kind": "Sentence completion · choose a word",
               "q": "Audio guides are available in five ______.",
               "options": [
+                "rooms",
                 "languages",
                 "galleries",
-                "cafés",
-                "rooms"
+                "cafés"
               ],
-              "answer": 0,
+              "answer": 1,
               "why": "Five languages."
             },
             {
@@ -10645,12 +11813,12 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "Why must visitors not touch exhibits?",
               "options": [
-                "Oils from hands damage surfaces",
-                "Exhibits are fragile glass",
+                "Cameras are banned",
                 "Guides forbid photography",
-                "Cameras are banned"
+                "Exhibits are fragile glass",
+                "Oils from hands damage surfaces"
               ],
-              "answer": 0,
+              "answer": 3,
               "why": "Oils from hands damage ancient surfaces."
             }
           ],
@@ -10664,11 +11832,11 @@ window.FP_CONTENT = {
         {
           "title": "Section 3 · Planning a charity event",
           "voice": "en-GB",
-          "voice1": "f",
-          "voice2": "m",
+          "voice1": "m",
+          "voice2": "f",
           "script1": "For the charity bake sale, I think Saturday morning is best. We need a hall with a kitchen and tables. The school hall is free for students. We need at least ten volunteers to bake. I will make posters this evening.",
           "script2": "Saturday works for me too. I can book the hall tomorrow. Let us also ask local shops to donate flour and eggs. Prices should be simple: two pounds per slice. We need a float of small coins for the cash box. The event runs from ten to two.",
-          "script": "Mia: For the charity bake sale, I think Saturday morning is best. Liam: Saturday works for me too. Mia: We need a hall with a kitchen and tables. Liam: I can book the hall tomorrow. Mia: The school hall is free for students. Liam: Let us also ask local shops to donate flour and eggs. Mia: We need at least ten volunteers to bake. Liam: Prices should be simple: two pounds per slice. Mia: I will make posters this evening. Liam: We need a float of small coins for the cash box. The event runs from ten to two.",
+          "script": "Liam: For the charity bake sale, I think Saturday morning is best. Mia: Saturday works for me too. Liam: We need a hall with a kitchen and tables. Mia: I can book the hall tomorrow. Liam: The school hall is free for students. Mia: Let us also ask local shops to donate flour and eggs. Liam: We need at least ten volunteers to bake. Mia: Prices should be simple: two pounds per slice. Liam: I will make posters this evening. Mia: We need a float of small coins for the cash box. The event runs from ten to two.",
           "questions": [
             {
               "type": "fill",
@@ -10701,8 +11869,8 @@ window.FP_CONTENT = {
                 "Liam",
                 "Neither"
               ],
-              "answer": 0,
-              "why": "Mia will make posters."
+              "answer": 1,
+              "why": "Liam will make posters."
             },
             {
               "type": "matching",
@@ -10713,8 +11881,8 @@ window.FP_CONTENT = {
                 "Liam",
                 "Neither"
               ],
-              "answer": 1,
-              "why": "Liam can book the hall tomorrow."
+              "answer": 0,
+              "why": "Mia can book the hall tomorrow."
             },
             {
               "type": "fill",
@@ -10773,24 +11941,20 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "What does the hall need?",
               "options": [
-                "A kitchen and tables",
                 "A stage and lights",
-                "A projector",
-                "A garden"
+                "A kitchen and tables",
+                "A garden",
+                "A projector"
               ],
-              "answer": 0,
+              "answer": 1,
               "why": "A hall with a kitchen and tables."
             }
           ],
           "audioFiles": {
             "f": [
-              "N3-3F-1.mp3",
-              "N3-3F-2.mp3"
+              "N3-3D.mp3"
             ],
-            "m": [
-              "N3-3M-1.mp3",
-              "N3-3M-2.mp3"
-            ]
+            "m": []
           }
         },
         {
@@ -10849,12 +12013,12 @@ window.FP_CONTENT = {
               "kind": "Sentence completion · choose a word",
               "q": "Dams can release ______ on demand.",
               "options": [
-                "water",
                 "steam",
                 "sunlight",
+                "water",
                 "wind"
               ],
-              "answer": 0,
+              "answer": 2,
               "why": "Dams release water on demand."
             },
             {
@@ -10892,12 +12056,12 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "When do geothermal plants run?",
               "options": [
-                "Day and night steadily",
-                "Only at noon",
                 "Only in summer",
-                "Only when windy"
+                "Only at noon",
+                "Only when windy",
+                "Day and night steadily"
               ],
-              "answer": 0,
+              "answer": 3,
               "why": "Geothermal runs steadily day and night."
             },
             {
@@ -10912,10 +12076,10 @@ window.FP_CONTENT = {
             }
           ],
           "audioFiles": [
-            "N3-3M-1.mp3",
-            "N3-3M-2.mp3",
-            "N3-3M-3.mp3",
-            "N3-3M-4.mp3"
+            "N3-4-1.mp3",
+            "N3-4-2.mp3",
+            "N3-4-3.mp3",
+            "N3-4-4.mp3"
           ]
         }
       ],
@@ -11023,12 +12187,12 @@ window.FP_CONTENT = {
           "kind": "Sentence completion · choose a word",
           "q": "Bicycles travel ______ but need a reservation.",
           "options": [
+            "overnight",
             "free",
             "first class",
-            "overnight",
             "twice daily"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "Bicycles travel free."
         },
         {
@@ -11068,12 +12232,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "Why is the earlier train cheaper?",
           "options": [
-            "Off-peak pricing",
-            "Shorter route",
             "Smaller train",
-            "No buffet car"
+            "Shorter route",
+            "No buffet car",
+            "Off-peak pricing"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "Off-peak tickets are cheaper."
         },
         {
@@ -11102,12 +12266,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "What must cyclists reserve?",
           "options": [
-            "A space for the bicycle",
+            "A sleeper berth",
             "A seat by the window",
-            "A meal",
-            "A sleeper berth"
+            "A space for the bicycle",
+            "A meal"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "Reserve a space for the bicycle."
         },
         {
@@ -11150,8 +12314,8 @@ window.FP_CONTENT = {
           "options": [
             "nocturnal",
             "wild",
-            "hungry",
-            "small"
+            "small",
+            "hungry"
           ],
           "answer": 0,
           "why": "Forbidden near nocturnal animals."
@@ -11191,12 +12355,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "What must visitors not do?",
           "options": [
-            "Tap on glass",
             "Take photographs",
-            "Use the safari train",
-            "Sit by the lake"
+            "Sit by the lake",
+            "Tap on glass",
+            "Use the safari train"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "Do not tap on glass."
         },
         {
@@ -11222,7 +12386,7 @@ window.FP_CONTENT = {
         {
           "type": "fill",
           "kind": "Completion · write your answer",
-          "q": "Mia argues homework in primary school should be ______.",
+          "q": "Liam argues homework in primary school should be ______.",
           "answerText": "limited",
           "aliases": [
             "limited"
@@ -11249,8 +12413,8 @@ window.FP_CONTENT = {
             "Liam",
             "Neither"
           ],
-          "answer": 1,
-          "why": "Liam can read the draft on Sunday."
+          "answer": 0,
+          "why": "Mia can read the draft on Sunday."
         },
         {
           "type": "matching",
@@ -11261,13 +12425,13 @@ window.FP_CONTENT = {
             "Liam",
             "Neither"
           ],
-          "answer": 0,
-          "why": "Mia will write the introduction today."
+          "answer": 1,
+          "why": "Liam will write the introduction today."
         },
         {
           "type": "fill",
           "kind": "Completion · write your answer",
-          "q": "She needs at least ______ sources.",
+          "q": "He needs at least ______ sources.",
           "answerText": "five",
           "aliases": [
             "5",
@@ -11309,7 +12473,7 @@ window.FP_CONTENT = {
         {
           "type": "fill",
           "kind": "Completion · write your answer",
-          "q": "She has ______ studies to support her argument.",
+          "q": "He has ______ studies to support his argument.",
           "answerText": "two",
           "aliases": [
             "2",
@@ -11322,12 +12486,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "What should the introduction do?",
           "options": [
-            "State the position clearly",
             "List all references",
+            "State the position clearly",
             "Summarise the conclusion",
             "Thank the reader"
           ],
-          "answer": 0,
+          "answer": 1,
           "why": "State your position clearly."
         },
         {
@@ -11335,12 +12499,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "What do seismometers detect?",
           "options": [
-            "Tiny earthquakes from moving magma",
-            "Volcanic lightning",
             "Ash clouds",
-            "Lava temperature"
+            "Lava temperature",
+            "Volcanic lightning",
+            "Tiny earthquakes from moving magma"
           ],
-          "answer": 0,
+          "answer": 3,
           "why": "Seismometers detect tiny earthquakes."
         },
         {
@@ -11413,12 +12577,12 @@ window.FP_CONTENT = {
           "kind": "Multiple choice",
           "q": "What can monitoring NOT guarantee?",
           "options": [
-            "Safety",
-            "Better maps",
+            "Cheaper flights",
             "More tourists",
-            "Cheaper flights"
+            "Safety",
+            "Better maps"
           ],
-          "answer": 0,
+          "answer": 2,
           "why": "Monitoring cannot guarantee safety."
         },
         {
@@ -11480,12 +12644,12 @@ window.FP_CONTENT = {
               "kind": "Sentence completion · choose a word",
               "q": "Bicycles travel ______ but need a reservation.",
               "options": [
+                "overnight",
                 "free",
                 "first class",
-                "overnight",
                 "twice daily"
               ],
-              "answer": 0,
+              "answer": 1,
               "why": "Bicycles travel free."
             },
             {
@@ -11525,12 +12689,12 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "Why is the earlier train cheaper?",
               "options": [
-                "Off-peak pricing",
-                "Shorter route",
                 "Smaller train",
-                "No buffet car"
+                "Shorter route",
+                "No buffet car",
+                "Off-peak pricing"
               ],
-              "answer": 0,
+              "answer": 3,
               "why": "Off-peak tickets are cheaper."
             },
             {
@@ -11559,12 +12723,12 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "What must cyclists reserve?",
               "options": [
-                "A space for the bicycle",
+                "A sleeper berth",
                 "A seat by the window",
-                "A meal",
-                "A sleeper berth"
+                "A space for the bicycle",
+                "A meal"
               ],
-              "answer": 0,
+              "answer": 2,
               "why": "Reserve a space for the bicycle."
             }
           ],
@@ -11620,8 +12784,8 @@ window.FP_CONTENT = {
               "options": [
                 "nocturnal",
                 "wild",
-                "hungry",
-                "small"
+                "small",
+                "hungry"
               ],
               "answer": 0,
               "why": "Forbidden near nocturnal animals."
@@ -11661,12 +12825,12 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "What must visitors not do?",
               "options": [
-                "Tap on glass",
                 "Take photographs",
-                "Use the safari train",
-                "Sit by the lake"
+                "Sit by the lake",
+                "Tap on glass",
+                "Use the safari train"
               ],
-              "answer": 0,
+              "answer": 2,
               "why": "Do not tap on glass."
             },
             {
@@ -11700,16 +12864,16 @@ window.FP_CONTENT = {
         {
           "title": "Section 3 · Tutorial discussion: essay plan",
           "voice": "en-GB",
-          "voice1": "f",
-          "voice2": "m",
+          "voice1": "m",
+          "voice2": "f",
           "script1": "For my essay plan, I want to argue that homework should be limited in primary school. Young children learn best through play. I have two studies to support this. I will write the introduction today and the conclusion on Thursday.",
           "script2": "The introduction should state your position clearly. Let us check your references together now. You need at least five academic sources. The essay is due next Monday, so leave time for proofreading. I can read your draft on Sunday if you send it Saturday night.",
-          "script": "Mia: For my essay plan, I want to argue that homework should be limited in primary school. Liam: The introduction should state your position clearly. Mia: Young children learn best through play. Liam: Let us check your references together now. Mia: I have two studies to support this. Liam: You need at least five academic sources. Mia: I will write the introduction today and the conclusion on Thursday. Liam: The essay is due next Monday, so leave time for proofreading. I can read your draft on Sunday if you send it Saturday night.",
+          "script": "Liam: For my essay plan, I want to argue that homework should be limited in primary school. Mia: The introduction should state your position clearly. Liam: Young children learn best through play. Mia: Let us check your references together now. Liam: I have two studies to support this. Mia: You need at least five academic sources. Liam: I will write the introduction today and the conclusion on Thursday. Mia: The essay is due next Monday, so leave time for proofreading. I can read your draft on Sunday if you send it Saturday night.",
           "questions": [
             {
               "type": "fill",
               "kind": "Completion · write your answer",
-              "q": "Mia argues homework in primary school should be ______.",
+              "q": "Liam argues homework in primary school should be ______.",
               "answerText": "limited",
               "aliases": [
                 "limited"
@@ -11736,8 +12900,8 @@ window.FP_CONTENT = {
                 "Liam",
                 "Neither"
               ],
-              "answer": 1,
-              "why": "Liam can read the draft on Sunday."
+              "answer": 0,
+              "why": "Mia can read the draft on Sunday."
             },
             {
               "type": "matching",
@@ -11748,13 +12912,13 @@ window.FP_CONTENT = {
                 "Liam",
                 "Neither"
               ],
-              "answer": 0,
-              "why": "Mia will write the introduction today."
+              "answer": 1,
+              "why": "Liam will write the introduction today."
             },
             {
               "type": "fill",
               "kind": "Completion · write your answer",
-              "q": "She needs at least ______ sources.",
+              "q": "He needs at least ______ sources.",
               "answerText": "five",
               "aliases": [
                 "5",
@@ -11796,7 +12960,7 @@ window.FP_CONTENT = {
             {
               "type": "fill",
               "kind": "Completion · write your answer",
-              "q": "She has ______ studies to support her argument.",
+              "q": "He has ______ studies to support his argument.",
               "answerText": "two",
               "aliases": [
                 "2",
@@ -11809,24 +12973,20 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "What should the introduction do?",
               "options": [
-                "State the position clearly",
                 "List all references",
+                "State the position clearly",
                 "Summarise the conclusion",
                 "Thank the reader"
               ],
-              "answer": 0,
+              "answer": 1,
               "why": "State your position clearly."
             }
           ],
           "audioFiles": {
             "f": [
-              "N4-3F-1.mp3",
-              "N4-3F-2.mp3"
+              "N4-3D.mp3"
             ],
-            "m": [
-              "N4-3M-1.mp3",
-              "N4-3M-2.mp3"
-            ]
+            "m": []
           }
         },
         {
@@ -11840,12 +13000,12 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "What do seismometers detect?",
               "options": [
-                "Tiny earthquakes from moving magma",
-                "Volcanic lightning",
                 "Ash clouds",
-                "Lava temperature"
+                "Lava temperature",
+                "Volcanic lightning",
+                "Tiny earthquakes from moving magma"
               ],
-              "answer": 0,
+              "answer": 3,
               "why": "Seismometers detect tiny earthquakes."
             },
             {
@@ -11918,12 +13078,12 @@ window.FP_CONTENT = {
               "kind": "Multiple choice",
               "q": "What can monitoring NOT guarantee?",
               "options": [
-                "Safety",
-                "Better maps",
+                "Cheaper flights",
                 "More tourists",
-                "Cheaper flights"
+                "Safety",
+                "Better maps"
               ],
-              "answer": 0,
+              "answer": 2,
               "why": "Monitoring cannot guarantee safety."
             },
             {
@@ -11950,10 +13110,10 @@ window.FP_CONTENT = {
             }
           ],
           "audioFiles": [
-            "N4-3M-1.mp3",
-            "N4-3M-2.mp3",
-            "N4-3M-3.mp3",
-            "N4-3M-4.mp3"
+            "N4-4-1.mp3",
+            "N4-4-2.mp3",
+            "N4-4-3.mp3",
+            "N4-4-4.mp3"
           ]
         }
       ],

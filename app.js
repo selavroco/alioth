@@ -18,13 +18,13 @@ var TR = {
   },
   ru: {
     nav: {yourLearning:"ВАШЕ ОБУЧЕНИЕ", home:"Главная", mocks:"Мок-тесты", writing:"Письмо", speaking:"Говорение", plan:"План занятий", vocab:"Словарь", games:"Игры", tools:"Инструменты", results:"Результаты", settings:"Настройки"},
-    home: {kicker:"ВАША СЛЕДУЮЩАЯ ЦЕЛЬ", title:"Достигните следующего <em>балла</em>.", desc:"Продуманная практика, понятная обратная связь и путь, который подходит именно вам.", explore:"Открыть бесплатные тесты ↗", writing:"Открыть мастерскую письма →", welcomeBack:"С возвращением, {name}.", littleProgress:"Каждый день — маленький шаг вперед.", freePractice:"БЕСПЛАТНАЯ ПРАКТИКА В ФОРМАТЕ IELTS", yourTarget:"ВАША ЦЕЛЬ", ieltsBand:"Балл IELTS", everyStep:"Каждая сосредоточенная практика приближает к цели.", goodMorning:"Доброе {time}, {name}.", oneStep:"Одна сосредоточенная сессия — это шаг вперед.", fourSkills:"ЧЕТЫРЕ НАВЫКА", practiceProfile:"Ваш профиль практики", seeProgress:"См. прогресс ↗", todayPath:"Путь на сегодня", chooseSkill:"Выберите один навык", reviewAnswers:"Проверьте свои ответы", startPractice:"Начать бесплатную практику →", latestResult:"Последний результат", attempts:"попыток", keepMomentum:"СОХРАНИТЕ ИМПУЛЬС", writingStudio:"Мастер письма", writingSub:"Подсказки · редактор и таймер", speakingRoom:"Комната говорения", speakingSub:"Часть 1, карточки подсказок и практика", nextStep:"ВЫБЕРИТЕ СВОЙ СЛЕДУЮЩИЙ ШАГ", honesty:"Оригинальная практика в стиле IELTS. Не официальный и не скопированный экзамен."},
-    mocks: {kicker:"БИБЛИОТЕКА ПРАКТИКИ IELTS", title:"Тесты, которые живут здесь.", subtitle:"Полноразмерные оригинальные пробные тесты с таймером, проверкой ответов и примерным баллом.", libCount:"Полноразмерные оригинальные тесты", noticeTitle:"Практикуйтесь бесплатно прямо здесь.", noticeText:"Оригинальные тесты в стиле IELTS; не нужен аккаунт GoPrep или официального сайта. Это не официальные или скопированные экзаменационные вопросы.", noPaywall:"БЕЗ ОПЛАТЫ", builtFor:"СОЗДАНО ДЛЯ РЕАЛЬНОЙ ПРАКТИКИ", f1:"Ограниченное по времени прохождение", f2:"40 вопросов", f3:"Разъяснения", f4:"Сохраненные результаты", moreThan:"БОЛЬШЕ ЧЕМ ТОЛЬКО ВЫБОР", writeSay:"Пишите. Говорите.<br><em>Получите полезную обратную связь.</em>", writingPrompts:"Оригинальные подсказки для письма и карточки для говорения.", openWriting:"Открыть письмо →", exploreSpeaking:"Исследовать говорение ↗", library:"БИБЛИОТЕКА ПРАКТИКИ IELTS", freeOriginal:"БЕСПЛАТНО · ОРИГИНАЛЬНО", questions:"вопросов", suggestedTime:"предполагаемое время", bandEstimate:"примерный балл", lastScore:"Последний балл · {band}", notAttempted:"Еще не пройдено", practiseAgain:"Пройти снова", startMock:"Начать тест", backToLibrary:"← Назад в библиотеку", leaveConfirm:"Выйти из теста? Незавершённые ответы могут потеряться.", timeLeft:"ВРЕМЯ ОСТАЛОСЬ", paperMap:"КАРТА БЛАНКА", questions:"Вопросы", finishMock:"Завершить тест →", timeComplete:"ВРЕМЯ ВЫШЛО", mockComplete:"ТЕСТ ЗАВЕРШЕН", reviewAnswers2:"Узнайте из каждого ответа", chooseAnother:"Выбрать другой тест →", unofficialEstimate:"Примерная оценка практики. Конвертация варьируется в зависимости от версии IELTS; этот оригинальный тест использует свою шкалу.", answerReview:"ПРОВЕРКА ОТВЕТОВ", q:"Вопрос", yourAnswer:"Ваш ответ:", notAnswered:"Не отвечено", correct:"Правильно", incorrect:"Неправильно", readTranscript:"Прочитать транскрипт практики", section:"Раздел", originalPractice:"Оригинальные вопросы практики · балл является примерным."},
-    writing: {kicker:"ПИСЬМО IELTS", title:"Мастер письма.", subtitle:"Оригинальные временные подсказки с сохраняющимся редактором и необязательной обратной связью по критериям AI.", prompts:"подсказок", buildResponse:"СОЗДАЙТЕ ЛУЧШИЙ ОТВЕТ", purpose:"Практикуйтесь с целью.<br><em>Улучшайтесь шаг за шагом.</em>", task1Visuals:"Визуальные материалы Задания 1, письма и эссе Задания 2.", task1:"ЗАДАНИЕ 1", task2:"ЗАДАНИЕ 2", searchPlaceholder:"Поиск подсказок…", taskSwitch1:"Задание 1 · {n} подсказок", taskSwitch2:"Задание 2 · {n} подсказок", promptsCount:"подсказок", yourResponse:"ВАШ ОТВЕТ", timer:"Запустить таймер {min} мин", words:"слов", target:"цель", clear:"Очистить", requestFeedback:"Запросить обратную связь AI →", aiEstimate:"Yozuv bandi ishlayotgan server AI tekshiruvini talab qiladi; aks holda mezon ro‘yxatlari va o‘z tekshiruvi bor, ball to‘qib chiqarmaymiz. Matn faqat tekshiruv so‘raganingizda serverga yuboriladi.", atLeast:"Не менее {min} слов · {min} минут", taskAchievement:"Достижение задания", coherence:"Связность и логичность", lexical:"Лексический ресурс", grammar:"Грамматический охват и точность", originalPrompt:"Оригинальная подсказка для практики · не официальный IELTS", backToPrompts:"← Библиотека подсказок", backToPromptsShort:"← Подсказки", minWords70:"Напишите не менее 70 слов перед запросом обратной связи.", aiNotEnabled:"Оценка AI не включена", aiSetup:"Никакой балл не будет изобретен. Установите OPENAI_API_KEY=your-key на сервере, перезапустите его и войдите, чтобы включить оценку.", sendConfirm:"Отправить ваш ответ для примерной оценки AI?", assessing:"Оценка…", estimatedTaskBand:"ПРИМЕРНЫЙ БАЛЛ ЗА ЗАДАНИЕ", aiFeedback:"ОБРАТНАЯ СВЯЗЬ AI · ПРИМЕРНАЯ ОЦЕНКА", strengths:"Сильные стороны", nextSteps:"Следующие шаги", myResults:"Мои результаты →", clearDraftConfirm:"Очистить этот черновик?", writingTimeUp:"Время на письмо истекло. Ваш черновик сохранен.", timerRunning:"Таймер запущен", task1Label:"Задание 1 · {n} подсказок", task2Label:"Задание 2 · {n} подсказок"},
-    speaking: {kicker:"ГОВОРЕНИЕ IELTS", title:"Комната говорения.", subtitle:"Практикуйте Часть 1, карточки подсказок, Часть 3 уточняющие вопросы и записанные ответы.", cueCards:"оригинальных карточек подсказок", part1:"01 · Часть 1", part2:"02 · Часть 2 + 3", full:"03 · Полная практика", part1Topic:"ТЕМА ЧАСТИ 1", introduction:"ЗНАКОМСТВО И ИНТЕРВЬЮ", tip:"Отвечайте несколькими связанными предложениями. Добавьте причину или пример.", part2LongTurn:"ЧАСТЬ 2 · ДЛИТЕЛЬНЫЙ ОТВЕТ", prepare:"1 мин подготовка", speak:"до 2 мин ответ", startPrep:"Начать подготовку →", part3:"ЧАСТЬ 3 · УТОЧНЯЮЩИЙ ОБСУДЖЕНИЕ", developTopic:"Развить тему", yourSpeaking:"ВАША ПРАКТИКА ГОВОРЕНИЯ", record:"Записать ответ", recordingReady:"Запись готова", micStarts:"Микрофон включается только когда вы нажимаете Record. Аудио остается на этой вкладке до запроса оценки.", recordingReady2:"Запись готова на этой вкладке.", record:"Записать", stop:"Остановить", discard:"Отклонить", requestFeedback2:"Запросить обратную связь AI →", audioEstimate:"Оценка band за говорение доступна, только когда работает серверная AI-проверка. Без неё запись остаётся во вкладке для самопроверки — балл не выдумывается.", cueLibrary:"БИБЛИОТЕКА КАРТОЧЕК ПОДСКАЗОК", searchCue:"Поиск карточек подсказок…", speakNaturally:"Говорите естественно. Развивайте идеи, а не запоминайте идеальный ответ.", part1Short:"Часть 1", part2Short:"Часть 2 + 3", fullShort:"Полная практика", partX:"Часть {x} / 3", interview:"Часть 1 · вопросы интервью", longTurn:"Часть 2 · подготовка и длительный ответ", discussion:"Часть 3 · уточняющие вопросы обсуждения", prevPart:"← Предыдущая часть", nextPart:"Следующая часть →", speakingFeedback:"ОБРАТНАЯ СВЯЗЬ ПО ГОВОРЕНИЮ · НЕОФИЦИАЛЬНО", responseReviewed:"Ваш ответ просмотрен.", feedbackBased:"Обратная связь основана на вашей записи.", estimatedBand:"ПРИМЕРНЫЙ БАЛЛ", fourCriteria:"ЧЕТЫРЕ КРИТЕРИЯ IELTS", transcript:"Транскрипт", results2:"Мои результаты →", oneMinPrep:"Одна минута на подготовку; затем запишите свой ответ.", micUnavailable:"Микрофон недоступен. Проверьте разрешения браузера.", notConfigured:"Диктофон работает, но балл или обратная связь по произношению не выдумываются.", sendAudioConfirm:"Отправить это аудио для примерной оценки говорения IELTS?", preparingAudio:"Подготовка аудиооценки…", assessmentFailed:"Оценка не удалась.", noBandReturned:"Примерный балл не возвращен.", speakingReviewed:"Ваш ответ просмотрен."},
+    home: {kicker:"ВАША СЛЕДУЮЩАЯ ЦЕЛЬ", title:"Достигните следующего <em>балла</em>.", desc:"Продуманная практика, понятная обратная связь и путь, который подходит именно вам.", explore:"Открыть бесплатные тесты ↗", writing:"Открыть мастерскую письма →", welcomeBack:"С возвращением, {name}.", littleProgress:"Каждый день — маленький шаг вперед.", freePractice:"БЕСПЛАТНАЯ ПРАКТИКА В ФОРМАТЕ IELTS", yourTarget:"ВАША ЦЕЛЬ", ieltsBand:"Балл IELTS", everyStep:"Каждая сосредоточенная практика приближает к цели.", goodMorning:"Доброе {time}, {name}.", oneStep:"Одна сосредоточенная сессия — это шаг вперед.", fourSkills:"ЧЕТЫРЕ НАВЫКА", practiceProfile:"Ваш профиль практики", seeProgress:"См. прогресс ↗", todayPath:"Путь на сегодня", chooseSkill:"Выберите один навык", reviewAnswers:"Проверьте свои ответы", startPractice:"Начать бесплатную практику →", latestResult:"Последний результат", attempts:"попыток", keepMomentum:"СОХРАНИТЕ ИМПУЛЬС", writingStudio:"Мастер письма", writingSub:"Подсказки · редактор и таймер", speakingRoom:"Комната говорения", speakingSub:"Часть 1, карточки и практика", nextStep:"ВЫБЕРИТЕ СВОЙ СЛЕДУЮЩИЙ ШАГ", honesty:"Оригинальная практика в стиле IELTS. Не официальный и не скопированный экзамен."},
+    mocks: {kicker:"БИБЛИОТЕКА ПРАКТИКИ IELTS", title:"Тесты, которые живут здесь.", subtitle:"Полноразмерные оригинальные пробные тесты с таймером, проверкой ответов и примерным баллом.", libCount:"Полноразмерные оригинальные тесты", noticeTitle:"Практикуйтесь бесплатно прямо здесь.", noticeText:"Оригинальные тесты в стиле IELTS; не нужен аккаунт GoPrep или официального сайта. Это не официальные или скопированные экзаменационные вопросы.", noPaywall:"БЕЗ ОПЛАТЫ", builtFor:"СОЗДАНО ДЛЯ РЕАЛЬНОЙ ПРАКТИКИ", f1:"Ограниченное по времени прохождение", f2:"40 вопросов", f3:"Разъяснения", f4:"Сохраненные результаты", moreThan:"БОЛЬШЕ ЧЕМ ТОЛЬКО ВЫБОР", writeSay:"Пишите. Говорите.<br><em>Получите полезную обратную связь.</em>", writingPrompts:"Оригинальные задания для письма и карточки для говорения.", openWriting:"Открыть письмо →", exploreSpeaking:"Исследовать говорение ↗", library:"БИБЛИОТЕКА ПРАКТИКИ IELTS", freeOriginal:"БЕСПЛАТНО · ОРИГИНАЛЬНО", questions:"вопросов", suggestedTime:"предполагаемое время", bandEstimate:"примерный балл", lastScore:"Последний балл · {band}", notAttempted:"Еще не пройдено", practiseAgain:"Пройти снова", startMock:"Начать тест", backToLibrary:"← Назад в библиотеку", leaveConfirm:"Выйти из теста? Незавершённые ответы могут потеряться.", timeLeft:"ВРЕМЯ ОСТАЛОСЬ", paperMap:"КАРТА БЛАНКА", questions:"Вопросы", finishMock:"Завершить тест →", timeComplete:"ВРЕМЯ ВЫШЛО", mockComplete:"ТЕСТ ЗАВЕРШЕН", reviewAnswers2:"Узнайте из каждого ответа", chooseAnother:"Выбрать другой тест →", unofficialEstimate:"Примерная оценка практики. Конвертация варьируется в зависимости от версии IELTS; этот оригинальный тест использует свою шкалу.", answerReview:"ПРОВЕРКА ОТВЕТОВ", q:"Вопрос ", yourAnswer:"Ваш ответ:", notAnswered:"Не отвечено", correct:"Правильно", incorrect:"Неправильно", readTranscript:"Прочитать транскрипт практики", section:"Раздел", originalPractice:"Оригинальные вопросы практики · балл является примерным."},
+    writing: {kicker:"ПИСЬМО IELTS", title:"Мастер письма.", subtitle:"Оригинальные задания на время с сохраняющимся редактором и необязательной обратной связью по критериям AI.", prompts:"заданий", buildResponse:"СОЗДАЙТЕ ЛУЧШИЙ ОТВЕТ", purpose:"Практикуйтесь с целью.<br><em>Улучшайтесь шаг за шагом.</em>", task1Visuals:"Визуальные материалы Задания 1, письма и эссе Задания 2.", task1:"ЗАДАНИЕ 1", task2:"ЗАДАНИЕ 2", searchPlaceholder:"Поиск заданий…", taskSwitch1:"Задание 1 · {n} заданий", taskSwitch2:"Задание 2 · {n} заданий", promptsCount:"заданий", yourResponse:"ВАШ ОТВЕТ", timer:"Запустить таймер {min} мин", words:"слов", target:"цель", clear:"Очистить", requestFeedback:"Запросить обратную связь AI →", aiEstimate:"Yozuv bandi ishlayotgan server AI tekshiruvini talab qiladi; aks holda mezon ro‘yxatlari va o‘z tekshiruvi bor, ball to‘qib chiqarmaymiz. Matn faqat tekshiruv so‘raganingizda serverga yuboriladi.", atLeast:"Не менее {min} слов · {min} минут", taskAchievement:"Достижение задания", coherence:"Связность и логичность", lexical:"Лексический ресурс", grammar:"Грамматический охват и точность", originalPrompt:"Оригинальное задание для практики · не официальный IELTS", backToPrompts:"← Библиотека заданий", backToPromptsShort:"← Подсказки", minWords70:"Напишите не менее 70 слов перед запросом обратной связи.", aiNotEnabled:"Оценка AI не включена", aiSetup:"Никакой балл не будет изобретен. Установите OPENAI_API_KEY=your-key на сервере, перезапустите его и войдите, чтобы включить оценку.", sendConfirm:"Отправить ваш ответ для примерной оценки AI?", assessing:"Оценка…", estimatedTaskBand:"ПРИМЕРНЫЙ БАЛЛ ЗА ЗАДАНИЕ", aiFeedback:"ОБРАТНАЯ СВЯЗЬ AI · ПРИМЕРНАЯ ОЦЕНКА", strengths:"Сильные стороны", nextSteps:"Следующие шаги", myResults:"Мои результаты →", clearDraftConfirm:"Очистить этот черновик?", writingTimeUp:"Время на письмо истекло. Ваш черновик сохранен.", timerRunning:"Таймер запущен", task1Label:"Задание 1 · {n} заданий", task2Label:"Задание 2 · {n} заданий"},
+    speaking: {kicker:"ГОВОРЕНИЕ IELTS", title:"Комната говорения.", subtitle:"Практикуйте Часть 1, карточки, Часть 3 уточняющие вопросы и записанные ответы.", cueCards:"оригинальных карточек", part1:"01 · Часть 1", part2:"02 · Часть 2 + 3", full:"03 · Полная практика", part1Topic:"ТЕМА ЧАСТИ 1", introduction:"ЗНАКОМСТВО И ИНТЕРВЬЮ", tip:"Отвечайте несколькими связанными предложениями. Добавьте причину или пример.", part2LongTurn:"ЧАСТЬ 2 · ДЛИТЕЛЬНЫЙ ОТВЕТ", prepare:"1 мин подготовка", speak:"до 2 мин ответ", startPrep:"Начать подготовку →", part3:"ЧАСТЬ 3 · УТОЧНЯЮЩИЙ ОБСУДЖЕНИЕ", developTopic:"Развить тему", yourSpeaking:"ВАША ПРАКТИКА ГОВОРЕНИЯ", record:"Записать ответ", recordingReady:"Запись готова", micStarts:"Микрофон включается только когда вы нажимаете Record. Аудио остается на этой вкладке до запроса оценки.", recordingReady2:"Запись готова на этой вкладке.", record:"Записать", stop:"Остановить", discard:"Отклонить", requestFeedback2:"Запросить обратную связь AI →", audioEstimate:"Оценка band за говорение доступна, только когда работает серверная AI-проверка. Без неё запись остаётся во вкладке для самопроверки — балл не выдумывается.", cueLibrary:"БИБЛИОТЕКА КАРТОЧЕК ПОДСКАЗОК", searchCue:"Поиск карточек…", speakNaturally:"Говорите естественно. Развивайте идеи, а не запоминайте идеальный ответ.", part1Short:"Часть 1", part2Short:"Часть 2 + 3", fullShort:"Полная практика", partX:"Часть {x} / 3", interview:"Часть 1 · вопросы интервью", longTurn:"Часть 2 · подготовка и длительный ответ", discussion:"Часть 3 · уточняющие вопросы обсуждения", prevPart:"← Предыдущая часть", nextPart:"Следующая часть →", speakingFeedback:"ОБРАТНАЯ СВЯЗЬ ПО ГОВОРЕНИЮ · НЕОФИЦИАЛЬНО", responseReviewed:"Ваш ответ просмотрен.", feedbackBased:"Обратная связь основана на вашей записи.", estimatedBand:"ПРИМЕРНЫЙ БАЛЛ", fourCriteria:"ЧЕТЫРЕ КРИТЕРИЯ IELTS", transcript:"Транскрипт", results2:"Мои результаты →", oneMinPrep:"Одна минута на подготовку; затем запишите свой ответ.", micUnavailable:"Микрофон недоступен. Проверьте разрешения браузера.", notConfigured:"Диктофон работает, но балл или обратная связь по произношению не выдумываются.", sendAudioConfirm:"Отправить это аудио для примерной оценки говорения IELTS?", preparingAudio:"Подготовка аудиооценки…", assessmentFailed:"Оценка не удалась.", noBandReturned:"Примерный балл не возвращен.", speakingReviewed:"Ваш ответ просмотрен."},
     plan: {kicker:"ВАШ ПЛАН ЗАНЯТИЙ", title:"Персонализированный дневной план.", subtitle:"Мы создаем план день за днем от даты вашего экзамена, ориентируясь на ваш слабейший навык.", setGoal:"Установите ваш целевой балл и дату экзамена, чтобы получить план.", targetScore:"Целевой общий балл", examDate:"Дата экзамена", daysLeft:"дней до вашего экзамена", generatePlan:"Создать мой план", today:"Сегодня", task:"Задание", skill:"Навык", duration:"мин", completed:"Завершено", noPlan:"Плана еще нет. Установите вашу цель и дату экзамена в Профиле.", weakSkill:"Сначала сосредоточьтесь на вашем слабейшем навыке.", streak:"серия", reminders:"Напоминания о занятиях", reminderTime:"Время напоминания", examCountdown:"Обратный отсчет до экзамена"},
     vocab: {kicker:"ВАШ СЛОВАРЬ", title:"Карточки с интервалом повторений.", subtitle:"Слова возвращаются на повторение по расписанию, чтобы закрепиться.", addWord:"Добавить слово", word:"Слово", translation:"Перевод", example:"Пример предложения", known:"Известно", learning:"Изучается", review:"Повторение", noWords:"Еще нет слов. Добавьте свое первое слово.", saveWord:"Сохранить слово", deleteWord:"Удалить", reviewMode:"Режим повторения", flip:"Перевернуть карточку", correct:"Я знал это", wrong:"Я забыл это"},
-    games: {kicker:"ИГРЫ IELTS", title:"Тренируйтесь в игре.", subtitle:"Короткие игры для развития скорости чтения, слушания и словаря.", runner:"IELTS Runner", runnerDesc:"Игра на скорость чтения — найдите правильное слово до истечения времени.", speakOrDie:"Speak or Die", speakOrDieDesc:"Быстрые упражнения на говорение по таймеру.", speakingChallenge:"Speaking Challenge", speakingChallengeDesc:"Отвечайте на вопросы карточек подсказок под давлением.", play:"Играть"},
+    games: {kicker:"ИГРЫ IELTS", title:"Тренируйтесь в игре.", subtitle:"Короткие игры для развития скорости чтения, слушания и словаря.", runner:"IELTS Runner", runnerDesc:"Игра на скорость чтения — найдите правильное слово до истечения времени.", speakOrDie:"Speak or Die", speakOrDieDesc:"Быстрые упражнения на говорение по таймеру.", speakingChallenge:"Speaking Challenge", speakingChallengeDesc:"Отвечайте на вопросы карточек под давлением.", play:"Играть"},
     tools: {kicker:"БЕСПЛАТНЫЕ ИНСТРУМЕНТЫ IELTS", title:"Калькуляторы и конвертеры баллов.", subtitle:"Рассчитайте свой балл и сравните его с другими экзаменами.", bandCalc:"Калькулятор балла IELTS", bandCalcDesc:"Усредните ваши четыре балла за навыки.", listeningCalc:"Калькулятор балла за аудирование", listeningCalcDesc:"Получите ваш балл за аудирование по правильным ответам из 40.", readingCalc:"Калькулятор балла за чтение", readingCalcDesc:"Получите ваш академический балл за чтение по правильным ответам из 40.", converter:"Конвертер баллов IELTS", converterDesc:"Сравните IELTS с TOEFL, Duolingo, PTE и CEFR.", correctAnswers:"Правильных ответов из 40", calculate:"Рассчитать", estimatedBand:"Примерный балл", overallBand:"Общий балл", universityReqs:"Требования университетов по IELTS", speakingTopics:"Генератор тем для говорения", writingTopics:"Генератор тем для письма"},
     results: {kicker:"ВАШИ ДАННЫЕ ПРАКТИКИ", title:"Прогресс, показан честно.", subtitle:"Последние оценки и сохраненные попытки; один результат никогда не называется вашим историческим средним.", practiceHistory:"История практики", latestEstimate:"Последняя оценка", noAssessedPractice:"Нет оцененной практики", attemptsHistory:"попыток", aiEstimate:"Оценка AI", emptyHistory:"Пройдите тест или запросите обратную связь AI, чтобы увидеть результат.", allScoresEstimate:"Все баллы являются примерными, не официальными результатами IELTS.", skillUpper:"{skill} ПОСЛЕДНИЙ", latest:"Последний · {date}", noAssessed:"Нет оцененной практики"},
     profile: {kicker:"ВАШ ПРОФИЛЬ ОБУЧЕНИЯ", title:"Задайте свое направление.", subtitle:"Ваш самооцененный уровень является личной оценкой, не оценкой IELTS.", ieltsGoal:"ВАША ЦЕЛЬ IELTS", yourName:"Ваше имя", targetBand:"Целевой балл", englishLevel:"Уровень английского", examDate:"Дата экзамена", dailyStudy:"Ежедневное время обучения", saveProfile:"Сохранить профиль →", profileSaved:"Профиль сохранен.", welcomeBack2:"С возвращением, {name}.", progressStarts:"Ваш прогресс начинается здесь", completePractice:"Пройдите практику, чтобы увидеть свой первый результат."},
@@ -110,10 +110,12 @@ var EXTRA6={"en":{"hub":{"fullMocks":"full mocks","prompts":"prompts","cueCards"
 Object.keys(EXTRA6).forEach(function(lang){Object.keys(EXTRA6[lang]).forEach(function(g){TR[lang][g]=Object.assign(TR[lang][g]||{},EXTRA6[lang][g]);});});
 var EXTRA7={"en":{"syncUI":{"syncing":"Saving…","synced":"Synced","local":"Local only","offline":"Offline · saved locally","conflict":"Sync conflict","error":"Sync error","keepLocal":"Keep this device","useServer":"Use server version","conflictText":"This device and the server both changed since the last sync. Choose which copy to keep — attempts from both are merged either way.","diag":"Download diagnostics"}},"ru":{"syncUI":{"syncing":"Сохраняем…","synced":"Синхронизировано","local":"Только локально","offline":"Офлайн · сохранено локально","conflict":"Конфликт синхронизации","error":"Ошибка синхронизации","keepLocal":"Оставить этот прибор","useServer":"Взять серверную версию","conflictText":"Это устройство и сервер менялись с последней синхронизации. Выберите копию — попытки с обоих устройств всё равно объединятся.","diag":"Скачать диагностику"}},"uz":{"syncUI":{"syncing":"Saqlanmoqda…","synced":"Sinxronlangan","local":"Faqat lokal","offline":"Oflayn · lokal saqlandi","conflict":"Sinxron ziddiyati","error":"Sinxron xatosi","keepLocal":"Shu qurilmani qoldirish","useServer":"Server versiyasini olish","conflictText":"Bu qurilma va server oxirgi sinxrondan beri o‘zgardi. Qaysi nusxani saqlashni tanlang — urinishlar baribir birlashadi.","diag":"Diagnostikani yuklash"}}};
 Object.keys(EXTRA7).forEach(function(lang){Object.keys(EXTRA7[lang]).forEach(function(g){TR[lang][g]=Object.assign(TR[lang][g]||{},EXTRA7[lang][g]);});});
-var BUILD_ID="2027.01.02-5";
+var BUILD_ID="2027.01.02-6";
 var EXTRA8={"en":{"mvp":{"preliminary":"Preliminary estimate","preliminaryShort":"Preliminary","vsPrevious":"vs previous"}},"ru":{"mvp":{"preliminary":"Предварительная оценка","preliminaryShort":"Предварительно","vsPrevious":"к предыдущей"}},"uz":{"mvp":{"preliminary":"Dastlabki baho","preliminaryShort":"Dastlabki","vsPrevious":"oldingisiga nisbatan"}}};
 Object.keys(EXTRA8).forEach(function(lang){Object.keys(EXTRA8[lang]).forEach(function(g){TR[lang][g]=Object.assign(TR[lang][g]||{},EXTRA8[lang][g]);});});
-var CURRENT_LANG = localStorage.getItem('fp.lang') || 'en';
+var EXTRA9={"en": {"nav": {"today": "Daily session", "xray": "Essay X-Ray", "moreShort": "More", "essay": "Essay"}, "mocks": {"title": "Mock tests", "subtitle": "Listening and Reading with a timer, explanations and an estimated band."}, "writing": {"title": "Writing", "subtitle": "Pick a task, write against the clock, then see every error the X-Ray can find."}, "speaking": {"title": "Speaking", "subtitle": "Record an answer and check your pace, fillers and grammar."}, "vocab": {"title": "Vocabulary", "subtitle": "Words come back for review just before you forget them."}, "results": {"title": "Your results", "subtitle": "Your latest scores and everything you have done."}, "profile": {"title": "Profile", "subtitle": "Your goal and exam date shape the plan."}, "plan": {"title": "Study plan", "subtitle": "A day-by-day plan up to your exam, built around your weakest skill.", "scheduleTitle": "Your schedule"}, "games": {"title": "Games", "subtitle": "Short rounds for reading speed and vocabulary."}, "tools": {"title": "Band calculator", "subtitle": "Turn correct answers into a band."}, "settings": {"title": "Settings", "subtitle": "Language, theme and your data."}, "settingsV2": {"cleared": "Local data cleared."}, "hub": {"fullMocks": "tests"}}, "ru": {"nav": {"today": "Занятие дня", "xray": "Рентген эссе", "moreShort": "Ещё", "essay": "Эссе"}, "mocks": {"title": "Пробные тесты", "subtitle": "Listening и Reading с таймером, разбором ответов и примерным баллом."}, "writing": {"title": "Writing", "subtitle": "Выберите задание, напишите ответ на время и посмотрите, какие ошибки найдёт рентген."}, "speaking": {"title": "Speaking", "subtitle": "Запишите ответ и проверьте темп, слова-паразиты и грамматику."}, "vocab": {"title": "Словарь", "subtitle": "Слова возвращаются на повторение, пока не запомнятся."}, "results": {"title": "Ваши результаты", "subtitle": "Последние баллы и все ваши попытки."}, "profile": {"title": "Профиль", "subtitle": "Цель и дата экзамена определяют план."}, "plan": {"title": "План занятий", "subtitle": "План по дням до экзамена с упором на самый слабый навык.", "scheduleTitle": "Ваше расписание"}, "games": {"title": "Игры", "subtitle": "Короткие раунды на скорость чтения и словарный запас."}, "tools": {"title": "Калькулятор балла", "subtitle": "Переведите верные ответы в балл IELTS."}, "settings": {"title": "Настройки", "subtitle": "Язык, тема и ваши данные."}, "settingsV2": {"cleared": "Локальные данные удалены."}, "hub": {"fullMocks": "тестов"}}, "uz": {"nav": {"today": "Kunlik mashg‘ulot", "xray": "Insho X-Ray", "moreShort": "Yana", "essay": "Insho"}, "mocks": {"title": "Mock testlar", "subtitle": "Taymer, javoblar tahlili va taxminiy ball bilan Listening va Reading."}, "writing": {"title": "Writing", "subtitle": "Topshiriq tanlang, vaqtga yozing va X-Ray topgan xatolarni ko‘ring."}, "speaking": {"title": "Speaking", "subtitle": "Javobni yozib oling, tezlik, ortiqcha so‘zlar va grammatikani tekshiring."}, "vocab": {"title": "Lug‘at", "subtitle": "So‘zlar yodda qolguncha takrorlash uchun qaytadi."}, "results": {"title": "Natijalaringiz", "subtitle": "So‘nggi ballar va barcha urinishlaringiz."}, "profile": {"title": "Profil", "subtitle": "Maqsad va imtihon sanasi rejani belgilaydi."}, "plan": {"title": "O‘quv rejasi", "subtitle": "Imtihongacha kunma-kun reja, eng zaif ko‘nikmaga urg‘u bilan.", "scheduleTitle": "Jadvalingiz"}, "games": {"title": "O‘yinlar", "subtitle": "O‘qish tezligi va lug‘at uchun qisqa raundlar."}, "tools": {"title": "Ball kalkulyatori", "subtitle": "To‘g‘ri javoblarni IELTS balliga o‘tkazing."}, "settings": {"title": "Sozlamalar", "subtitle": "Til, mavzu va ma’lumotlaringiz."}, "settingsV2": {"cleared": "Mahalliy ma’lumotlar o‘chirildi."}, "hub": {"fullMocks": "test"}}};
+Object.keys(EXTRA9).forEach(function(lang){Object.keys(EXTRA9[lang]).forEach(function(g){TR[lang][g]=Object.assign(TR[lang][g]||{},EXTRA9[lang][g]);});});
+var CURRENT_LANG = localStorage.getItem('fp.lang') || (/^(ru|uz)/i.exec(navigator.language||'')||['en'])[0].toLowerCase();
 function t(path, vars){
   var parts = path.split('.');
   function look(lang){ var o = TR[lang]; for(var i=0;i<parts.length;i++){ if(!o || o[parts[i]]===undefined) return undefined; o = o[parts[i]]; } return o; }
@@ -156,10 +158,10 @@ function ensureMeta(){
 }
 function withDefaults(x){
   x=x||fresh();
-  x.settings=Object.assign({theme:"light",accent:"coral",dailyGoal:20,reminders:false,reminderTime:"19:00"},x.settings||{});
+  x.settings=Object.assign({theme:"light",accent:"violet",dailyGoal:20,reminders:false,reminderTime:"19:00"},x.settings||{});
   x.attempts=Array.isArray(x.attempts)?x.attempts:[];
   x.drafts=x.drafts||{};x.mockDrafts=x.mockDrafts||{};x.mistakes=Array.isArray(x.mistakes)?x.mistakes:[];
-  x.vocab=Array.isArray(x.vocab)?x.vocab:[];x.plan=x.plan||{target:"",date:"",days:[]};x.memo=x.memo||{};
+  x.vocab=Array.isArray(x.vocab)?x.vocab:[];x.plan=x.plan||{target:"",date:"",days:[]};x.memo=x.memo||{};x.days=x.days||{};x.drill=x.drill||{};x.xrayErr=x.xrayErr||{};x.fixed=Number(x.fixed)||0;
   x.meta=Object.assign({schemaVersion:4,rev:0,updatedAt:null,deviceId:""},x.meta||{});
   return x;
 }
@@ -180,6 +182,15 @@ function load(){
 
 var listenPrep={active:false,sec:0,timer:null},examSheet="questions";
 var S=load(),page="home",run=null,server=false,csrf="",account="",admin=false,ai=false,wp=null,wf="task1",wq="",wcat="All",ci=0,mode="cue",fullStep=0,cq="",ccat="All",rec=null,stream=null,parts=[],blob=null,blobUrl="",recSec=0,lastTranscript="",recog=null,examTick,recTick,writeInt=null,writeLeft=0,authKind="login",mockFilter="All",game=null,gameTick=null,pricingTick=null,planLoadTick=null,saleTick=null,pendingPhoto=null,audioSeqN=0,audioMidTimer=null,audioPreTimer=null;
+/* Test content changed in rev 2 (answer order, Not Given items): saved option indexes no longer point at the same options. */
+function migrateContent(){
+  if(!S.meta||S.meta.contentRev===2)return;
+  Object.keys(S.mockDrafts||{}).forEach(function(id){var tt=tests.find(function(x){return x.id===id;}),d=S.mockDrafts[id];if(tt&&d&&d.answers)d.answers=d.answers.map(function(v,i){return tt.questions[i]&&tt.questions[i].type==="fill"?v:null;});});
+  (S.mistakes||[]).forEach(function(m){if(m.qi!=null)return;var tt=tests.find(function(x){return x.id===m.testId;});if(!tt)return;var i=tt.questions.findIndex(function(q){return q.q===m.q;});if(i>=0){m.qi=i;m.kind=tt.questions[i].kind;}else delete m.testId;});
+  S.meta.contentRev=2;
+}
+function bandOf(a){var n=a&&a.estimatedBand!=null&&a.source!=="Built-in checker"?Number(a.estimatedBand):NaN;return Number.isFinite(n)?n:null;}
+function aiOn(){return !!((csrf&&ai)||personalKey());}
 function nextInterval(level){ var levels=[1,3,7,14,30]; return levels[Math.min(level,levels.length-1)]||1; }
 function reviewWord(id,grade){
   var w=S.vocab.find(function(x){return x.id===id;});if(!w)return;
@@ -275,11 +286,11 @@ function save(){
     },400);
   }else if(syncStatus!=="conflict"){setSync("local-only");}
 }
-function mergeServerState(srv){
+function mergeServerState(srv,force){
   srv=withDefaults(srv);
   var localRev=(S.meta&&S.meta.rev)||0,srvRev=(srv.meta&&srv.meta.rev)||0;
   var lastSync=Number(localStorage.getItem('fp.lastSyncRev')||0);
-  if(srvRev>lastSync&&localRev>lastSync&&srvRev!==localRev&&srv.meta&&S.meta&&srv.meta.deviceId&&S.meta.deviceId&&srv.meta.deviceId!==S.meta.deviceId){
+  if(!force&&srvRev>lastSync&&localRev>lastSync&&srvRev!==localRev&&srv.meta&&S.meta&&srv.meta.deviceId&&S.meta.deviceId&&srv.meta.deviceId!==S.meta.deviceId){
     serverPending=srv;setSync("conflict");logError("sync conflict local rev "+localRev+" server rev "+srvRev);return false;
   }
   var byId={};
@@ -291,9 +302,16 @@ function mergeServerState(srv){
   var mByKey={};
   (srv.mistakes||[]).concat(S.mistakes||[]).forEach(function(m){mByKey[m.testId+"|"+m.q+"|"+m.date]=m;});
   var srvNewer=srv.meta&&S.meta&&String(srv.meta.updatedAt||"")>String(S.meta.updatedAt||"");
-  var keepProfile=S.profile;
+  var keepProfile=S.profile,loc=S;
   S=srv;
-  S.attempts=mergedAttempts;S.vocab=Object.values(vById);S.mistakes=Object.values(mByKey).slice(0,120);
+  if(!srvNewer)S.settings=loc.settings;
+  Object.keys(loc.drafts||{}).forEach(function(k){var a=loc.drafts[k],b=S.drafts[k];if(!b||String(a.updated||"")>=String(b.updated||""))S.drafts[k]=a;});
+  Object.keys(loc.mockDrafts||{}).forEach(function(k){var a=loc.mockDrafts[k],b=S.mockDrafts[k];if(!b||(a.saved||0)>=(b.saved||0))S.mockDrafts[k]=a;});
+  Object.keys(loc.days||{}).forEach(function(k){var a=loc.days[k],b=S.days[k];if(!b||a.n>b.n)S.days[k]=a;});
+  Object.keys(loc.drill||{}).forEach(function(k){var a=loc.drill[k],b=S.drill[k];if(!b||(a.next||0)>=(b.next||0))S.drill[k]=a;});
+  Object.keys(loc.xrayErr||{}).forEach(function(k){S.xrayErr[k]=Math.max(S.xrayErr[k]||0,loc.xrayErr[k]);});
+  S.fixed=Math.max(S.fixed||0,loc.fixed||0);
+  S.attempts=mergedAttempts;S.vocab=Object.values(vById);S.mistakes=Object.values(mByKey).slice(0,200);
   if(!srvNewer&&keepProfile&&(keepProfile.target||keepProfile.name))S.profile=keepProfile;
   if((!S.plan||!S.plan.days||!S.plan.days.length)&&keepProfile){/* keep server plan if any */}
   withDefaults(S);ensureMeta();
@@ -303,8 +321,8 @@ function mergeServerState(srv){
   return true;
 }
 function flushSave(){if(!(server&&csrf))return Promise.resolve(true);clearTimeout(saveT);return serverFetch("/api/data",{method:"PUT",headers:{"Content-Type":"application/json","X-CSRF-Token":csrf},body:JSON.stringify(S)}).then(function(r){return r.ok;}).catch(function(){return false;});}
-function nav(p){if(!guardLeave())return;
-  try{var rt=sessionStorage.getItem('fp.returnTo');if(rt){var rp=rt.slice(1);if(["mocks","writing","speaking","vocab","results","plan"].indexOf(rp)>=0){sessionStorage.removeItem('fp.returnTo');p=rp;}}}catch(e){}page=p;run=null;clearInterval(examTick);clearInterval(gameTick);clearInterval(writeInt);clearInterval(recTick);clearInterval(pricingTick);clearInterval(planLoadTick);clearInterval(saleTick);if(rec&&rec.state==="recording")stopRec();location.hash=p;render();}
+function nav(p){if(!guardLeave())return;stopAudio(true);miniStopAudio();if(p==="xray"){xr.ctx=null;xr.view="edit";}if(p==="today"&&ses&&ses.end)ses=null;
+  try{var rt=sessionStorage.getItem('fp.returnTo');if(rt){var rp=rt.slice(1);if(["mocks","writing","speaking","vocab","results","plan"].indexOf(rp)>=0){sessionStorage.removeItem('fp.returnTo');p=rp;}}}catch(e){}page=p;run=null;clearInterval(examTick);clearInterval(gameTick);clearInterval(writeInt);clearInterval(recTick);clearInterval(pricingTick);clearInterval(planLoadTick);clearInterval(saleTick);if(rec&&rec.state==="recording")stopRec();location.hash=p;render();window.scrollTo(0,0);}
 function exportBackup(){
   var env={app:"Alioth (@alioth by selvaro)",version:2,schemaVersion:4,build:BUILD_ID,exported:new Date().toISOString(),checksum:stateChecksum(S),data:S};
   var blob=new Blob([JSON.stringify(env,null,2)],{type:"application/json"});
@@ -322,9 +340,9 @@ function importBackup(file){
 }
 function savedLabel(){var ts=localStorage.getItem("fp.lastSaved");return ts?new Intl.DateTimeFormat(undefined,{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}).format(new Date(ts)):t("status.notYet");}
 function modal(t,h){root.innerHTML='<div class="modal-backdrop" data-action="close"><section class="modal"><button class="modal-x" data-action="close" aria-label="Close">×</button><p class="eyebrow">ALIOTH · BY SELVARO</p><h2>'+esc(t)+'</h2><div class="modal-body">'+h+'</div></section></div>';}
-function heading(k,t,s,x){return '<div class="page-heading"><div><span class="eyebrow">'+k+'</span><h1 class="page-title">'+t+'</h1><p class="page-subtitle">'+s+'</p></div>'+(x||"")+'</div>';}
-function latest(s){return S.attempts.filter(function(a){return a.skill===s&&Number.isFinite(Number(a.estimatedBand));}).sort(function(a,b){return new Date(b.date)-new Date(a.date);})[0]||null;}
-function chrome(){var defName=t('chrome.yourProfile'),n=S.profile&&S.profile.name?S.profile.name:defName;(document.getElementById("sidebarName")||{}).innerHTML=esc(n)+(isVerified()?' <span class="verified-tick" title="'+esc(t('chrome.verified'))+'">\u2713</span>':"");(document.getElementById("sidebarGoal")||{}).textContent=S.profile&&S.profile.target?t('chrome.targetBand')+" "+S.profile.target:t('chrome.setGoal');var avHtml=avatarInner(S.profile||{name:defName});(document.getElementById("avatarInitial")||{}).innerHTML=avHtml;document.getElementById("topAvatar").innerHTML=avHtml;document.getElementById("topName").textContent=n===defName?t('chrome.profileShort'):n.split(" ")[0];document.getElementById("todayDate").textContent=fmtToday();var bf=document.getElementById("appBuild");if(bf)bf.textContent="Build "+BUILD_ID;document.body.classList.toggle("theme-dark",S.settings.theme==="dark");applyAccent();document.getElementById("themeToggle").innerHTML='<img class="theme-logo-img" src="logo.svg" alt="" '+(S.settings.theme==="dark"?'style="filter:invert(1)"':"")+'>';renderSyncPill();document.querySelectorAll("[data-page]").forEach(function(b){b.classList.toggle("active",b.dataset.page===page);});document.querySelectorAll(".lang-btn").forEach(function(b){b.classList.toggle("active",b.dataset.value===CURRENT_LANG);});applyLangToNodes();}
+function heading(k,t,s,x){return '<div class="page-heading"><div><h1 class="page-title">'+t+'</h1><p class="page-subtitle">'+s+'</p></div>'+(x||"")+'</div>';}
+function latest(s){return S.attempts.filter(function(a){return a.skill===s&&bandOf(a)!==null;}).sort(function(a,b){return new Date(b.date)-new Date(a.date);})[0]||null;}
+function chrome(){var defName=t('chrome.yourProfile'),n=S.profile&&S.profile.name?S.profile.name:defName;(document.getElementById("sidebarName")||{}).innerHTML=esc(n)+(isVerified()?' <span class="verified-tick" title="'+esc(t('chrome.verified'))+'">\u2713</span>':"");(document.getElementById("sidebarGoal")||{}).textContent=S.profile&&S.profile.target?t('chrome.targetBand')+" "+S.profile.target:t('chrome.setGoal');var avHtml=avatarInner(S.profile||{name:defName});(document.getElementById("avatarInitial")||{}).innerHTML=avHtml;document.getElementById("topAvatar").innerHTML=avHtml;document.getElementById("topName").textContent=n===defName?t('chrome.profileShort'):n.split(" ")[0];document.getElementById("todayDate").textContent=fmtToday();var bf=document.getElementById("appBuild");if(bf)bf.textContent="Build "+BUILD_ID;document.body.classList.toggle("theme-dark",S.settings.theme==="dark");applyAccent();document.documentElement.lang=CURRENT_LANG;document.getElementById("themeToggle").innerHTML=S.settings.theme==="dark"?'<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6L19 19M5 19l1.4-1.4M17.6 6.4L19 5"/></svg>':'<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.500 10.500z"/></svg>';renderSyncPill();document.querySelectorAll("[data-page]").forEach(function(b){b.classList.toggle("active",b.dataset.page===page);});document.querySelectorAll(".lang-btn").forEach(function(b){b.classList.toggle("active",b.dataset.value===CURRENT_LANG);});applyLangToNodes();}
 function L(en,ru,uz){return CURRENT_LANG==="uz"?(uz||ru||en):CURRENT_LANG==="ru"?ru:en;}
 function greeting(n){
   var h=new Date().getHours();
@@ -337,80 +355,293 @@ function greeting(n){
   return "Good "+e+(n==="there"?".":", "+n+".");
 }
 function timeOfDay(){var h=new Date().getHours(); return h<12?"morning":h<18?"afternoon":"evening";}
-function nyCountdownText(){
-  var now=new Date(), year=now.getFullYear(), target=new Date(year,11,31,23,59,59);
-  if(now.getTime()>target.getTime())target=new Date(year+1,11,31,23,59,59);
-  var days=Math.max(0,Math.ceil((target.getTime()-now.getTime())/86400000));
-  if(days===0)return L("Happy New Year!","С Новым годом!","Yangi yil muborak!");
-  return L("New Year in "+days+(days===1?" day":" days"),"До Нового года "+days+" дн.","Yangi yilga "+days+" kun");
+/* ================= Coach: band leaks, daily session, Essay X-Ray ================= */
+var X=window.AliothXray;
+var KIND_TIPS={
+  "Matching headings":["Read the paragraph first, say its main idea in your own words, then look at the headings. A heading that only repeats one detail is a trap.","Сначала прочитайте абзац и своими словами назовите главную мысль, потом смотрите заголовки. Заголовок, который повторяет одну деталь, — ловушка.","Avval xatboshini o‘qib, asosiy fikrni o‘z so‘zingiz bilan ayting, keyin sarlavhalarga qarang. Faqat bitta detalni takrorlagan sarlavha — tuzoq."],
+  "True / False / Not Given":["False means the text says the opposite. If you cannot point to the sentence that contradicts it, the answer is Not Given.","False — текст говорит обратное. Если не можете показать предложение, которое противоречит, ответ — Not Given.","False — matn teskarisini aytadi. Zid gapni ko‘rsata olmasangiz, javob — Not Given."],
+  "Yes / No / Not Given":["Look for the writer’s opinion, not facts. No opinion on that exact point means Not Given.","Ищите мнение автора, а не факты. Если по этому пункту мнения нет — Not Given.","Faktlarni emas, muallif fikrini izlang. Aynan shu nuqtada fikr bo‘lmasa — Not Given."],
+  "Sentence completion · choose a word":["Decide which part of speech fits before you open the word list, then check the meaning in the text.","Сначала решите, какая часть речи нужна, и только потом открывайте список слов. Смысл сверьте с текстом.","Avval qaysi so‘z turkumi kerakligini aniqlang, keyin ro‘yxatga qarang va ma’noni matn bilan solishtiring."],
+  "Completion · write your answer":["Copy the word exactly as you see or hear it. Most lost marks are spelling, a missing -s or going over the word limit.","Переписывайте слово точно. Чаще всего теряют балл на орфографии, пропущенном -s и лишних словах.","So‘zni aynan ko‘chiring. Ball ko‘pincha imlo, tushib qolgan -s yoki ortiqcha so‘z tufayli ketadi."],
+  "Multiple choice":["Cross out what is clearly wrong first. An option that reuses words from the text is often the distractor.","Сначала вычеркните явно неверное. Вариант, который повторяет слова текста, часто и есть ловушка.","Avval aniq noto‘g‘risini o‘chiring. Matndagi so‘zlarni takrorlagan variant ko‘pincha tuzoq bo‘ladi."],
+  "Matching information":["Underline the unusual word in each statement and scan for its paraphrase. Do this task last.","Подчеркните редкое слово в утверждении и ищите его перефраз. Делайте это задание последним.","Har bir gapdagi noodatiy so‘zni belgilab, uning parafrazasini izlang. Bu topshiriqni oxirida bajaring."],
+  "Matching sentence endings":["The ending must fit both the grammar and the text. Check the grammar first: it removes half of the options.","Окончание должно подходить и по грамматике, и по тексту. Грамматика сразу убирает половину вариантов.","Gap oxiri grammatika va matnga mos bo‘lsin. Grammatika variantlarning yarmini chiqarib tashlaydi."],
+  "Matching speakers":["Write the initials of who says what while you listen. Speakers often agree at the end, not at the start.","Во время прослушивания помечайте, кто что говорит. Согласие часто звучит в конце, а не в начале.","Tinglayotganda kim nima deyayotganini belgilang. Kelishuv ko‘pincha oxirida bo‘ladi."],
+  "Map labeling":["Find the start point and the compass before the audio begins, then follow the directions with your pencil.","До начала записи найдите точку старта и стороны света, потом ведите карандашом по маршруту.","Audio boshlanishidan oldin boshlang‘ich nuqta va yo‘nalishlarni toping, keyin qalam bilan kuzating."],
+  "Choose TWO answers":["Both answers must be right to get the mark. Keep listening after the first one.","Балл дают только за оба ответа. Услышали первый — слушайте дальше.","Ball ikkala javob uchun beriladi. Birinchisini eshitgach, tinglashda davom eting."]
+};
+function kindTip(k){var x=KIND_TIPS[k];return x?L(x[0],x[1],x[2]):"";}
+function dayKey(d){d=d||new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");}
+function streak(){
+  var n=0,d=new Date(),days=S.days||{};
+  if(!days[dayKey(d)])d.setDate(d.getDate()-1);
+  while(days[dayKey(d)]){n++;d.setDate(d.getDate()-1);}
+  return n;
 }
-function home(){
-  if(localStorage.getItem('fp.funnel')!=='v2'){
-    onboarding();return;
-  }
-  var n=S.profile&&S.profile.name?S.profile.name.split(" ")[0]:"there",targetNum=Number(S.profile&&S.profile.target)||0,target=S.profile&&S.profile.target||"—";
-  var prompts=(C.writingPrompts||[]).length,cues=(C.speakingCues||[]).length;
-  var rt=tests.filter(function(x){return x.skill==="Reading";})[0],lt=tests.filter(function(x){return x.skill==="Listening";})[0];
-  function tile(skill,cls,icon,meta,pageName,testId){
-    var a2=latest(skill);
-    var action=testId?'<button class="skill-tile-btn" data-action="start-test" data-id="'+testId+'">'+t('home.start')+' →</button>':'<button class="skill-tile-btn" data-page="'+pageName+'">'+t('home.open')+' →</button>';
-    return '<article class="skill-tile '+cls+'">'
-      +'<div class="skill-tile-top"><span class="skill-tile-icon">'+icon+'</span><span class="skill-tile-band" title="'+t('mvp.preliminary')+'">'+(a2?Number(a2.estimatedBand).toFixed(1):'–')+'</span></div>'
-      +'<h3>'+skill+'</h3><p>'+meta+'</p>'
-      +'<div class="skill-tile-foot"><small>'+(a2?L('Latest · ','Последний · ')+date(a2.date):L('No practice yet','Пока нет практики'))+'</small>'+action+'</div>'
-      +'</article>';
-  }
-  var deck=tile("Listening","tile-listening","◖",L("4 sections · 40 questions · 30 min","4 секции · 40 вопросов · 30 мин"),null,lt?lt.id:"")
-    +tile("Reading","tile-reading","▤",L("3 passages · 40 questions · 60 min","3 текста · 40 вопросов · 60 мин"),null,rt?rt.id:"")
-    +tile("Writing","tile-writing","✎",L(prompts+" prompts · Task 1 &amp; 2",prompts+" заданий · Task 1 и 2"),"writing",null)
-    +tile("Speaking","tile-speaking","◉",L(cues+" cue cards · Part 1–3",cues+" карточек · Части 1–3"),"speaking",null);
-  var a3=S.attempts[0];
-  var last=a3?'<div class="latest-result"><div class="result-stamp">'+esc(a3.skill.charAt(0))+'</div><div class="latest-copy"><span>LAST PRACTICE · '+date(a3.date)+'</span><b>'+esc(a3.title)+'</b><small>'+esc(a3.skill)+(a3.rawScore!=null?" · "+a3.rawScore+" / 40 correct":"")+'</small></div><strong class="latest-band">'+Number(a3.estimatedBand).toFixed(1)+'</strong></div>'
-    :'<div class="empty-latest"><div><b>'+t('home.progressStarts')+'</b><small>'+t('home.completePractice')+'</small></div></div>';
+function daysToExam(){var p=S.profile||{};if(!p.date)return null;var n=Math.ceil((new Date(p.date+"T00:00:00")-new Date())/86400000);return n<0?null:n;}
+function plural(n,en1,en2,ru1,ru2,ru5,uz){
+  if(CURRENT_LANG==="uz")return n+" "+uz;
+  if(CURRENT_LANG==="ru"){var a=n%10,b=n%100;return n+" "+(a===1&&b!==11?ru1:a>=2&&a<=4&&(b<12||b>14)?ru2:ru5);}
+  return n+" "+(n===1?en1:en2);
+}
+/* Marks lost by question type in the latest mock of each skill, and what the same paper would score without them. */
+function leaks(){
+  var out=[];
+  ["Listening","Reading"].forEach(function(sk){
+    var a=S.attempts.filter(function(x){return x.skill===sk&&x.kinds&&x.rawScore!=null;})[0];if(!a)return;
+    var tt=tests.find(function(x){return x.id===a.testId;});if(!tt)return;
+    Object.keys(a.kinds).forEach(function(k){var v=a.kinds[k];if(v.w)out.push({skill:sk,kind:k,w:v.w,n:v.n,raw:a.rawScore,band:band(tt,a.rawScore),to:band(tt,a.rawScore+v.w)});});
+  });
+  out.forEach(function(x){x.gain=x.to-x.band;});
+  return out.sort(function(a,b){return b.gain-a.gain||b.w-a.w;});
+}
+function mistakesOf(kind,all){
+  var now=Date.now();
+  return (S.mistakes||[]).filter(function(m){
+    if(!m.testId||m.qi==null||(kind&&m.kind!==kind))return false;
+    return all||(m.next||0)<=now;
+  });
+}
+function leaksHTML(max){
+  var ls=leaks();
+  if(!ls.length)return "";
+  return '<section class="lk surface"><div class="section-head"><div><h2>'+L("Where your band leaks","Где вы теряете балл","Ball qayerda yo‘qolyapti")+'</h2><p class="lk-sub">'+L("Marks lost in your latest mocks, by question type.","Потерянные баллы в последних тестах, по типам вопросов.","Oxirgi testlarda yo‘qotilgan ballar, savol turlari bo‘yicha.")+'</p></div></div>'
+    +ls.slice(0,max||3).map(function(x,i){
+      var pct=Math.round(x.w/x.n*100),has=mistakesOf(x.kind,true).length;
+      return '<div class="lk-row"><div class="lk-main"><b>'+esc(x.kind)+'</b><small>'+x.skill+' · '+L("wrong ","ошибок ","xato ")+x.w+' / '+x.n+'</small><div class="lk-bar"><i style="width:'+pct+'%"></i></div>'+(i===0?'<p>'+esc(kindTip(x.kind))+'</p>':'')+'</div>'
+        +'<div class="lk-side"><strong>'+(x.gain>0?x.band.toFixed(1)+' → '+x.to.toFixed(1):'−'+x.w)+'</strong><small>'+(x.gain>0?L("the same mock without them","тот же тест без этих ошибок","shu xatolarsiz o‘sha test"):L("marks","баллов","ball"))+'</small>'
+        +(has?'<button class="btn btn-outline btn-sm" data-action="today-kind" data-kind="'+esc(x.kind)+'">'+L("Fix these","Исправить","Tuzatish")+'</button>':'')+'</div></div>';
+    }).join("")+'</section>';
+}
 
-  // Latest overall estimate & target-band gap
-  var skillBands=["Listening","Reading","Writing","Speaking"].map(function(sk){var x=latest(sk);return x?{skill:sk,band:Number(x.estimatedBand)}:null;}).filter(Boolean);
-  var overall=skillBands.length?Math.round((skillBands.reduce(function(s,x){return s+x.band;},0)/skillBands.length)*2)/2:0;
-  var gap=targetNum?Math.max(0,targetNum-overall):0;
-  var gapPct=targetNum?Math.min(100,Math.round((overall/9)*100)):0,targetPct=targetNum?Math.min(100,Math.round((targetNum/9)*100)):0;
-  var gapBlock=targetNum?'<div class="gap-card surface"><div class="section-head"><div><span class="eyebrow">'+t('homeV2.gapTitle')+'</span><h3>'+esc(target)+'</h3></div><span class="gap-delta">'+(overall?(gap>0?'-'+gap.toFixed(1):t('homeV2.gapClosed')):'—')+'</span></div>'
-    +'<div class="gap-track"><div class="gap-fill" style="width:'+gapPct+'%"></div><div class="gap-marker" style="left:'+targetPct+'%" title="'+esc(target)+'"></div></div>'
-    +'<div class="gap-labels"><span>'+t('homeV2.gapFrom')+': <b>'+(overall?overall.toFixed(1):'—')+'</b></span><span>'+t('homeV2.gapTarget')+': <b>'+esc(target)+'</b></span></div>'
-    +'<p class="gap-note">'+(overall?(gap>0?L('Close the gap with one focused skill session per day.','Закрывайте разрыв одной focused-сессией в день.'):t('homeV2.gapClosed')):t('homeV2.gapNone'))+'</p></div>':"";
-
-  // Single primary CTA: first win for new users, smart next step for returning users
-  var cta,ctaSub,ctaAction="",firstWin="";
-  var activeDraft=Object.keys(S.mockDrafts||{})[0];
-  var due=(S.vocab||[]).filter(function(w){return (w.nextReview||0)<=Date.now();}).length;
-  if(!S.attempts.length&&!activeDraft&&!due){
-    cta=t('homeV2.firstCta');ctaAction='data-action="start-test" data-id="'+(lt?lt.id:(tests[0]||{}).id)+'"';
-    ctaSub=t('homeV2.firstWinSub');
-    firstWin='<div class="first-win"><span class="eyebrow">'+t('homeV2.firstWinKicker')+'</span><div class="first-win-steps">'
-      +'<div><b>01</b><span><strong>'+t('homeV2.step1')+'</strong><small>'+t('homeV2.step1Sub')+'</small></span></div>'
-      +'<div><b>02</b><span><strong>'+t('homeV2.step2')+'</strong><small>'+t('homeV2.step2Sub')+'</small></span></div>'
-      +'<div><b>03</b><span><strong>'+t('homeV2.step3')+'</strong><small>'+t('homeV2.step3Sub')+'</small></span></div></div></div>';
+/* ---------- Daily session ---------- */
+var ses=null;
+function drillItems(n){
+  var ids=Object.keys(X.drills),seen=S.drill||{},err=S.xrayErr||{},now=Date.now();
+  var mine=ids.filter(function(id){return err[id]&&!((seen[id]||{}).next>now);}).sort(function(a,b){return err[b]-err[a];});
+  var rest=shuffle(ids.filter(function(id){return !err[id]&&!((seen[id]||{}).next>now);}));
+  return mine.concat(rest).slice(0,n).map(function(id){return {type:"drill",id:id,mine:!!err[id],opts:shuffle(X.drills[id].slice())};});
+}
+function wordItems(n){
+  var now=Date.now(),due=S.vocab.filter(function(w){return (w.nextReview||0)<=now;}).slice(0,n).map(function(w){return {type:"card",id:w.id};});
+  if(due.length<n){
+    var have={};S.vocab.forEach(function(w){have[String(w.word).toLowerCase()]=1;});
+    shuffle(GAME_WORDS.filter(function(w){return !have[w.w];})).slice(0,Math.min(3,n-due.length)).forEach(function(w){due.push({type:"word",w:w,opts:shuffle([w.w].concat(w.x))});});
+  }
+  return due;
+}
+function buildSession(kind){
+  if(kind)return mistakesOf(kind,true).slice(0,10).map(function(m){return {type:"miss",m:m};});
+  var miss=mistakesOf().slice(0,5).map(function(m){return {type:"miss",m:m};});
+  return miss.concat(drillItems(miss.length?5:8),wordItems(4));
+}
+function sessionMinutes(items){return Math.max(3,Math.round(items.reduce(function(n,x){return n+(x.type==="miss"?1.5:x.type==="drill"?0.6:0.5);},0)));}
+function startSession(kind){
+  stopAudio(true);
+  var items=buildSession(kind);
+  if(!items.length){toast(L("Nothing is due right now. Take a mock to find new leaks.","Сейчас повторять нечего. Пройдите тест, чтобы найти новые ошибки.","Hozir takrorlashga narsa yo‘q. Yangi xatolarni topish uchun test ishlang."));return;}
+  if(!guardLeave())return;
+  ses={items:items,i:0,ok:0,answered:false,kind:kind||"",val:null,end:false};page="today";run=null;location.hash="today";render();window.scrollTo(0,0);
+}
+function today(){
+  if(!ses){ses={items:buildSession(),i:0,ok:0,answered:false,kind:"",val:null,end:false};if(!ses.items.length){ses=null;app.innerHTML='<section class="tx surface tx-end"><h1>'+L("All done for today","На сегодня всё","Bugunga yetarli")+'</h1><p>'+L("Nothing is due. Come back tomorrow or take a full mock.","Повторять нечего. Возвращайтесь завтра или пройдите полный тест.","Takrorlashga narsa yo‘q. Ertaga qayting yoki to‘liq test ishlang.")+'</p><button class="btn btn-primary" data-page="mocks">'+L("Open mocks","Открыть тесты","Testlarni ochish")+'</button></section>';return;}}
+  if(ses.end){sessionEnd();return;}
+  var it=ses.items[ses.i],body="";
+  var label={miss:L("Your mistake","Ваша ошибка","Sizning xatoingiz"),drill:L("Grammar in essays","Грамматика для эссе","Insho grammatikasi"),card:L("Word review","Повтор слова","So‘z takrori"),word:L("New word","Новое слово","Yangi so‘z")}[it.type];
+  if(it.type==="miss")body=missHTML(it);
+  else if(it.type==="drill"){
+    var r=X.ruleById(it.id),right=X.drills[it.id][1];
+    body='<h1>'+L("Which sentence is correct?","Какое предложение верное?","Qaysi gap to‘g‘ri?")+'</h1>'+(it.mine?'<p class="tx-note">'+L("You made this mistake in your own essay.","Эту ошибку вы сделали в своём эссе.","Bu xatoni o‘z inshoingizda qilgansiz.")+'</p>':'')+optList(it.opts,it.opts.indexOf(right))
+      +(ses.answered?feedback(ses.val===it.opts.indexOf(right),"",L(r.msg.en,r.msg.ru,r.msg.uz)):"");
+  }else if(it.type==="word"){
+    body='<h1>'+esc(it.w.d)+'</h1><p class="tx-note">'+L("Choose the word that means this.","Выберите слово с этим значением.","Shu ma’nodagi so‘zni tanlang.")+'</p>'+optList(it.opts,it.opts.indexOf(it.w.w))
+      +(ses.answered?feedback(ses.val===it.opts.indexOf(it.w.w),it.w.w+(CURRENT_LANG!=="en"&&it.w.ru?" · "+L("",it.w.ru,it.w.uz):""),L("Saved to your vocabulary. It will come back tomorrow.","Сохранено в словарь. Вернётся завтра.","Lug‘atga saqlandi. Ertaga qaytadi.")):"");
   }else{
-    ctaSub=t('homeV2.todayNote');
-    if(activeDraft){cta=t('homeV2.resumeCta');ctaAction='data-action="resume-test" data-id="'+esc(activeDraft)+'"';}
-    else if(due){cta=t('homeV2.dueCta',{n:due});ctaAction='data-page="vocab"';}
-    else{
-      var weakest=skillBands.slice().sort(function(x,y){return x.band-y.band;})[0];
-      if(weakest){cta=t('homeV2.weakCta',{skill:weakest.skill});ctaAction='data-page="'+(weakest.skill==="Writing"?"writing":weakest.skill==="Speaking"?"speaking":"mocks")+'"';}
-      else{cta=t('homeV2.continueCta');ctaAction='data-page="mocks"';}
-    }
+    var w=S.vocab.find(function(x){return x.id===it.id;})||{word:"—"};
+    body='<h1 class="tx-word">'+esc(w.word)+' <button class="speak-btn" data-action="vocab-speak" data-id="'+esc(w.id)+'" aria-label="'+t('misc.listen')+'">▶</button></h1>'
+      +(ses.val===null?'<p class="tx-note">'+L("Say the meaning out loud, then check.","Назовите значение вслух, потом проверьте.","Ma’nosini ovoz chiqarib ayting, keyin tekshiring.")+'</p><button class="btn btn-primary" data-action="tx-reveal">'+L("Show the meaning","Показать значение","Ma’nosini ko‘rsatish")+'</button>'
+      :'<p class="tx-mean">'+esc(w.translation||w.example||"—")+'</p>'+(w.example&&w.translation?'<p class="tx-note">'+esc(w.example)+'</p>':'')+'<div class="tx-rate"><button class="btn btn-outline" data-action="tx-rate" data-grade="0">'+L("Forgot","Забыл(а)","Unutdim")+'</button><button class="btn btn-outline" data-action="tx-rate" data-grade="2">'+L("Remembered","Помню","Eslayman")+'</button><button class="btn btn-outline" data-action="tx-rate" data-grade="3">'+L("Easy","Легко","Oson")+'</button></div>');
   }
-  var nyEyebrow=new Date().getMonth()===11?'<span class="focus-kicker ny-eyebrow">NEW YEAR EDITION</span><span class="focus-kicker">'+t('home.kicker')+'</span>':'<span class="focus-kicker">'+t('home.kicker')+'</span>';
-  app.innerHTML='<section class="home-hero"><div class="focus-copy">'+nyEyebrow+'<h1>'+t('home.title')+'</h1><p>'+t('home.desc')+'</p>'
-    +firstWin
-    +'<div class="focus-actions"><button class="btn btn-primary" '+ctaAction+'>'+cta+'</button></div>'
-    +'<div class="hero-trust"><span>'+L("Full mocks","Полные моки","To‘liq mocklar")+'</span><i></i><span>'+prompts+' '+t('hub.prompts')+'</span><i></i><span>'+cues+' '+t('hub.cueCards')+'</span><i></i><span>EN · RU · UZ</span></div>'
-    +'<div class="hero-foot"><span>'+(n==="there"?t('home.littleProgress'):t('home.welcomeBack').replace("{name}",n))+'</span><span>'+t('home.freePractice')+'</span><span class="ny-countdown">'+nyCountdownText()+'</span></div></div>'
-    +'<div class="focus-score-orb" data-page="profile" role="button" tabindex="0" title="Set your target"><div class="orb-ring"></div><span class="orb-caption">'+t('home.yourTarget')+'</span><strong>'+esc(target)+'</strong><span class="orb-sub">'+t('home.ieltsBand')+'</span><div class="orb-target">'+(target==="—"?L("Set your target →","Укажите цель →"):t('home.everyStep'))+'</div></div></section>'
-  +'<div class="dashboard-meta"><div><span class="eyebrow">'+greeting(n)+'</span><h2>'+t('home.oneStep')+'</h2><div class="next-lesson"><span>'+L("Next lesson","Следующее занятие","Keyingi dars")+'</span><p>'+ctaSub+'</p></div></div><button class="btn btn-outline" data-page="profile">'+t('profile.saveProfile')+'</button></div>'
-  +'<div class="home-bottom-grid"><div class="latest-panel surface"><div class="section-head"><div><span class="eyebrow">'+t('home.keepMomentum')+'</span><h2>'+t('home.latestResult')+'</h2></div><span class="quiet-count">'+S.attempts.length+' '+t('home.attempts')+'</span></div>'+last+'<div class="quick-links"><button data-page="writing"><span class="quick-icon">✎</span><span><b>'+t('home.writingStudio')+'</b><small>'+L(prompts+' prompts · editor &amp; timer',prompts+' заданий · редактор и таймер')+'</small></span><i>↗</i></button><button data-page="speaking"><span class="quick-icon">◉</span><span><b>'+t('home.speakingRoom')+'</b><small>'+L(cues+' cue cards · recorded practice',cues+' карточек · запись ответа')+'</small></span><i>↗</i></button></div></div>'+gapBlock+'</div>'
-  +'<section class="skill-deck"><div class="section-head"><div><span class="eyebrow">'+t('home.fourSkills')+'</span><h2>'+t('home.practiceSkills')+'</h2></div><button class="link-button" data-page="results">'+t('home.seeProgress')+'</button></div><div class="skill-deck-grid">'+deck+'</div></section>'
-  ;
+  app.innerHTML='<section class="tx"><div class="tx-top"><button class="back-link" data-page="home">← '+L("Exit","Выйти","Chiqish")+'</button><div class="tx-prog" role="progressbar" aria-valuemin="0" aria-valuemax="'+ses.items.length+'" aria-valuenow="'+ses.i+'"><i style="width:'+Math.round((ses.i+(ses.answered?1:0))/ses.items.length*100)+'%"></i></div><span>'+(ses.i+1)+' / '+ses.items.length+'</span></div>'
+    +'<div class="tx-card surface"><span class="tx-kind">'+label+'</span>'+body
+    +(ses.answered?'<button class="btn btn-primary tx-next" data-action="tx-next" id="txNext">'+(ses.i<ses.items.length-1?L("Next","Дальше","Keyingi"):L("Finish","Завершить","Yakunlash"))+' →</button>':'')+'</div></section>';
+  if(ses.answered){var nx=document.getElementById("txNext");if(nx)nx.focus({preventScroll:true});}
 }
+function optList(opts,right){
+  return '<div class="tx-opts">'+opts.map(function(o,i){
+    var c=ses.answered?(i===right?" right":i===ses.val?" wrong":""):"";
+    return '<button class="tx-opt'+c+'" data-action="tx-answer" data-index="'+i+'" '+(ses.answered?"disabled":"")+'>'+esc(o)+(c?'<i>'+(c===" right"?"✓":"×")+'</i>':'')+'</button>';
+  }).join("")+'</div>';
+}
+function feedback(ok,answer,why){
+  return '<div class="tx-fb '+(ok?"ok":"no")+'" role="status"><b>'+(ok?L("Correct","Верно","To‘g‘ri"):L("Not yet","Пока неверно","Hali emas"))+(answer?' · '+esc(answer):'')+'</b><p>'+esc(why||"")+'</p></div>';
+}
+function missHTML(it){
+  var m=it.m,tt=tests.find(function(x){return x.id===m.testId;}),q=tt&&tt.questions[m.qi];
+  if(!q)return '<p>'+esc(m.q)+'</p>';
+  var si=sec(tt,m.qi),src="";
+  if(tt.skill==="Reading"){var p=tt.passages[si];src='<details class="tx-src" open><summary>'+L("Open the passage","Открыть текст","Matnni ochish")+' · '+esc(p.title)+'</summary><div class="passage-body">'+p.passage+'</div></details>';}
+  else src='<div class="tx-audio"><button class="btn btn-outline btn-sm lp-main" data-action="review-audio" data-id="'+tt.id+'" data-section="'+si+'">▶ '+L("Play section ","Слушать секцию ","Bo‘limni tinglash ")+(si+1)+'</button><small id="listenStatus" aria-live="polite"></small></div>'
+    +(ses.answered?'<details class="tx-src"><summary>'+t('mocks.readTranscript')+'</summary><p>'+esc(tt.sections[si].script)+'</p></details>':'');
+  var ctl;
+  if(q.type==="fill")ctl='<input class="tx-input" id="txInput" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="'+L("Your answer","Ваш ответ","Javobingiz")+'" value="'+esc(ses.val==null?"":ses.val)+'" '+(ses.answered?"disabled":"")+'>'+(ses.answered?"":'<button class="btn btn-primary" data-action="tx-check">'+L("Check","Проверить","Tekshirish")+'</button>');
+  else if(q.type==="multi"){
+    var v=Array.isArray(ses.val)?ses.val:[];
+    ctl='<div class="tx-opts">'+q.options.map(function(o,i){var c=ses.answered?(q.answer.indexOf(i)>=0?" right":v.indexOf(i)>=0?" wrong":""):(v.indexOf(i)>=0?" on":"");return '<button class="tx-opt'+c+'" data-action="tx-multi" data-index="'+i+'" '+(ses.answered?"disabled":"")+'>'+esc(o)+'</button>';}).join("")+'</div>'+(ses.answered?"":'<button class="btn btn-primary" data-action="tx-check">'+L("Check","Проверить","Tekshirish")+'</button>');
+  }else ctl=optList(q.options,q.answer);
+  return '<p class="tx-note">'+esc(tt.title)+' · '+esc(q.kind||"")+'</p>'+src+'<h1>'+esc(q.q)+'</h1>'+(q.diagram?'<div class="q-diagram">'+q.diagram+'</div>':'')+ctl
+    +(ses.answered?feedback(isCorrect(q,ses.val),correctText(q),q.why)+(isCorrect(q,ses.val)?"":'<p class="tx-tip">'+esc(kindTip(q.kind))+'</p>'):"");
+}
+function txAnswer(val){
+  if(!ses||ses.answered)return;
+  var it=ses.items[ses.i],ok=false,DAY=86400000;ses.val=val;ses.answered=true;
+  if(it.type==="miss"){
+    var tt=tests.find(function(x){return x.id===it.m.testId;}),q=tt&&tt.questions[it.m.qi];ok=!!q&&isCorrect(q,val);
+    it.m.step=ok?(it.m.step||0)+1:0;it.m.next=Date.now()+(ok?[1,3,7][Math.min(2,it.m.step-1)]:0.8)*DAY;
+    if(it.m.step>=3){S.mistakes=S.mistakes.filter(function(x){return x!==it.m;});S.fixed=(S.fixed||0)+1;}
+  }else if(it.type==="drill"){
+    ok=it.opts[val]===X.drills[it.id][1];S.drill=S.drill||{};var d=S.drill[it.id]||{step:0};d.step=ok?d.step+1:0;d.next=Date.now()+(ok?[2,5,14][Math.min(2,d.step-1)]:0.8)*DAY;S.drill[it.id]=d;
+    if(ok&&d.step>=3&&S.xrayErr)delete S.xrayErr[it.id];
+  }else if(it.type==="word"){
+    ok=it.opts[val]===it.w.w;
+    S.vocab.push({id:"v"+Date.now(),word:it.w.w,translation:L(it.w.d,it.w.ru||it.w.d,it.w.uz||it.w.d),example:CURRENT_LANG==="en"?"":it.w.d,level:ok?1:0,interval:1,ease:2.2,nextReview:Date.now()+0.8*DAY,lastReview:Date.now()});
+  }
+  if(ok)ses.ok++;save();var y=window.scrollY;stopAudio(true);today();window.scrollTo(0,y);
+}
+function txNext(){
+  if(!ses)return;ses.i++;ses.answered=false;ses.val=null;stopAudio(true);
+  if(ses.i>=ses.items.length){
+    ses.end=true;S.days=S.days||{};var k=dayKey(),d=S.days[k]||{n:0,ok:0};d.n+=ses.items.length;d.ok+=ses.ok;S.days[k]=d;save();
+  }
+  today();window.scrollTo(0,0);var i=document.getElementById("txInput");if(i)i.focus();
+}
+function sessionEnd(){
+  var n=streak(),left=mistakesOf().length,total=ses.items.length,ok=ses.ok,hasMock=S.attempts.some(function(a){return a.kinds;}),hasX=S.attempts.some(function(a){return a.xray;});
+  var nextBtn=!hasMock?'<button class="btn btn-primary" data-page="mocks">'+L("Take a mock to find your leaks","Пройти тест и найти свои утечки","Test ishlab, xatolaringizni toping")+' →</button>'
+    :!hasX?'<button class="btn btn-primary" data-page="xray">'+L("Check an essay with X-Ray","Проверить эссе рентгеном","Inshoni X-Ray bilan tekshirish")+' →</button>'
+    :'<button class="btn btn-primary" data-page="home">'+L("Back to home","На главную","Bosh sahifaga")+'</button>';
+  app.innerHTML='<section class="tx tx-end"><div class="tx-card surface"><div class="tx-score"><b>'+ok+'</b><span>/ '+total+'</span></div><h1>'+(ok===total?L("Every one correct","Всё верно","Hammasi to‘g‘ri"):L("Session finished","Занятие завершено","Mashg‘ulot tugadi"))+'</h1>'
+    +'<div class="tx-facts"><div><b>'+plural(n,"day","days","день","дня","дней","kun")+'</b><small>'+L("in a row","подряд","ketma-ket")+'</small></div><div><b>'+(S.fixed||0)+'</b><small>'+L("mistakes fixed for good","ошибок закрыто навсегда","xato butunlay tuzatildi")+'</small></div><div><b>'+left+'</b><small>'+L("still due","ещё к повтору","takrorlash kerak")+'</small></div></div>'
+    +'<p class="tx-note">'+L("Wrong answers come back tomorrow. Three correct answers in a row close a mistake.","Неверные ответы вернутся завтра. Три верных подряд — и ошибка закрыта.","Noto‘g‘ri javoblar ertaga qaytadi. Ketma-ket uchta to‘g‘ri javob xatoni yopadi.")+'</p>'
+    +'<div class="tx-actions">'+nextBtn+'<button class="btn btn-outline" data-action="share-app" data-kind="session">'+L("Challenge a friend","Позвать друга","Do‘stni chaqirish")+'</button></div></div></section>';
+}
+function shareApp(kind){
+  var url="https://selavroco.github.io/alioth/",n=streak();
+  var txt=kind==="xray"&&xr.res&&xr.res.ok?L("Essay X-Ray found "+xr.res.errors.length+" errors in my IELTS essay. Check yours, it is free:","Рентген нашёл "+xr.res.errors.length+" ошибок в моём эссе для IELTS. Проверь своё, это бесплатно:","X-Ray IELTS inshoimda "+xr.res.errors.length+" ta xato topdi. O‘zingiznikini tekshiring, bepul:")
+    :L("I am preparing for IELTS with Alioth, "+n+"-day streak. Join me, it is free:","Готовлюсь к IELTS в Alioth, серия "+n+" дн. Присоединяйся, это бесплатно:","IELTSga Aliothda tayyorlanyapman, "+n+" kunlik seriya. Qo‘shiling, bepul:");
+  if(navigator.share){navigator.share({title:"Alioth",text:txt,url:url}).catch(function(){});return;}
+  window.open("https://t.me/share/url?url="+encodeURIComponent(url)+"&text="+encodeURIComponent(txt),"_blank","noopener");
+}
+
+/* ---------- Essay X-Ray ---------- */
+var xr={res:null,sel:-1,prev:null,ctx:null,view:"edit"};
+function xrCtx(){return xr.ctx||{id:"xray",task:(S.drafts.xray||{}).task||"task2",title:L("My essay","Моё эссе","Mening inshoim"),prompt:"",minimum:0};}
+function xrText(){return (S.drafts[xrCtx().id]||{}).text||"";}
+function markText(text,errs,sel){
+  var out="",p=0;errs.forEach(function(e,i){out+=esc(text.slice(p,e.s))+'<button type="button" class="xm xm-'+e.cat+(i===sel?" on":"")+'" data-action="xr-sel" data-index="'+i+'">'+esc(text.slice(e.s,e.e))+'</button>';p=e.e;});
+  return (out+esc(text.slice(p))).replace(/\n/g,"<br>");
+}
+var XCAT={grammar:["Grammar","Грамматика","Grammatika"],words:["Words","Слова","So‘zlar"],style:["Style","Стиль","Uslub"],punct:["Punctuation","Пунктуация","Punktuatsiya"]};
+function catName(c){var x=XCAT[c];return L(x[0],x[1],x[2]);}
+function errPanel(e,i,demo){
+  if(!e)return '<p class="xr-hint">'+L("Tap a highlighted phrase to see what is wrong and why.","Нажмите на подсветку, чтобы увидеть, что не так и почему.","Xatoni va sababini ko‘rish uchun belgilangan joyni bosing.")+'</p>';
+  return '<div class="xr-fix"><span class="xr-cat xm-'+e.cat+'">'+catName(e.cat)+'</span><p class="xr-bad"><s>'+esc(e.bad)+'</s></p><p class="xr-good">'+esc(e.fix)+'</p><p>'+esc(L(e.msg.en,e.msg.ru,e.msg.uz))+'</p>'+(!demo&&!/…|name one|own idea|name them/.test(e.fix)?'<button class="btn btn-outline btn-sm" data-action="xr-apply" data-index="'+i+'">'+L("Apply this fix","Исправить в тексте","Matnda tuzatish")+'</button>':'')+'</div>';
+}
+function xrayPage(){
+  var c=xrCtx(),text=xrText();
+  if(xr.view==="result"&&xr.res){xrayResult();return;}
+  app.innerHTML=(xr.ctx?'<button class="back-link" data-action="xr-back">← '+L("Back to the editor","Вернуться в редактор","Tahrirlagichga qaytish")+'</button>':'')
+    +'<div class="page-heading"><div><h1 class="page-title">'+L("Essay X-Ray","Рентген эссе","Insho X-Ray")+'</h1><p class="page-subtitle">'+L("Paste your IELTS essay. You get every error our "+X.rules.length+" rules can prove, explained in English, Russian or Uzbek. The text never leaves this device.","Вставьте эссе. Вы увидите каждую ошибку, которую могут доказать наши "+X.rules.length+" правил, с объяснением на русском, узбекском или английском. Текст не покидает устройство.","Inshoni joylang. "+X.rules.length+" ta qoidamiz isbotlay oladigan har bir xatoni o‘zbek, rus yoki ingliz tilida tushuntiramiz. Matn qurilmangizdan chiqmaydi.")+'</p></div></div>'
+    +'<section class="xr-edit surface"><div class="set-segs" role="group"><button class="set-seg '+(c.task==="task2"?"active":"")+'" data-action="xr-task" data-value="task2">Task 2 · 250+</button><button class="set-seg '+(c.task==="task1"?"active":"")+'" data-action="xr-task" data-value="task1">Task 1 · 150+</button></div>'
+    +'<textarea id="xrText" class="essay-editor" spellcheck="false" aria-label="'+L("Your essay","Ваше эссе","Inshoingiz")+'" placeholder="'+L("Paste or write your essay here…","Вставьте или напишите эссе здесь…","Inshoni shu yerga joylang yoki yozing…")+'">'+esc(text)+'</textarea>'
+    +'<div class="xr-bar"><span><b id="xrCount">'+wc(text)+'</b> '+L("words","слов","so‘z")+'</span><button class="link-button" data-action="xr-demo">'+L("Try an example","Показать на примере","Namunada ko‘rish")+'</button><button class="btn btn-primary" data-action="xr-run">'+L("X-Ray my essay","Просветить эссе","Inshoni tekshirish")+' →</button></div></section>'
+    +'<p class="fine-print">'+L("No topic in mind? ","Нет темы? ","Mavzu yo‘qmi? ")+'<button class="link-button" data-page="writing">'+L("Pick one of our prompts","Возьмите одно из наших заданий","Topshiriqlarimizdan birini tanlang")+'</button></p>';
+}
+function runXray(again){
+  var c=xrCtx(),text=xrText();
+  if(wc(text)<20){toast(L("Write at least 20 words first.","Напишите хотя бы 20 слов.","Avval kamida 20 so‘z yozing."));return;}
+  var r=X.analyse(text,{task:c.task,minimum:c.minimum||undefined,prompt:c.prompt||"",noData:/map|process/i.test(c.type||"")});
+  if(!r.ok){toast(L("This does not look like English text yet, so there is nothing honest to report.","Пока это не похоже на английский текст, поэтому честной оценки нет.","Bu hali inglizcha matnga o‘xshamaydi, shuning uchun halol baho yo‘q."));return;}
+  var demo=text===X.demo,key=c.id;
+  if(!demo){
+    var last=S.attempts.filter(function(a){return a.xray&&a.promptId===key;})[0];
+    xr.prev=last?last.xray:null;
+    S.xrayErr=S.xrayErr||{};var seen={};r.errors.forEach(function(e){if(X.drills[e.id]&&!seen[e.id]){seen[e.id]=1;S.xrayErr[e.id]=(S.xrayErr[e.id]||0)+1;}});
+    var sum={errors:r.errors.length,per100:r.per100,ceiling:r.ceiling,open:r.open,words:r.words};
+    if(!last||last.xray.errors!==sum.errors||last.xray.words!==sum.words||last.xray.ceiling!==sum.ceiling){
+      S.attempts.unshift({id:"x"+Date.now(),skill:"Writing",title:c.title,promptId:key,date:new Date().toISOString(),xray:sum,official:false,source:"xray"});save();
+    }else xr.prev=null;
+  }else xr.prev=null;
+  xr.res=r;xr.sel=-1;xr.view="result";xr.text=text;page="xray";if(location.hash!=="#xray")location.hash="xray";render();window.scrollTo(0,0);
+}
+function ceilText(r){return r.open?"7.0+":Number(r.ceiling).toFixed(1);}
+function xrayResult(){
+  var r=xr.res,text=xr.text,names={TR:xrCtx().task==="task1"?"Task Achievement":"Task Response",CC:"Coherence & Cohesion",LR:"Lexical Resource",GRA:"Grammar Range & Accuracy"};
+  var n={};r.errors.forEach(function(e){n[e.cat]=(n[e.cat]||0)+1;});
+  var caps=Object.keys(names).map(function(k){var v=r.caps[k];return '<div class="xr-cap"><span>'+names[k]+'</span><div class="lk-bar"><i class="'+(v>=7?"ok":v>=6?"mid":"low")+'" style="width:'+Math.min(100,v/9*100)+'%"></i></div><b>'+(v>=7?"7+":"≤ "+v)+'</b></div>';}).join("");
+  var blk=r.blockers.map(function(b){return '<li><b>≤ '+b.cap+'</b><span>'+esc(L(b.msg.en,b.msg.ru,b.msg.uz))+'</span></li>';}).join("");
+  var oks=r.checks.filter(function(x){return x.ok;}).map(function(b){return '<li><b>✓</b><span>'+esc(L(b.msg.en,b.msg.ru,b.msg.uz))+'</span></li>';}).join("");
+  var diff="";
+  if(xr.prev){var d=xr.prev.errors-r.errors.length;diff='<p class="xr-diff">'+L("Previous draft","Прошлый вариант","Oldingi variant")+': '+xr.prev.errors+' → <b>'+r.errors.length+'</b> '+L("errors","ошибок","xato")+(d>0?' ✓':'')+', '+L("ceiling","потолок","yuqori chegara")+' '+ceilText(xr.prev)+' → <b>'+ceilText(r)+'</b></p>';}
+  app.innerHTML='<button class="back-link" data-action="xr-edit">← '+L("Edit the text","Править текст","Matnni tahrirlash")+'</button>'
+    +'<section class="xr-head surface"><div class="xr-ceil"><small>'+L("Band ceiling","Потолок балла","Ball chegarasi")+'</small><b>'+ceilText(r)+'</b></div><div><h1>'+(r.open?L("Our rules see nothing that caps this essay below 7","Наши правила не видят того, что держит эссе ниже 7","Qoidalarimiz inshoni 7 dan pastda ushlab turgan narsani ko‘rmayapti"):L("With these problems it is hard to score above "+ceilText(r),"С этими проблемами трудно получить выше "+ceilText(r),"Bu muammolar bilan "+ceilText(r)+" dan yuqori olish qiyin"))+'</h1>'
+    +'<p>'+r.errors.length+' '+L("errors found","найдено ошибок","xato topildi")+' · '+r.words+' '+L("words","слов","so‘z")+(Object.keys(n).length?' · '+Object.keys(n).map(function(k){return catName(k)+' '+n[k];}).join(", "):"")+'</p>'+diff
+    +'<p class="fine-print">'+L("This is a ceiling, not a score. Rules catch errors and missing parts; they cannot judge how strong your ideas are. Only an examiner or a teacher can.","Это потолок, а не оценка. Правила видят ошибки и пропуски, но не судят о силе идей. Это может только экзаменатор или преподаватель.","Bu chegara, baho emas. Qoidalar xato va kamchilikni ko‘radi, fikr kuchini baholay olmaydi. Buni faqat imtihonchi yoki o‘qituvchi qila oladi.")+'</p></div></section>'
+    +'<div class="xr-grid"><section class="xr-body surface"><div class="xr-legend">'+Object.keys(XCAT).filter(function(k){return n[k];}).map(function(k){return '<span><i class="xm-'+k+'"></i>'+catName(k)+' '+n[k]+'</span>';}).join("")+'</div><div class="xr-text">'+markText(text,r.errors,xr.sel)+'</div></section>'
+    +'<aside class="xr-side"><div class="surface xr-panel" id="xrPanel" aria-live="polite">'+errPanel(r.errors[xr.sel],xr.sel,text===X.demo)+'</div>'
+    +'<div class="surface xr-panel"><h2>'+L("What limits each criterion","Что ограничивает каждый критерий","Har bir mezonni nima cheklaydi")+'</h2>'+caps+(blk?'<ul class="xr-list">'+blk+'</ul>':"")+(oks?'<details><summary>'+L("Already fine","Уже в порядке","Allaqachon joyida")+' · '+r.checks.filter(function(x){return x.ok;}).length+'</summary><ul class="xr-list ok">'+oks+'</ul></details>':"")+'</div>'
+    +(r.repeats.length?'<div class="surface xr-panel"><h2>'+L("Words you repeat","Слова, которые повторяются","Takrorlangan so‘zlar")+'</h2>'+r.repeats.map(function(x){return '<p class="xr-rep"><b>'+esc(x.word)+' × '+x.count+'</b>'+(x.alt.length?' <span>'+esc(x.alt.join(", "))+'</span>':'')+'</p>';}).join("")+'</div>':"")
+    +'</aside></div>'
+    +'<div class="xr-foot"><button class="btn btn-primary" data-action="xr-edit">'+L("Fix it and check again","Исправить и проверить снова","Tuzatib, qayta tekshirish")+'</button>'+(r.errors.some(function(e){return X.drills[e.id];})&&text!==X.demo?'<button class="btn btn-outline" data-action="today-start">'+L("Drill my errors","Потренировать мои ошибки","Xatolarimni mashq qilish")+'</button>':'')+'<button class="btn btn-outline" data-action="share-app" data-kind="xray">'+L("Share","Поделиться","Ulashish")+'</button></div>'
+    +(xr.ctx&&aiOn()?'<p><button class="link-button" data-action="eval-ai">'+L("Ask AI for a band estimate","Запросить оценку ИИ","AI bahosini so‘rash")+'</button></p>':"");
+}
+function xrSelect(i){
+  var demoBox=document.getElementById("ldPanel");
+  if(demoBox){var de=X.findErrors(X.demo);demoBox.innerHTML=errPanel(de[i],i,true);document.querySelectorAll(".xm").forEach(function(b){b.classList.toggle("on",Number(b.dataset.index)===i&&b.tagName==="BUTTON");});return;}
+  xr.sel=i;var p=document.getElementById("xrPanel");if(!p||!xr.res)return;
+  p.innerHTML=errPanel(xr.res.errors[i],i,xr.text===X.demo);
+  document.querySelectorAll(".xr-text .xm").forEach(function(b){b.classList.toggle("on",Number(b.dataset.index)===i);});
+}
+function xrApply(i){
+  var e=xr.res.errors[i],c=xrCtx();if(!e)return;
+  var text=xr.text.slice(0,e.s)+e.fix+xr.text.slice(e.e);
+  S.drafts[c.id]=Object.assign({},S.drafts[c.id],{text:text,task:c.task});save();
+  xr.text=text;xr.res=X.analyse(text,{task:c.task,minimum:c.minimum||undefined,prompt:c.prompt||"",noData:/map|process/i.test(c.type||"")});
+  xr.sel=xr.res.errors.length?Math.min(i,xr.res.errors.length-1):-1;xrayResult();
+}
+
+/* ---------- Home ---------- */
+function home(){
+  if(localStorage.getItem('fp.funnel')!=='v2'){onboarding();return;}
+  var p=S.profile||{},n=p.name?p.name.split(" ")[0]:"there",target=Number(p.target)||0,left=daysToExam(),st=streak(),doneToday=!!(S.days||{})[dayKey()];
+  var items=buildSession(),mins=sessionMinutes(items),cnt={miss:0,drill:0,w:0};
+  items.forEach(function(x){if(x.type==="miss")cnt.miss++;else if(x.type==="drill")cnt.drill++;else cnt.w++;});
+  var parts=[];
+  if(cnt.miss)parts.push(plural(cnt.miss,"of your mistakes","of your mistakes","ваша ошибка","ваши ошибки","ваших ошибок","ta xatoingiz"));
+  if(cnt.drill)parts.push(plural(cnt.drill,"grammar drill","grammar drills","задание по грамматике","задания по грамматике","заданий по грамматике","ta grammatika mashqi"));
+  if(cnt.w)parts.push(plural(cnt.w,"word","words","слово","слова","слов","ta so‘z"));
+  var draft=Object.keys(S.mockDrafts||{})[0],dt=draft&&tests.find(function(x){return x.id===draft;});
+  var week="";for(var i=6;i>=0;i--){var d=new Date();d.setDate(d.getDate()-i);week+='<i class="'+((S.days||{})[dayKey(d)]?"on":"")+(i===0?" now":"")+'"></i>';}
+  var hero='<section class="hm-hero"><div class="hm-copy"><p class="hm-meta">'+greeting(esc(n))+(left!==null?' '+L(left+" days to your exam.","До экзамена "+plural(left,"","","день","дня","дней","")+".","Imtihongacha "+left+" kun."):"")+'</p>'
+    +'<h1>'+(doneToday?L("Today is done. Want more?","Сегодня сделано. Ещё подход?","Bugungi mashq bajarildi. Yana?"):L("Your session for today: "+mins+" min","Занятие на сегодня: "+plural(mins,"","","минута","минуты","минут",""),"Bugungi mashg‘ulot: "+mins+" daqiqa"))+'</h1><p class="hm-what">'+esc(parts.join(", "))+'.</p>'
+    +'<div class="hm-actions"><button class="btn btn-primary" data-action="today-start">'+(doneToday?L("One more session","Ещё одно занятие","Yana bir mashg‘ulot"):L("Start today’s session","Начать занятие","Mashg‘ulotni boshlash"))+' →</button>'
+    +(dt?'<button class="btn btn-outline" data-action="resume-test" data-id="'+esc(draft)+'">'+L("Resume ","Продолжить ","Davom etish: ")+esc(dt.skill)+' Mock</button>':'')+'</div></div>'
+    +'<div class="hm-stats"><div><b>'+st+'</b><small>'+(st===1?L("day streak","день подряд","kun ketma-ket"):st>1&&st<5?L("day streak","дня подряд","kun ketma-ket"):L("day streak","дней подряд","kun ketma-ket"))+'</small><div class="hm-week" aria-hidden="true">'+week+'</div></div><button data-page="profile"><b>'+(target?target.toFixed(1):"—")+'</b><small>'+(target?L("your target","ваша цель","maqsadingiz"):L("set a target","укажите цель","maqsad qo‘ying"))+'</small></button></div></section>';
+  var lk=leaksHTML(3);
+  if(!lk){
+    var rt=tests.find(function(x){return x.examLength;})||tests.find(function(x){return x.skill==="Reading";}),lt=tests.find(function(x){return x.skill==="Listening";});
+    lk='<section class="lk surface"><h2>'+L("Find where your band leaks","Найдите, где вы теряете балл","Ball qayerda yo‘qolayotganini toping")+'</h2><p class="lk-sub">'+L("Take one mock. We show which question types cost you marks and what your band would be without them.","Пройдите один тест. Покажем, какие типы вопросов отнимают баллы и каким был бы результат без них.","Bitta test ishlang. Qaysi savol turlari ball olib qo‘yayotganini va ularsiz natijani ko‘rsatamiz.")+'</p><div class="hm-actions"><button class="btn btn-outline" data-action="start-test" data-id="'+lt.id+'">Listening · 30 '+t('misc.min')+'</button><button class="btn btn-outline" data-action="start-test" data-id="'+rt.id+'">Reading · 60 '+t('misc.min')+'</button></div></section>';
+  }
+  var lx=S.attempts.filter(function(a){return a.xray;})[0];
+  var xc='<section class="hm-xray surface"><h2>'+L("Essay X-Ray","Рентген эссе","Insho X-Ray")+'</h2><p>'+(lx?L("Last essay: ","Последнее эссе: ","Oxirgi insho: ")+lx.xray.errors+' '+L("errors, ceiling ","ошибок, потолок ","xato, chegara ")+ceilText(lx.xray)+'.':L("Paste an essay and see every error explained in your language.","Вставьте эссе и увидите каждую ошибку с объяснением на русском.","Inshoni joylang va har bir xatoni o‘zbekcha izohi bilan ko‘ring."))+'</p><button class="btn btn-outline" data-page="xray">'+L("Check an essay","Проверить эссе","Inshoni tekshirish")+' →</button></section>';
+  var meta={Listening:L("4 sections, 40 questions","4 секции, 40 вопросов","4 bo‘lim, 40 savol"),Reading:L("3 passages, 40 questions","3 текста, 40 вопросов","3 matn, 40 savol"),Writing:(C.writingPrompts||[]).length+" "+t('hub.prompts'),Speaking:(C.speakingCues||[]).length+" "+t('hub.cueCards')};
+  var deck=["Listening","Reading","Writing","Speaking"].map(function(sk){
+    var a=latest(sk),go=sk==="Writing"||sk==="Speaking"?'data-page="'+sk.toLowerCase()+'"':'data-action="open-skill" data-value="'+sk+'"';
+    return '<button class="hm-skill hm-'+sk.toLowerCase()+'" '+go+'><b>'+sk+'</b><small>'+meta[sk]+'</small><span title="'+t('mvp.preliminary')+'">'+(a?Number(a.estimatedBand).toFixed(1):"→")+'</span></button>';
+  }).join("");
+  app.innerHTML=hero+'<div class="hm-grid">'+lk+xc+'</div><section class="hm-deck"><h2>'+t('home.practiceSkills')+'</h2><div class="hm-skills">'+deck+'</div></section>';
+}
+
 var AUDIO_MANIFEST={};
 function buildAudioManifest(){
   (C.tests||[]).filter(function(x){return x.skill==="Listening";}).forEach(function(t){
@@ -425,8 +656,8 @@ function mocks(){
   var nRead=tests.filter(function(x){return x.skill==="Reading";}).length,nList=tests.filter(function(x){return x.skill==="Listening";}).length;
   var nWrite=(C.writingPrompts||[]).length,nSpeak=(C.speakingCues||[]).length;
   var hub=[
-    {count:nRead,unit:t('hub.fullMocks'),desc:L("3 passages · 40 questions · 60 min","3 текста · 40 вопросов · 60 мин"),act:'data-action="mock-filter" data-value="Reading"',cls:"chip-reading",name:"Reading"},
-    {count:nList,unit:t('hub.fullMocks'),desc:L("4 sections · 40 questions · 30 min","4 секции · 40 вопросов · 30 мин"),act:'data-action="mock-filter" data-value="Listening"',cls:"chip-listening",name:"Listening"},
+    {count:nRead,unit:t('hub.fullMocks'),desc:L("3 passages · 40 questions · 60 min","3 текста · 40 вопросов · 60 мин","3 matn · 40 savol · 60 daqiqa"),act:'data-action="mock-filter" data-value="Reading"',cls:"chip-reading",name:"Reading"},
+    {count:nList,unit:t('hub.fullMocks'),desc:L("4 sections · 40 questions · 30 min","4 секции · 40 вопросов · 30 мин","4 bo‘lim · 40 savol · 30 daqiqa"),act:'data-action="mock-filter" data-value="Listening"',cls:"chip-listening",name:"Listening"},
     {count:nWrite,unit:t('hub.prompts'),desc:t('hub.promptsDesc'),act:'data-page="writing"',cls:"chip-writing",name:"Writing"},
     {count:nSpeak,unit:t('hub.cueCards'),desc:t('hub.speakingDesc'),act:'data-page="speaking"',cls:"chip-speaking",name:"Speaking"}
   ].map(function(h){
@@ -435,7 +666,7 @@ function mocks(){
   var filters=skills.map(function(sk){return '<button class="filter-pill '+(mockFilter===sk?'active':'')+'" data-action="mock-filter" data-value="'+sk+'">'+sk+'</button>';}).join("");
   var cards=tests.filter(function(x){return mockFilter==="All"||mockFilter===x.skill;}).map(function(test){
     var a=S.attempts.find(function(x){return x.testId===test.id;});
-    return '<article class="mock-card surface"><div class="mock-top"><span class="skill-chip">'+test.skill.toUpperCase()+'</span><span class="mock-free">'+t('common.free')+' · '+t('common.original')+'</span></div><div class="mock-card-title"><h2>'+esc(test.title)+'</h2><p>'+esc(test.skill==='Reading'?L('Original Academic-style paper: three passages and 40 questions. Not official IELTS material.','Оригинальный тест: 3 текста и 40 вопросов. Не официальный IELTS.','Original Akademik uslub: 3 matn va 40 savol. Rasmiy IELTS emas.'):L('Original Listening paper: four sections, 40 questions, 30 minutes. Not official IELTS material.','Оригинальный Listening: 4 секции, 40 вопросов, 30 минут. Не официальный IELTS.','Original Listening: 4 bo‘lim, 40 savol, 30 daqiqa. Rasmiy IELTS emas.'))+'</p></div><div class="mock-stats"><div class="mock-stat"><b>'+test.questions.length+'</b><small>'+t('mocks.questions')+'</small></div><div class="mock-stat"><b>'+test.duration+'<i>m</i></b><small>'+t('mocks.suggestedTime')+'</small></div><div class="mock-stat"><b>4.0–9.0</b><small>'+t('mocks.bandEstimate')+'</small></div></div><div class="mock-card-foot"><span>'+(a?t('mocks.lastScore',{band:Number(a.estimatedBand).toFixed(1)}):t('mocks.notAttempted'))+'</span><button class="btn btn-primary" data-action="start-test" data-id="'+test.id+'">'+(a?t('mocks.practiseAgain'):t('mocks.startMock'))+' →</button></div></article>';
+    return '<article class="mock-card surface"><div class="mock-top"><span class="skill-chip">'+test.skill.toUpperCase()+'</span><span class="mock-free">'+(test.examLength?'<b class="len-badge">'+L("Exam length","Как на экзамене","Imtihondagidek")+'</b>':L("Short practice","Короткая практика","Qisqa mashq"))+'</span></div><div class="mock-card-title"><h2>'+esc(test.title)+'</h2><p>'+esc(test.examLength?L("Full-length passages with all the main Academic question types.","Тексты полной длины и все основные типы вопросов Academic.","To‘liq uzunlikdagi matnlar va Academic savollarining asosiy turlari."):test.skill==="Reading"?L("40 questions on three texts shorter than in the exam. Good for training question types.","40 вопросов по трём текстам короче экзаменационных. Удобно тренировать типы вопросов.","Imtihondagidan qisqaroq uch matn bo‘yicha 40 savol. Savol turlarini mashq qilish uchun qulay."):L("4 sections and 40 questions, with recordings shorter than in the exam.","4 секции и 40 вопросов, записи короче экзаменационных.","4 bo‘lim va 40 savol, yozuvlar imtihondagidan qisqaroq."))+'</p></div><div class="mock-stats"><div class="mock-stat"><b>'+test.questions.length+'</b><small>'+t('mocks.questions')+'</small></div><div class="mock-stat"><b>'+test.duration+'<i>m</i></b><small>'+t('mocks.suggestedTime')+'</small></div><div class="mock-stat"><b>4.0–9.0</b><small>'+t('mocks.bandEstimate')+'</small></div></div><div class="mock-card-foot"><span>'+(a&&bandOf(a)!==null?t('mocks.lastScore',{band:bandOf(a).toFixed(1)}):t('mocks.notAttempted'))+'</span><button class="btn btn-primary" data-action="start-test" data-id="'+test.id+'">'+(a?t('mocks.practiseAgain'):t('mocks.startMock'))+' →</button></div></article>';
   }).join("");
   if(mockFilter==="All"||mockFilter==="Writing"){
     cards+='<article class="mock-card surface studio-card"><div class="mock-top"><span class="skill-chip chip-writing">WRITING</span><span class="mock-free">'+t('common.free')+' · '+t('common.original')+'</span></div><div class="mock-card-title"><h2>'+t('hub.writingTitle')+'</h2><p>'+t('hub.writingDesc')+'</p></div><div class="mock-stats"><div class="mock-stat"><b>'+nWrite+'</b><small>'+t('hub.prompts')+'</small></div><div class="mock-stat"><b>60<i>m</i></b><small>'+t('mocks.suggestedTime')+'</small></div><div class="mock-stat"><b>4</b><small>'+t('writing.grammar')+'</small></div></div><div class="mock-card-foot"><span>'+t('writing.yourResponse')+'</span><button class="btn btn-primary" data-page="writing">'+t('hub.openStudio')+'</button></div></article>';
@@ -451,7 +682,7 @@ function mocks(){
 function cur(){return tests.find(function(t){return run&&t.id===run.id;});}
 function sec(t,i){if(t.skill==="Listening")return Math.floor(i/10);var n=0;for(var j=0;j<t.passages.length;j++){n+=t.passages[j].questions.length;if(i<n)return j;}return 2;}
 function saveMockDraft(){if(!run)return;S.mockDrafts=S.mockDrafts||{};S.mockDrafts[run.id]={answers:run.answers.slice(),left:run.left,sec:run.sec,saved:Date.now()};save();}
-function startTest(id){var t=tests.find(function(x){return x.id===id;});if(!t)return;var d=(S.mockDrafts||{})[id];if(d&&d.answers&&!confirm(L("Resume your saved answers for this mock?","Продолжить сохранённые ответы этого теста?")))delete S.mockDrafts[id];var ans=d&&d.answers&&d.answers.length===40?d.answers:new Array(40).fill(null);run={id:id,i:0,sec:0,left:t.duration*60,answers:ans};examSheet="questions";page="mocks";examClock();render();if(t.skill==="Listening")listenPrepStart(0);}
+function startTest(id,resume){var t=tests.find(function(x){return x.id===id;});if(!t)return;stopAudio(true);miniStopAudio();var d=(S.mockDrafts||{})[id];if(d&&d.answers&&!resume&&!confirm(L("Resume your saved answers for this mock?","Продолжить сохранённые ответы этого теста?","Saqlangan javoblardan davom etasizmi?"))){delete S.mockDrafts[id];d=null;}var ok=d&&d.answers&&d.answers.length===40;run={id:id,i:0,sec:ok?d.sec||0:0,left:ok&&d.left>0?d.left:t.duration*60,answers:ok?d.answers:new Array(40).fill(null)};examSheet="questions";page="mocks";examClock();render();if(t.skill==="Listening")listenPrepStart(run.sec);window.scrollTo(0,0);}
 function examClock(){clearInterval(examTick);examTick=setInterval(function(){if(!run)return;run.left=Math.max(0,run.left-1);var x=document.getElementById("examClock");if(x)x.textContent=clock(run.left);if(!run.left)finish(true);},1000);}
 function updateAnsweredCount(){if(!run||!cur())return;var t2=cur();var n=t2.questions.filter(function(qq,jj){return hasAns(qq,run.answers[jj]);}).length;var h=document.querySelector(".sheet-head p");if(h){var parts=h.textContent.split("\u00b7");if(parts.length>=3){parts[2]=" "+n+" / 40 answered";h.textContent=parts.join(" \u00b7 ");}}var pr=document.querySelector(".exam-progress span");if(pr)pr.style.width=(n/40*100)+"%";}
 function sheetRange(t,s){var a=0;for(var j=0;j<s;j++)a+=t.skill==="Reading"?t.passages[j].questions.length:t.sections[j].questions.length;var n=t.skill==="Reading"?t.passages[s].questions.length:t.sections[s].questions.length;return [a,a+n];}
@@ -459,7 +690,7 @@ function scrollToQ(qn){var el=document.getElementById("q-"+qn);if(!el)return;var
 function normAns(v){return String(v==null?"":v).toLowerCase().trim().replace(/[.,;:!?]+$/g,"").replace(/\s+/g," ");}
 function hasAns(q,v){return q.type==="fill"?normAns(v)!=="":q.type==="multi"?(Array.isArray(v)&&v.length>0):(v!==null&&v!==undefined);}
 function isCorrect(q,v){if(q.type==="fill"){var n=normAns(v);if(!n)return false;var all=[q.answerText].concat(q.aliases||[]);return all.some(function(z){return normAns(z)===n;});}if(q.type==="multi"){if(!Array.isArray(v))return false;var a=[].concat(q.answer).sort(),b=v.slice().sort();return a.length===b.length&&a.every(function(x,i){return x===b[i];});}return v===q.answer;}
-function ansText(q,v){if(v===null||v===undefined||v===""||(Array.isArray(v)&&!v.length))return "Not answered";if(q.type==="fill")return String(v);if(q.type==="multi")return v.slice().sort().map(function(i){return q.options[i];}).join(", ");return q.options&&q.options[v]!==undefined?q.options[v]:"—";}
+function ansText(q,v){if(v===null||v===undefined||v===""||(Array.isArray(v)&&!v.length))return typeof L==="function"?L("Not answered","Нет ответа","Javob yo‘q"):"Not answered";if(q.type==="fill")return String(v);if(q.type==="multi")return v.slice().sort().map(function(i){return q.options[i];}).join(", ");return q.options&&q.options[v]!==undefined?q.options[v]:"—";}
 function correctText(q){if(q.type==="fill")return q.answerText;if(q.type==="multi")return [].concat(q.answer).sort().map(function(i){return q.options[i];}).join(", ");return q.options?q.options[q.answer]:"—";}
 function questionControls(q,val,gn){
   var diagram=q.diagram?'<div class="q-diagram">'+q.diagram+'</div>':"";
@@ -470,11 +701,11 @@ function questionControls(q,val,gn){
 function renderListenIntro(section,left){
   var box=document.getElementById('listenIntroBox');if(!box||!run)return;
   var range=sheetRange(cur(),section),a=range[0]+1,b=range[1];
-  box.innerHTML='<div class="listen-intro"><span class="eyebrow">IELTS LISTENING · SECTION '+(section+1)+'</span><h2>The Listening is starting</h2>'
-    +'<p>You have <b>1 minute</b> to read questions '+a+'\u2013'+b+' before the audio begins.</p>'
+  box.innerHTML='<div class="listen-intro"><span class="eyebrow">IELTS LISTENING · SECTION '+(section+1)+'</span><h2>'+L("The Listening is starting","Listening начинается","Listening boshlanmoqda")+'</h2>'
+    +'<p>'+L("You have 1 minute to read questions ","У вас 1 минута, чтобы прочитать вопросы ","1 daqiqada savollarni o‘qing: ")+a+'\u2013'+b+'.</p>'
     +'<div class="listen-intro-clock" id="listenPrepClock">'+clock(Math.max(0,left))+'</div>'
-    +'<button class="btn btn-primary" data-action="listen-start">Start listening now \u2192</button>'
-    +'<small>'+t('hub.examMode')+' · '+L("seeking is disabled during the exam; replay and transcript unlock in Review Mode.","перемотка отключена во время экзамена; повтор и транскрипт доступны в режиме разбора.")+'</small></div>';
+    +'<button class="btn btn-primary" data-action="listen-start">'+L("Start listening now","Слушать сейчас","Hozir tinglash")+' \u2192</button>'
+    +'<small>'+t('hub.examMode')+' · '+L("seeking is disabled during the exam; replay and transcript unlock in Review Mode.","перемотка отключена во время экзамена; повтор и транскрипт доступны в режиме разбора.","imtihon paytida oldinga o‘tkazib bo‘lmaydi; takror tinglash va matn tahlil rejimida ochiladi.")+'</small></div>';
 }
 function listenPrepStart(section){
   if(!run||cur().skill!=="Listening")return;
@@ -498,6 +729,15 @@ function listenPrepFinish(){
   render();
   if(was)playAudio(run.sec);
 }
+function sheetValue(q,v){if(v==null)return "";if(q.type==="fill")return v;if(Array.isArray(v))return v.map(function(i){return String.fromCharCode(65+i);}).join(", ");return String.fromCharCode(65+Number(v));}
+function parseSheet(q,str){
+  if(q.type==="fill")return str;
+  var x=normAns(str),ix=function(c){var n=c.charCodeAt(0)-97;return n>=0&&n<q.options.length?n:null;};
+  if(q.type==="multi"){var l=(x.match(/[a-z]/g)||[]).map(ix).filter(function(n){return n!==null;});return l.length?l:null;}
+  if(!x)return null;
+  var k={"t":"true","f":"false","y":"yes","n":"no","ng":"not given"}[x]||x,m=q.options.findIndex(function(o){return normAns(o)===k;});
+  return m>=0?m:x.length===1?ix(x):null;
+}
 function answerSheetHTML(t){
   var sections=t.skill==="Reading"?t.passages:t.sections;
   var label=t.skill==="Reading"?"PASSAGE":"SECTION";
@@ -505,7 +745,7 @@ function answerSheetHTML(t){
     +sections.map(function(sec,si){
       var r=sheetRange(t,si),rows=[];
       for(var q=r[0];q<r[1];q++){
-        rows.push('<label class="as-row '+(si===run.sec?'as-current':'')+'"><span>'+(q+1)+'</span><input class="fill-answer" data-q="'+q+'" type="text" autocomplete="off" value="'+esc(run.answers[q]==null?"":run.answers[q])+'" placeholder="'+(t.questions[q].type==="fill"?"answer":"A/B/C or option")+'"></label>');
+        rows.push('<label class="as-row '+(si===run.sec?'as-current':'')+'"><span>'+(q+1)+'</span><input class="fill-answer" data-q="'+q+'" type="text" autocomplete="off" value="'+esc(sheetValue(t.questions[q],run.answers[q]))+'" placeholder="'+(t.questions[q].type==="fill"?"answer":"A, B, C…")+'"></label>');
       }
       return '<div class="as-block"><div class="as-block-head">'+label+' '+(si+1)+' · Questions '+(r[0]+1)+'\u2013'+r[1]+'</div><div class="as-rows">'+rows.join('')+'</div></div>';
     }).join('')+'</div>';
@@ -608,7 +848,7 @@ function exam(){
     source='<aside class="sheet-passage"><div class="passage-head"><span class="eyebrow">'+partLabel+' · '+esc(p.category.toUpperCase())+' · '+rangeLabel+'</span><h2>'+esc(p.title)+'</h2></div><div class="passage-body">'+p.passage+'</div></aside>';
   } else {
     var secObj=t.sections[s];
-    source='<aside class="sheet-passage listening-panel"><div class="lp-head"><span class="eyebrow">'+partLabel+' · '+rangeLabel+'</span><h2>'+esc(secObj.title.replace(/^.*?· /,""))+'</h2><small>'+(secObj.voice2?L("Two speakers · conversation","Два голоса · диалог"):L("One speaker · monologue","Один голос · монолог"))+'</small></div>'
+    source='<aside class="sheet-passage listening-panel"><div class="lp-head"><span class="eyebrow">'+partLabel+' · '+rangeLabel+'</span><h2>'+esc(secObj.title.replace(/^.*?· /,""))+'</h2><small>'+(secObj.voice2?L("Two speakers · conversation","Два голоса · диалог","Ikki kishi · suhbat"):L("One speaker · monologue","Один голос · монолог","Bir kishi · monolog"))+'</small></div>'
       +'<div class="listen-player"><div class="lp-row"><button class="lp-btn" data-action="audio-prev" disabled title="Exam mode · seeking disabled">↺ 10s</button><button class="lp-btn lp-main" data-action="audio" data-section="'+s+'">▶ Play</button><button class="lp-btn" data-action="audio-next" disabled title="Exam mode · seeking disabled">10s ↻</button></div><div class="lp-track"><i id="lpBar" style="width:0%"></i></div><div class="listen-status" id="listenStatus" aria-live="polite">'+tr('hub.examMode')+'</div><div id="listenIntroBox"></div></div></aside>';
   }
   var cards=t.skill==="Listening"?paperListeningHTML(secQs,start,t.sections[s]):secQs.map(function(q,k){
@@ -619,17 +859,21 @@ function exam(){
   var nextBtn=s<sections.length-1?'<button class="btn btn-primary" data-action="jump-section" data-section="'+(s+1)+'">Next part \u2192</button>':'<button class="btn btn-primary" data-action="submit">Finish mock \u2192</button>';
   var sheetToggle=(t.skill==="Reading")?'<div class="sheet-toggle"><button class="'+(examSheet==="questions"?"active":"")+'" data-action="sheet-view" data-value="questions">Question sheet</button><button class="'+(examSheet==="answers"?"active":"")+'" data-action="sheet-view" data-value="answers">Answer sheet</button></div>':"";
   var bodyHtml=examSheet==="answers"&&t.skill==="Reading"?answerSheetHTML(t):'<div class="sheet-layout">'+source+'<section class="sheet-qs">'+cards+'</section></div>';
-  app.innerHTML='<div class="exam-top"><button class="back-link" data-action="leave">\u2190 Back</button><div class="exam-name"><span class="skill-chip">'+t.skill.toUpperCase()+'</span><b>'+esc(t.title)+'</b></div>'+sheetToggle+'<button class="qnav-btn" data-action="qnav-toggle" aria-expanded="false">▦ '+L('Questions','Вопросы','Savollar')+'</button><button class="focus-btn" data-action="focus-mode" title="Focus">⛶</button><div class="exam-clock"><span>TIME LEFT</span><b id="examClock">'+clock(run.left)+'</b></div></div><div class="exam-progress"><span style="width:'+done/40*100+'%"></span></div><div class="sheet-head"><div><span class="eyebrow">'+partLabel+'</span><h1>'+partTitle+'</h1><p>'+rangeLabel+' \u00b7 '+count+' questions \u00b7 '+done+' / 40 answered</p></div><div class="part-nav">'+navBtns+'</div></div>'+bodyHtml+'<div class="sheet-foot"><div class="sheet-foot-nav">'+prevBtn+nextBtn+'</div><div class="mini-map"><span class="mini-map-label">Jump to question</span><div class="mini-map-dots">'+dots+'</div></div></div>';
+  app.innerHTML='<div class="exam-top"><button class="back-link" data-action="leave">\u2190 '+tr('common.back')+'</button><div class="exam-name"><span class="skill-chip">'+t.skill.toUpperCase()+'</span><b>'+esc(t.title)+'</b></div>'+sheetToggle+'<button class="qnav-btn" data-action="qnav-toggle" aria-expanded="false">▦ '+L('Questions','Вопросы','Savollar')+'</button><button class="focus-btn" data-action="focus-mode" title="Focus">⛶</button><div class="exam-clock"><span>TIME LEFT</span><b id="examClock">'+clock(run.left)+'</b></div></div><div class="exam-progress"><span style="width:'+done/40*100+'%"></span></div><div class="sheet-head"><div><span class="eyebrow">'+partLabel+'</span><h1>'+partTitle+'</h1><p>'+rangeLabel+' \u00b7 '+count+' questions \u00b7 '+done+' / 40 answered</p></div><div class="part-nav">'+navBtns+'</div></div>'+bodyHtml+'<div class="sheet-foot"><div class="sheet-foot-nav">'+prevBtn+nextBtn+'</div><div class="mini-map"><span class="mini-map-label">Jump to question</span><div class="mini-map-dots">'+dots+'</div></div></div>';
   if(t.skill==="Listening"&&listenPrep.active)renderListenIntro(run.sec,listenPrep.left);
 
 }
 function band(t,n){for(var i=0;i<t.rawBand.length;i++)if(n>=t.rawBand[i][0])return t.rawBand[i][1];return 1;}
-function finish(auto){if(!run)return;var t=cur(),n=0;run.answers.forEach(function(a,i){if(isCorrect(t.questions[i],a)){n++;}});clearInterval(examTick);var a={id:"mock-"+Date.now(),testId:t.id,title:t.title,skill:t.skill,date:new Date().toISOString(),rawScore:n,total:40,estimatedBand:band(t,n),answers:run.answers.slice(),official:false};S.attempts.unshift(a);S.mockDrafts=S.mockDrafts||{};delete S.mockDrafts[t.id];(S.mistakes=S.mistakes||[]);t.questions.forEach(function(q,i){if(!isCorrect(q,a.answers[i]))S.mistakes.unshift({testId:t.id,skill:t.skill,q:q.q,answer:ansText(q,a.answers[i]),correct:correctText(q),why:q.why,date:a.date});});S.mistakes=S.mistakes.slice(0,120);
+function addMistake(tt,i,val,when){
+  var q=tt.questions[i];S.mistakes=(S.mistakes||[]).filter(function(m){return !(m.testId===tt.id&&m.qi===i);});
+  S.mistakes.unshift({testId:tt.id,qi:i,kind:q.kind,skill:tt.skill,q:q.q,answer:ansText(q,val),correct:correctText(q),why:q.why,date:when,step:0,next:0});S.mistakes=S.mistakes.slice(0,200);
+}
+function finish(auto){if(!run)return;var t=cur(),n=0;run.answers.forEach(function(a,i){if(isCorrect(t.questions[i],a)){n++;}});clearInterval(examTick);var a={id:"mock-"+Date.now(),testId:t.id,title:t.title,skill:t.skill,date:new Date().toISOString(),rawScore:n,total:40,estimatedBand:band(t,n),answers:run.answers.slice(),official:false};S.attempts.unshift(a);S.mockDrafts=S.mockDrafts||{};delete S.mockDrafts[t.id];a.kinds={};t.questions.forEach(function(q,i){var k=a.kinds[q.kind]=a.kinds[q.kind]||{n:0,w:0};k.n++;if(!isCorrect(q,a.answers[i])){k.w++;addMistake(t,i,a.answers[i],a.date);}});stopAudio(true);
 try{S.trainWords=t.questions.filter(function(q,i){return q.type==="fill"&&!isCorrect(q,a.answers[i]);}).map(function(q){return correctText(q);}).filter(Boolean).slice(0,12);}catch(e){}
-save();run=null;resultsMock(a,t,auto);}
+document.body.classList.remove("in-exam","qnav-open","focus-mode");save();run=null;resultsMock(a,t,auto);window.scrollTo(0,0);}
 function resultsMock(a,tt,auto){
   var list=tt.questions.map(function(q,i){var ok=isCorrect(q,a.answers[i]);return '<details class="review-item '+(ok?"correct":"incorrect")+'"><summary><span class="review-mark">'+(ok?"✓":"×")+'</span><span class="review-question"><b>'+t('mocks.q')+(i+1)+' · '+esc(q.q)+'</b><small>'+t('mocks.yourAnswer')+' '+esc(ansText(q,a.answers[i]))+'</small></span><strong>'+esc(correctText(q))+'</strong></summary><div class="review-why">'+esc(q.why)+'</div>'+(Array.isArray(q.distractors)&&!ok&&q.distractors[a.answers[i]]?'<div class="distractor-note">'+esc(q.distractors[a.answers[i]])+'</div>':'')+'</details>';}).join(""),trans=tt.skill==="Listening"?'<details class="transcript-box"><summary>'+t('mocks.readTranscript')+'</summary>'+tt.sections.map(function(s,i){return '<div class="review-audio-row"><h3>'+t('common.section')+' '+(i+1)+'</h3><button class="btn btn-outline btn-sm" data-action="review-audio" data-id="'+tt.id+'" data-section="'+i+'">'+t('hub.replaySection')+' '+(i+1)+'</button></div><p>'+esc(s.script)+'</p>';}).join("")+'</details><div id="reviewAudioSlot"></div><p class="fine-print">'+t('hub.reviewMode')+'</p>':"";
-  app.innerHTML='<div class="result-page"><button class="back-link" data-action="back-mocks">'+t('misc.backLibrary')+'</button><section class="result-hero"><div><span class="eyebrow">'+(auto?t('mocks.timeComplete'):t('mocks.mockComplete'))+' · '+a.skill.toUpperCase()+'</span><h1>'+esc(a.title)+'</h1><p>'+t('misc.reviewLead')+'</p></div><div class="result-band"><span>'+L('PRELIMINARY<br>ESTIMATE','ПРЕДВАРИТЕЛЬНАЯ<br>ОЦЕНКА','DASTLABKI<br>BAHO')+'</span><b>'+Number(a.estimatedBand).toFixed(1)+'</b><small>'+a.rawScore+' / 40 · '+t('mvp.preliminary')+'</small></div></section><div class="result-caveat">'+t('misc.provenanceDet')+'</div><div class="result-toolbar"><div><span class="eyebrow">ANSWER REVIEW</span><h2>Learn from every answer</h2></div><button class="btn btn-primary" data-page="mocks">Choose another mock →</button></div>'+trans+'<div class="review-list">'+list+'</div>'+nextStepHTML();
+  app.innerHTML='<div class="result-page"><button class="back-link" data-action="back-mocks">'+t('misc.backLibrary')+'</button><section class="result-hero"><div><span class="eyebrow">'+(auto?t('mocks.timeComplete'):t('mocks.mockComplete'))+' · '+a.skill.toUpperCase()+'</span><h1>'+esc(a.title)+'</h1><p>'+t('misc.reviewLead')+'</p></div><div class="result-band"><span>'+L('PRELIMINARY<br>ESTIMATE','ПРЕДВАРИТЕЛЬНАЯ<br>ОЦЕНКА','DASTLABKI<br>BAHO')+'</span><b>'+Number(a.estimatedBand).toFixed(1)+'</b><small>'+a.rawScore+' / 40 · '+t('mvp.preliminary')+'</small></div></section><div class="result-caveat">'+t('misc.provenanceDet')+(tt.examLength?'':' · '+L("The texts here are shorter than in the exam, so the real band may be lower.","Тексты здесь короче экзаменационных, поэтому реальный балл может быть ниже.","Matnlar imtihondagidan qisqaroq, shuning uchun haqiqiy ball pastroq bo‘lishi mumkin."))+'</div>'+leaksHTML(3)+'<div class="result-toolbar"><div><h2>'+L("Review your answers","Разбор ответов","Javoblar tahlili")+'</h2></div>'+(mistakesOf().length?'<button class="btn btn-primary" data-action="today-start">'+L("Fix my mistakes","Исправить ошибки","Xatolarni tuzatish")+' →</button>':'<button class="btn btn-outline" data-page="mocks">'+L("Choose another mock","Выбрать другой тест","Boshqa test tanlash")+'</button>')+'</div>'+trans+'<div class="review-list">'+list+'</div>'+nextStepHTML();
 }
 var CHART_COLORS=["#ff4d4d","#7c3aed","#f59e0b","#0d9488","#2563eb","#ec4899"];
 function chartSVG(v){
@@ -683,52 +927,19 @@ function chartSVG(v){
   return '<figure class="chart-figure">'+cap+legend2+'<svg class="chart-svg" viewBox="0 0 '+W2+' '+H2+'" role="img" aria-label="'+esc(v.title||"chart")+'">'+grid+body+'<line x1="'+padL+'" y1="'+(padT+ch)+'" x2="'+(W2-padR)+'" y2="'+(padT+ch)+'" stroke="#94a3b8"/></svg></figure>';
 }
 function personalKey(){return localStorage.getItem('fp.openaiKey')||"";}
-function localWritingAssessment(p,text){
-  var words=wc(text),lower=" "+text.toLowerCase()+" ",paras=text.split(/\n\s*\n/).filter(function(x){return x.trim();}),sents=text.split(/[.!?]+/).filter(function(x){return x.trim();});
-  var tokens=text.toLowerCase().match(/[a-z']+/g)||[],uniq={};tokens.forEach(function(w){uniq[w]=1;});var uniqRatio=tokens.length?Object.keys(uniq).length/tokens.length:0;
-  var links=["however","moreover","furthermore","consequently","in addition","on the other hand","for example","in conclusion","overall","firstly","secondly","finally","nevertheless","in contrast"].reduce(function(n,w){return n+(lower.indexOf(" "+w)>=0?1:0);},0);
-  var lowStart=sents.filter(function(st){return /^[a-z]/.test(st.trim());}).length;
-  var avgLen=sents.length?words/sents.length:0;
-  var taName=p.task==="task1"?"Task Achievement":"Task Response";
-  var ta=words>=p.minimum?(paras.length>=4?7.0:6.5):words>=p.minimum*0.8?6.0:words>=120?5.5:5.0;
-  if(p.task==="task1"&&!/(overall|in general|mainly|it is clear)/i.test(text)&&ta>6.0)ta=6.0;
-  var cc=links>=6&&paras.length>=4?7.0:links>=3&&paras.length>=3?6.5:paras.length>=2?6.0:5.0;
-  var lr=uniqRatio>=0.55&&words>=p.minimum?7.0:uniqRatio>=0.45?6.5:uniqRatio>=0.35?6.0:5.5;
-  var gra=(avgLen>=11&&avgLen<=26&&lowStart===0)?6.5:(avgLen>30||lowStart>2)?5.5:6.0;
-  var overall=Math.round(((ta+cc+lr+gra)/4)*2)/2;overall=Math.max(4,Math.min(8.5,overall));
-  var strengths=[],next=[];
-  if(words>=p.minimum)strengths.push("You reached the minimum word count ("+words+" words).");else next.push("Write at least "+p.minimum+" words — you have "+words+".");
-  if(paras.length>=4)strengths.push("Your essay has a clear paragraph structure.");else next.push("Use 4 paragraphs: introduction, two main points, conclusion.");
-  if(links>=3)strengths.push("You used linking words such as however / moreover / for example.");else next.push("Add linking words: however, moreover, consequently, for example.");
-  if(p.task==="task1"&&/(overall|in general|mainly|it is clear)/i.test(text))strengths.push("You included an overview of the main trends.");else if(p.task==="task1")next.push("Add an overview sentence (Overall, ... / In general, ...).");
-  if(uniqRatio>=0.45)strengths.push("Your vocabulary has good variety.");else next.push("Try synonyms and academic words instead of repeating the same words.");
-  if(lowStart>0)next.push("Check capital letters at the start of sentences ("+lowStart+" found).");
-  if(!strengths.length)strengths.push("You started a response — keep developing it with examples.");
-  return {estimated_band:overall,criteria:[{name:taName,band:ta,evidence:words+" words · target "+p.minimum+" · "+paras.length+" paragraphs"},{name:"Coherence & Cohesion",band:cc,evidence:links+" linking expressions found"},{name:"Lexical Resource",band:lr,evidence:" vocabulary variety "+Math.round(uniqRatio*100)+"%"},{name:"Grammar Range & Accuracy",band:gra,evidence:"average sentence length "+Math.round(avgLen)+" words"}],summary:"Built-in IELTS checker estimate based on length, structure, linking words, vocabulary variety and sentence control. It is not an official band.",strengths:strengths,next_steps:next};
-}
 function showWritingReport(a,source){
   var band=Number(a.estimated_band||a.band||a.overallBand);if(!Number.isFinite(band)){toast("No estimated band returned.");return;}
   var x={id:"w"+Date.now(),skill:"Writing",title:wp.title,date:new Date().toISOString(),estimatedBand:band,assessment:a,official:false,source:source};S.attempts.unshift(x);save();
   var cs=(a.criteria||[]).map(function(c){return '<div class="criterion-row"><span>'+esc(c.name)+'</span><b>'+Number(c.band).toFixed(1)+'</b><small>'+esc(c.evidence||"")+'</small></div>';}).join("");
-  app.innerHTML='<section class="assessment-hero"><div><span class="eyebrow">'+esc(source.toUpperCase())+' · UNOFFICIAL ESTIMATE</span><h1>'+esc(x.title)+'</h1></div><div class="assessment-band"><span>ESTIMATED TASK BAND</span><b>'+band.toFixed(1)+'</b></div></section><div class="surface assessment-section"><span class="eyebrow">IELTS CRITERIA</span><div class="criteria-list">'+cs+'</div><p>'+esc(a.summary||"")+'</p><h3>Strengths</h3><p>'+esc((a.strengths||[]).join(" · "))+'</p><h3>Next steps</h3><p>'+esc((a.next_steps||[]).join(" · "))+'</p>'+(source==="Built-in checker"?'<p class="ai-note">Built-in checker used. For full AI feedback, paste a personal OpenAI key in Settings, or run the server with OPENAI_API_KEY.</p>':"")+'</div><button class="btn btn-primary" data-page="results">My results \u2192</button>';
+  app.innerHTML='<section class="assessment-hero"><div><span class="eyebrow">'+esc(source.toUpperCase())+' · UNOFFICIAL ESTIMATE</span><h1>'+esc(x.title)+'</h1></div><div class="assessment-band"><span>ESTIMATED TASK BAND</span><b>'+band.toFixed(1)+'</b></div></section><div class="surface assessment-section"><span class="eyebrow">IELTS CRITERIA</span><div class="criteria-list">'+cs+'</div><p>'+esc(a.summary||"")+'</p><h3>Strengths</h3><p>'+esc((a.strengths||[]).join(" · "))+'</p><h3>Next steps</h3><p>'+esc((a.next_steps||[]).join(" · "))+'</p>'+'</div><button class="btn btn-primary" data-page="results">My results \u2192</button>';
   window.scrollTo(0,0);
 }
 function aiWritingOnline(text){
   if(!confirm("Send your essay to OpenAI for AI feedback?"))return;
   var b=document.querySelector('[data-action="eval-write"]');if(b){b.disabled=true;b.textContent="Assessing\u2026";}
-  fetch("https://api.openai.com/v1/chat/completions",{method:"POST",headers:{"Content-Type":"application/json","Authorization":"Bearer "+personalKey()},body:JSON.stringify({model:"gpt-4o-mini",response_format:{type:"json_object"},messages:[{role:"system",content:"You are an IELTS examiner. Return JSON only: estimated_band, criteria [{name,band,evidence}], summary, strengths [], next_steps []. Bands are unofficial estimates."},{role:"user",content:"Task: "+wp.task+"\nPrompt: "+wp.prompt+"\nResponse:\n"+text}]})}).then(function(r){return r.json().then(function(x){if(!r.ok)throw Error((x.error&&x.error.message)||"AI request failed");return JSON.parse(x.choices[0].message.content);});}).then(function(a){showWritingReport(a,"AI estimate");}).catch(function(e){toast(e.message||"AI failed — use the built-in checker.");if(b){b.disabled=false;b.textContent="Request AI feedback \u2192";}});
+  fetch("https://api.openai.com/v1/chat/completions",{method:"POST",headers:{"Content-Type":"application/json","Authorization":"Bearer "+personalKey()},body:JSON.stringify({model:"gpt-4o-mini",response_format:{type:"json_object"},messages:[{role:"system",content:"You are an IELTS examiner. Return JSON only: estimated_band, criteria [{name,band,evidence}], summary, strengths [], next_steps []. Bands are unofficial estimates."},{role:"user",content:"Task: "+wp.task+"\nPrompt: "+wp.prompt+"\nResponse:\n"+text}]})}).then(function(r){return r.json().then(function(x){if(!r.ok)throw Error((x.error&&x.error.message)||"AI request failed");return JSON.parse(x.choices[0].message.content);});}).then(function(a){showWritingReport(a,"AI estimate");}).catch(function(e){toast(e.message||"AI failed. The X-Ray report still works.");if(b){b.disabled=false;b.textContent="Request AI feedback \u2192";}});
 }
 function getPrompt(id){return C.writingPrompts.find(function(p){return p.id===id;});}
-var QUIZ_QS=[
-  {q:"Как к вам обращаться?",opts:[]},
-  {q:"Ваш email",opts:[]},
-  {q:"Ваш текущий уровень IELTS?",opts:["Начальный (4.0–5.0)","Средний (5.5–6.5)","Продвинутый (7.0+)"]},
-  {q:"Какой банд нужен для цели?",opts:["6.0","6.5","7.0","7.5+"]},
-  {q:"Когда запланирован экзамен?",opts:["Через 2–4 недели","Через 1–2 месяца","Через 3+ месяца","Ещё не знаю"]},
-  {q:"Какая секция сложнее всего?",opts:["Listening","Reading","Writing","Speaking"]},
-  {q:"Сколько времени в день готовы заниматься?",opts:["До 30 мин","30–60 мин","1–2 часа","2+ часа"]},
-  {q:"Цель сдачи?",opts:["Поступление в вуз","Иммиграция / работа","Саморазвитие","Другое"]}
-];
 var QUIZ_STEP=0,QUIZ_ANS={},wheelTick=null,wheelSpinning=false;
 var MINI={answers:{},name:"",startedAt:0};
 var miniAudio={idx:0,audio:null,playing:false,files:[]};
@@ -744,17 +955,39 @@ function finishOnboarding(){
   try{localStorage.setItem('fp.funnel','v2');localStorage.removeItem('fp.stage');localStorage.removeItem('fp.quizState');}catch(e){}
   if(MINI.name){S.profile=S.profile||{};if(!S.profile.name)S.profile.name=MINI.name;save();}
 }
+function langSeg(){return '<div class="ld-lang" role="group" aria-label="Language">'+[["en","EN"],["ru","RU"],["uz","UZ"]].map(function(x){return '<button class="'+(CURRENT_LANG===x[0]?"active":"")+'" data-action="lang" data-value="'+x[0]+'">'+x[1]+'</button>';}).join("")+'</div>';}
+function funnelTop(){return '<header class="ld-top"><span class="ld-brand"><img src="assets/icon-192.png" alt="" width="34" height="34"><b>Alioth</b></span>'+langSeg()+'</header>';}
 function onboarding(){
   document.body.classList.add("in-funnel");
   var st=miniLoadState();
+  if(st&&st.step==="ready"){MINI.name=st.name||"";renderMiniReady();return;}
   if(st&&st.step==="mock"){MINI.name=st.name||"";MINI.answers=st.answers||{};renderMiniMock();return;}
   if(st&&st.step==="done"){MINI.name=st.name||"";MINI.answers=st.answers||{};renderMiniDone(st);return;}
-  app.innerHTML='<section class="quiz-page"><div class="quiz-card mini-card"><div class="quiz-head"><span class="quiz-kicker">Alioth · Быстрый старт</span><h2>Как к вам обращаться?</h2><p class="mini-sub">2 минуты — и вы уже делаете первое задание. Цель по IELTS и дату экзамена добавите позже в профиле.</p></div><div class="quiz-body"><input id="quizName" type="text" placeholder="Ваше имя" autocomplete="given-name" style="padding:14px;width:100%;border:1px solid var(--border);border-radius:12px;margin-top:6px"></div><div class="quiz-foot"><button class="btn btn-primary btn-wide" data-action="onboard-next">Далее →</button></div><button class="link-button" data-action="onboard-skip">Пропустить — позже в профиле</button></div></section>';
-  var inp=document.getElementById('quizName');if(inp)setTimeout(function(){inp.focus();},60);
+  var es=X.findErrors(X.demo),qn=(C.tests||[]).reduce(function(n,x){return n+x.questions.length;},0);
+  var step=function(h,p){return '<li><b>'+h+'</b><p>'+p+'</p></li>';};
+  app.innerHTML=funnelTop()+'<section class="ld"><div class="ld-copy"><h1>'+L("Find what costs you your IELTS band. Fix it in 15 minutes a day.","Найдите, что отнимает у вас балл IELTS. Исправляйте по 15 минут в день.","IELTS balingizni nima pasaytirayotganini toping. Kuniga 15 daqiqada tuzating.")+'</h1>'
+    +'<p>'+L("Alioth finds your repeated mistakes in mocks and essays and brings them back until they are gone. Explanations in English, Russian and Uzbek.","Alioth находит ваши повторяющиеся ошибки в тестах и эссе и возвращает их, пока они не исчезнут. Объяснения на русском, узбекском и английском.","Alioth test va insholardagi takroriy xatolaringizni topadi va ular yo‘qolguncha qaytaradi. Izohlar o‘zbek, rus va ingliz tillarida.")+'</p>'
+    +'<div class="hm-actions"><button class="btn btn-primary" data-action="onboard-start">'+L("Find my mistakes in 3 minutes","Найти мои ошибки за 3 минуты","3 daqiqada xatolarimni topish")+' →</button><button class="btn btn-outline" data-action="onboard-essay">'+L("Check my essay","Проверить моё эссе","Inshoimni tekshirish")+'</button></div>'
+    +'<p class="ld-free">'+L("Free. No sign-up, no card.","Бесплатно. Без регистрации и карты.","Bepul. Ro‘yxatdan o‘tish va kartasiz.")+' <button class="link-button" data-action="mini-skip">'+L("Go straight to the app","Сразу в приложение","To‘g‘ridan-to‘g‘ri ilovaga")+'</button></p></div>'
+    +'<div class="ld-demo surface"><div class="ld-demo-head"><b>'+L("Essay X-Ray","Рентген эссе","Insho X-Ray")+'</b><span>'+plural(es.length,"error","errors","ошибка","ошибки","ошибок","ta xato")+'</span></div><div class="xr-text">'+markText(X.demo,es,2)+'</div><div id="ldPanel" aria-live="polite">'+errPanel(es[2],2,true)+'</div></div></section>'
+    +'<section class="ld-how"><h2>'+L("How it works","Как это работает","Bu qanday ishlaydi")+'</h2><ol>'
+    +step(L("Find the leak","Найти утечку","Xatoni topish"),L("Mocks and the essay checker show which question types and grammar rules cost you marks.","Тесты и проверка эссе показывают, какие типы вопросов и правила отнимают баллы.","Testlar va insho tekshiruvi qaysi savol turlari va qoidalar ball olib qo‘yayotganini ko‘rsatadi."))
+    +step(L("Fix it daily","Исправлять каждый день","Har kuni tuzatish"),L("A short session is built from your own mistakes. Three correct answers in a row close one.","Короткое занятие собирается из ваших же ошибок. Три верных ответа подряд закрывают ошибку.","Qisqa mashg‘ulot o‘z xatolaringizdan tuziladi. Ketma-ket uchta to‘g‘ri javob xatoni yopadi."))
+    +step(L("Check on a full mock","Проверить на полном тесте","To‘liq testda tekshirish"),L(qn+" original questions with explanations, 40 writing tasks and a speaking room with recording.",qn+" оригинальных вопросов с разбором, 40 заданий Writing и Speaking с записью голоса.","Izohli "+qn+" ta original savol, 40 ta Writing topshirig‘i va ovoz yozish bilan Speaking."))
+    +'</ol><p class="fine-print">'+L("Alioth is an independent practice app. It is not affiliated with IELTS, and its bands are estimates, not official results.","Alioth — независимое приложение для практики. Оно не связано с IELTS, а баллы здесь — оценки, не официальные результаты.","Alioth — mustaqil mashq ilovasi. U IELTS bilan bog‘liq emas, ballar esa rasmiy natija emas, taxminiy baho.")+'</p></section>';
 }
 function renderMiniReady(){
   document.body.classList.add("in-funnel");
-  app.innerHTML='<section class="quiz-page"><div class="quiz-card mini-card"><div class="quiz-head"><span class="quiz-kicker">Alioth · Мини-тест</span><h2>Ваш старт готов, '+esc(MINI.name||"")+'!</h2><p class="mini-sub">5 вопросов по Listening (Section 1) — около 2 минут. Без регистрации и без обязательств: цель и дату экзамена вы укажете позже в профиле.</p></div><div class="mini-ready-list"><span>🎧 Аудио с двумя голосами</span><span>✏️ Пропуски прямо в тексте</span><span>✓ Разбор ошибок сразу после</span></div><div class="quiz-foot"><button class="btn btn-primary btn-wide" data-action="mini-start">Начать мини-тест →</button></div><button class="link-button" data-action="mini-skip">Пропустить мини-тест</button></div></section>';
+  var p=S.profile||{},tg=p.target||"";
+  app.innerHTML=funnelTop()+'<section class="quiz-page"><div class="quiz-card mini-card"><div class="quiz-head"><h1>'+L("What band do you need?","Какой балл вам нужен?","Sizga qanday ball kerak?")+'</h1></div>'
+    +'<div class="ld-chips" role="group">'+["5.5","6.0","6.5","7.0","7.5","8.0"].map(function(x){return '<button class="ld-chip '+(tg===x?"on":"")+'" data-action="pick-target" data-value="'+x+'" aria-pressed="'+(tg===x)+'">'+x+'</button>';}).join("")+'</div>'
+    +'<div class="ld-fields"><label>'+L("Exam date, if you know it","Дата экзамена, если известна","Imtihon sanasi, ma’lum bo‘lsa")+'<input id="obDate" type="date" min="'+dayKey()+'" value="'+esc(p.date||"")+'"></label><label>'+L("Your name, optional","Имя, по желанию","Ismingiz, ixtiyoriy")+'<input id="quizName" type="text" autocomplete="given-name" value="'+esc(MINI.name||"")+'"></label></div>'
+    +'<div class="quiz-foot"><button class="btn btn-primary btn-wide" data-action="mini-start">'+L("Start: 5 listening questions","Начать: 5 вопросов Listening","Boshlash: 5 ta Listening savoli")+' →</button></div><p class="mini-sub">'+L("About 3 minutes. You will need sound.","Около 3 минут. Понадобится звук.","Taxminan 3 daqiqa. Ovoz kerak bo‘ladi.")+'</p><button class="link-button" data-action="mini-skip">'+L("Skip the test","Пропустить тест","Testni o‘tkazib yuborish")+'</button></div></section>';
+}
+function saveGoal(){
+  var nm=String((document.getElementById("quizName")||{}).value||"").trim(),d=(document.getElementById("obDate")||{}).value||"",on=document.querySelector(".ld-chip.on");
+  MINI.name=nm;S.profile=Object.assign({target:"7.0",minutes:20},S.profile||{});
+  if(nm)S.profile.name=nm;if(d)S.profile.date=d;if(on)S.profile.target=on.dataset.value;save();
 }
 function renderMiniMock(){
   document.body.classList.add("in-funnel");
@@ -772,23 +1005,24 @@ function renderMiniMock(){
     }
     return '<div class="pq-row mini-row"><span class="pq-num">'+(gn+1)+'</span><span class="pq-text">'+esc(q.q)+'</span></div>'+ctrl;
   }).join("");
-  app.innerHTML='<section class="quiz-page mini-page"><div class="mini-top"><span class="skill-chip">LISTENING · MINI-MOCK</span><b>'+esc(t.title)+'</b><span class="mini-count" id="miniCount">0 / 5</span></div>'
-    +'<div class="listen-player mini-player"><div class="lp-row"><button class="lp-btn lp-main mini-play-btn" data-action="mini-play">▶ Play audio</button></div><div class="listen-status" id="miniStatus">Section 1 · press Play, then answer questions 1–5</div></div>'
+  app.innerHTML=funnelTop()+'<section class="quiz-page mini-page"><div class="mini-top"><span class="skill-chip">LISTENING · MINI-MOCK</span><b>'+esc(t.title)+'</b><span class="mini-count" id="miniCount">0 / 5</span></div>'
+    +'<div class="listen-player mini-player"><div class="lp-row"><button class="lp-btn lp-main mini-play-btn" data-action="mini-play">▶ '+L("Play audio","Включить аудио","Audioni yoqish")+'</button></div><div class="listen-status" id="miniStatus">'+miniHint()+'</div></div>'
     +'<div class="paper-sheet pq-sheet mini-sheet"><div class="pq-sec">SECTION 1</div><div class="pq-range">Questions 1\u20135</div><div class="pq-title">'+esc((t.sections[0].title||'').replace(/^.*?· /,'').toUpperCase())+'</div>'
     +'<div class="pq-group"><p class="pq-instr">Complete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.</p>'+rows+'</div></div>'
-    +'<button class="btn btn-primary btn-wide mini-submit" data-action="mini-submit">Завершить мини-тест →</button></section>';
+    +'<button class="btn btn-primary btn-wide mini-submit" data-action="mini-submit">'+L("See my result","Показать результат","Natijani ko‘rish")+' →</button></section>';
   miniUpdateCount();
 }
 function miniUpdateCount(){
   var done=Object.keys(MINI.answers||{}).filter(function(k){return MINI.answers[k]!==""&&MINI.answers[k]!=null;}).length;
   var el=document.getElementById('miniCount');if(el)el.textContent=done+" / 5";
 }
+function miniHint(){return L("Press Play and answer as you listen. You can replay it.","Включите запись и отвечайте по ходу. Можно слушать повторно.","Yozuvni yoqing va tinglab javob bering. Qayta tinglash mumkin.");}
 function miniPlayToggle(){
   var m=miniQuestions();
   if(miniAudio.playing){miniStopAudio();return;}
   miniStopAudio();
   miniAudio.files=sectionAudioFiles(m.test.sections[0]);miniAudio.idx=0;miniAudio.playing=true;
-  var btn=document.querySelector('[data-action="mini-play"]');if(btn)btn.textContent="⏸ Stop";
+  var btn=document.querySelector('[data-action="mini-play"]');if(btn)btn.textContent="■ "+L("Stop","Стоп","To‘xtatish");
   miniPlayNext();
 }
 function miniPlayNext(){
@@ -812,18 +1046,18 @@ function miniPlayNext(){
 function miniStopAudio(){
   miniAudio.playing=false;
   if(miniAudio.audio){try{miniAudio.audio.pause();}catch(e){}miniAudio.audio=null;}
-  var btn=document.querySelector('[data-action="mini-play"]');if(btn)btn.textContent="▶ Play audio";
-  var st=document.getElementById('miniStatus');if(st)st.textContent="Section 1 · press Play, then answer questions 1–5";
+  var btn=document.querySelector('[data-action="mini-play"]');if(btn)btn.textContent="▶ "+L("Play audio","Включить аудио","Audioni yoqish");
+  var st=document.getElementById('miniStatus');if(st)st.textContent=miniHint();
 }
 function finishMini(){
   miniStopAudio();
   var m=miniQuestions(),qs=m.qs,score=0;
   qs.forEach(function(q,k){if(isCorrect(q,MINI.answers[k]))score++;});
-  var estBand=band(m.test||{rawBand:[[38,9],[35,8.5],[32,8],[30,7.5],[27,7],[23,6.5],[19,6],[15,5.5],[13,5],[10,4.5],[7,4],[4,3.5]]},score*8);
-  var state={step:'done',name:MINI.name,answers:MINI.answers,score:score,total:qs.length,band:estBand,finishedAt:Date.now()};
+  qs.forEach(function(q,k){if(!isCorrect(q,MINI.answers[k]))addMistake(m.test,k,MINI.answers[k],new Date().toISOString());});
+  var state={step:'done',name:MINI.name,answers:MINI.answers,score:score,total:qs.length,finishedAt:Date.now()};
   try{localStorage.setItem('fp.miniState',JSON.stringify(state));}catch(e){}
-  finishOnboarding();
-  renderMiniDone(state);
+  save();finishOnboarding();
+  renderMiniDone(state);window.scrollTo(0,0);
 }
 function renderMiniDone(state){
   document.body.classList.add("in-funnel");
@@ -832,66 +1066,13 @@ function renderMiniDone(state){
     var ok=isCorrect(q,state.answers[k]);
     return '<details class="review-item '+(ok?'correct':'incorrect')+'"'+(ok?'':' open')+'><summary><span class="review-mark">'+(ok?'✓':'×')+'</span><span class="review-question"><b>Q'+(k+1)+' · '+esc(q.q)+'</b><small>'+esc(L('Your answer: ','Ваш ответ: ','Javobingiz: '))+' '+esc(ansText(q,state.answers[k]))+'</small></span><strong>'+esc(correctText(q))+'</strong></summary><div class="review-why">'+esc(q.why||'')+'</div></details>';
   }).join("");
-  var rec;
-  if(state.score>=4)rec=L("Strong start. Next: a full Listening Mock 01 (30 min) or a Reading mock to keep momentum.","Сильный старт. Следующий шаг: полный Listening Mock 01 (30 мин) или Reading — для темпа.","Ajoyib boshlanish. Keyingi qadam: to‘liq Listening Mock 01 (30 daqiqa) yoki Reading.");
-  else if(state.score===3)rec=L("Good base. Focus on the questions below, then try Listening Section 2 in the full mock.","Хорошая база. Разберите ошибки ниже и попробуйте Section 2 в полном моке.","Yaxshi baza. Quyidagi xatolarni tahlil qiling va to‘liq mockda Section 2 ni sinab ko‘ring.");
-  else rec=L("Let’s build the base: start with the full Listening Mock 01, Section 1, then add due words to Vocabulary.","Начнём с базы: полный Listening Mock 01, Section 1, затем добавьте слова в словарь.","Bazadan boshlaymiz: to‘liq Listening Mock 01, Section 1, keyin so‘zlarni lug‘atga qo‘shing.");
-  app.innerHTML='<section class="quiz-page mini-page"><div class="quiz-card mini-result"><span class="quiz-kicker">Alioth · Первый результат</span>'
-    +'<div class="mini-score"><b>'+state.score+' / '+state.total+'</b><span>≈ Band '+Number(state.band).toFixed(1)+' · '+t('mvp.preliminary')+'</span></div>'
-    +'<p class="mini-sub">'+esc(rec)+'</p>'
-    +'<div class="mini-review">'+review+'</div>'
-    +'<div class="mini-next"><button class="btn btn-primary full-width" data-action="start-test" data-id="listen-course-01">Слушать полный Listening Mock 01 →</button>'
-    +'<button class="btn btn-outline full-width" data-page="plan">Открыть Study Plan →</button>'
-    +'<button class="link-button" data-page="profile">Цель, дата экзамена и время — позже в профиле →</button></div>'
-    +'<p class="mini-note">'+esc(t('misc.provenanceDet'))+'</p></div></section>';
-}
-function quiz(){
-  document.body.classList.add("in-funnel");
-  if(QUIZ_STEP>=QUIZ_QS.length){if(localStorage.getItem('fp.funnel')==='v2'){planResult();return;}saveProfile();planLoading();return;}
-  var q=QUIZ_QS[QUIZ_STEP];
-  var prog=Math.round((QUIZ_STEP/QUIZ_QS.length)*100);
-  var isLast=QUIZ_STEP===QUIZ_QS.length-1;
-  var optsHtml="";
-  if(q.opts.length){optsHtml=q.opts.map(function(o,i){return '<button class="quiz-opt" data-action="quiz-ans" data-index="'+i+'">'+esc(o)+'</button>';}).join("");}
-  else if(QUIZ_STEP===0){optsHtml='<input id="quizName" type="text" placeholder="Ваше имя" autocomplete="given-name" style="padding:14px;width:100%;border:1px solid var(--border);border-radius:12px;margin-top:6px">';}
-  else{optsHtml='<input id="quizEmail" type="email" placeholder="your@gmail.com" autocomplete="email" style="padding:14px;width:100%;border:1px solid var(--border);border-radius:12px;margin-top:6px">';}
-  app.innerHTML='<section class="quiz-page"><div class="quiz-card"><div class="quiz-head"><span class="quiz-kicker">Alioth · Персональный план</span><h2>'+q.q+'</h2><div class="quiz-prog"><div class="quiz-prog-bar" style="width:'+prog+'%"></div></div><span class="quiz-num">Шаг '+(QUIZ_STEP+1)+' из '+QUIZ_QS.length+'</span></div><div class="quiz-body">'+optsHtml+'</div><div class="quiz-foot">'+(QUIZ_STEP>0?'<button class="btn btn-outline" data-action="quiz-back">← Назад</button>':'')+'<button class="btn btn-primary btn-wide" data-action="quiz-next">'+(isLast?'Крутить барабан →':'Далее →')+'</button></div></div></section>';
-}
-function quizNext(){
-  var q=QUIZ_QS[QUIZ_STEP];
-  if(q.opts.length){
-    var sel=document.querySelector('.quiz-opt.selected');
-    if(!sel){toast("Выберите вариант");return;}
-    QUIZ_ANS[QUIZ_STEP]=sel.textContent.trim();
-  }else if(QUIZ_STEP===0){
-    var nm=document.getElementById("quizName");
-    if(!nm||(nm.value||"").trim().length<2){toast("Введите имя, как к вам обращаться");return;}
-    QUIZ_ANS[QUIZ_STEP]=nm.value.trim();
-  }else{
-    var e=document.getElementById("quizEmail");
-    if(!e||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e.value||"")){toast("Введите корректный email");return;}
-    QUIZ_ANS[QUIZ_STEP]=e.value.trim();
-  }
-  QUIZ_STEP++;
-  try{localStorage.setItem('fp.quizState',JSON.stringify({step:QUIZ_STEP,ans:QUIZ_ANS}));}catch(e){}
-  quiz();
-}
-function quizAns(i){
-  document.querySelectorAll('.quiz-opt').forEach(function(x){x.classList.remove('selected');});
-  var b=document.querySelector('.quiz-opt[data-index="'+i+'"]');
-  if(b)b.classList.add('selected');
-}
-function saveProfile(){
-  try{
-    S.profile=S.profile||{};
-    S.profile.name=QUIZ_ANS[0]||"Участник";
-    S.profile.email=QUIZ_ANS[1]||"";
-    S.profile.level=QUIZ_ANS[2]||"";
-    S.profile.target=QUIZ_ANS[3]||"7.0";
-    S.profile.goal=QUIZ_ANS[7]||"";
-    save();
-    localStorage.setItem('fp.quizDone','1');
-  }catch(e){}
+  var wrong=state.total-state.score;
+  app.innerHTML=funnelTop()+'<section class="quiz-page mini-page"><div class="quiz-card mini-result"><div class="mini-score"><b>'+state.score+' / '+state.total+'</b></div>'
+    +'<h1>'+(wrong?L("We found your first "+wrong+" to fix","Нашли первое, что исправить: "+plural(wrong,"","","ошибка","ошибки","ошибок",""),"Tuzatish uchun birinchi "+wrong+" ta xato topildi"):L("No mistakes here. Time for a real test","Ошибок нет. Пора к настоящему тесту","Xato yo‘q. Endi haqiqiy testga o‘ting"))+'</h1>'
+    +'<p class="mini-sub">'+(wrong?L("They are already in your daily session, together with grammar and vocabulary.","Они уже в вашем ежедневном занятии вместе с грамматикой и словами.","Ular grammatika va so‘zlar bilan birga kundalik mashg‘ulotingizda."):L("Five questions are too few for a band. A full mock gives you one and shows where marks are lost.","Пяти вопросов мало для балла. Полный тест даст оценку и покажет, где теряются баллы.","Ball uchun besh savol kam. To‘liq test baho beradi va ball qayerda yo‘qolayotganini ko‘rsatadi."))+'</p>'
+    +'<div class="mini-next"><button class="btn btn-primary full-width" data-action="'+(wrong?'today-start':'start-test')+'" data-id="listen-course-01">'+(wrong?L("Start my first session","Начать первое занятие","Birinchi mashg‘ulotni boshlash"):L("Take a full Listening mock","Пройти полный Listening","To‘liq Listening testi"))+' →</button>'
+    +'<button class="btn btn-outline full-width" data-page="home">'+L("Open the app","Открыть приложение","Ilovani ochish")+'</button></div>'
+    +'<div class="mini-review">'+review+'</div></div></section>';
 }
 function planLoading(){
   try{localStorage.setItem('fp.funnel','v2');localStorage.removeItem('fp.stage');localStorage.removeItem('fp.quizState');}catch(e){}
@@ -907,7 +1088,8 @@ function pricing(){document.body.classList.add("in-funnel");
   var feat=function(txt,off){return '<div'+(off?' class="pc-off"':'')+'><span>'+(off?'—':'✓')+'</span><p>'+esc(txt)+'</p></div>';};
   var freeList=[
     L("2-minute diagnostic (5 questions)","Диагностика за 2 минуты (5 вопросов)","2 daqiqalik diagnostika (5 savol)"),
-    L("All full mocks on this device (440 questions)","Все полные мок-тесты на этом устройстве (440 вопросов)","Ushbu qurilmada barcha to‘liq mocklar (440 savol)"),
+    L("All full mocks on this device (480 questions)","Все полные мок-тесты на этом устройстве (480 вопросов)","Ushbu qurilmada barcha to‘liq mocklar (480 savol)"),
+    L("Essay X-Ray and the daily session","Рентген эссе и ежедневное занятие","Insho X-Ray va kundalik mashg‘ulot"),
     L("Writing studio: 40 prompts, timer and saved editor","Writing studio: 40 заданий, таймер и сохраняемый редактор","Writing studio: 40 topshiriq, taymer va saqlanadigan tahrirlagich"),
     L("Speaking room: Part 1 topics, 12 cue cards, recorder","Speaking room: темы Part 1, 12 cue cards, запись ответов","Speaking room: Part 1 mavzulari, 12 cue card, yozuv"),
     L("Vocabulary SRS, Mistake Notebook and Study plan","Словарь SRS, тетрадь ошибок и Study Plan","Vocabulary SRS, Xatolar daftari va Study Plan")
@@ -925,11 +1107,11 @@ function pricing(){document.body.classList.add("in-funnel");
   var feats=function(list){return list.map(function(t){return feat(t,false);}).join("");};
   var offs=function(list){return list.map(function(t){return feat(t,true);}).join("");};
   app.innerHTML='<section class="pricing-page">'
-    +'<div class="pricing-intro"><span class="eyebrow">'+esc(L("Alioth · Pricing","Alioth · Тарифы","Alioth · Tariflar"))+'</span><h1>'+esc(L("Simple, honest pricing","Честные тарифы без звёздочек","Yulduzchasiz halol narxlar"))+'</h1><p>'+esc(L("Full price for the whole period, exactly what is included, and how cancellation works — below. No countdowns and no invented discounts.","Полная стоимость за весь период, точный состав функций и условия отмены — ниже. Без таймеров и выдуманных скидок.","Butun davr uchun to‘liq narx, aniq funksiyalar tarkibi va bekor qilish shartlari — quyida. Taymerlarsiz va to‘qib chiqarilgan chegirmalarsiz."))+'</p></div>'
+    +'<div class="pricing-intro"><span class="eyebrow">'+esc(L("Alioth · Pricing","Alioth · Тарифы","Alioth · Tariflar"))+'</span><h1>'+esc(L("Simple, honest pricing","Простые и честные тарифы","Sodda va halol narxlar"))+'</h1><p>'+esc(L("Full price for the whole period, exactly what is included, and how cancellation works — below. No countdowns and no invented discounts.","Полная стоимость за весь период, точный состав функций и условия отмены — ниже. Без таймеров и выдуманных скидок.","Butun davr uchun to‘liq narx, aniq funksiyalar tarkibi va bekor qilish shartlari — quyida. Taymerlarsiz va to‘qib chiqarilgan chegirmalarsiz."))+'</p></div>'
     +'<div class="pricing-cards">'
     +'<div class="pricing-card"><div class="pc-head"><h3>Free</h3><p class="pc-sub">'+esc(L("Forever · no card required","Бессрочно · карта не нужна","Muddatsiz · karta kerak emas"))+'</p></div><div class="pc-price"><b>0 '+esc(sum)+'</b><small>'+esc(L("full price · forever","полная цена · навсегда","to‘liq narx · abadiy"))+'</small></div><div class="pc-features">'+feats(freeList)+offs(offList)+'</div><button class="btn btn-outline btn-wide" data-page="mocks">'+esc(L("Start free","Начать бесплатно","Bepul boshlash"))+'</button></div>'
-    +'<div class="pricing-card"><div class="pc-head"><h3>Pro · 1 '+esc(L("month","месяц","oy"))+'</h3><p class="pc-sub">'+esc(L("A full month of Pro, renews until cancelled","Полный месяц Pro, продлевается до отмены","Bir oy to‘liq Pro, bekor qilinguncha yangilanadi"))+'</p></div><div class="pc-price"><b>'+fmt(PRO_MONTH)+' '+esc(sum)+'</b><small>'+esc(L("full price for 1 month","полная цена за 1 месяц","1 oy uchun to‘liq narx"))+'</small></div><div class="pc-features">'+feats(proList)+'</div><button class="btn btn-outline btn-wide" data-action="pricing-buy">'+esc(L("Get Pro","Оформить Pro","Pro olish"))+' · '+fmt(PRO_MONTH)+' '+esc(sum)+'</button></div>'
-    +'<div class="pricing-card pc-featured"><div class="pc-head"><h3>Pro · 12 '+esc(L("months","месяцев","oy"))+'</h3><p class="pc-sub">'+esc(L("A full year of Pro at a lower monthly price","Полный год Pro по меньшей цене в месяц","Yillik to‘liq Pro — oyiga arzonroq"))+'</p></div><div class="pc-price"><b>'+fmt(PRO_YEAR)+' '+esc(sum)+'</b><small>'+fmt(perMonth)+' '+esc(sum)+' '+esc(L("/ month · full price for 12 months","/ месяц · полная цена за 12 месяцев","/ oy · 12 oy uchun to‘liq narx"))+'</small><span class="pc-discount">-'+savePct+'%</span></div><p class="pc-save">'+esc(L("You save","Выгода"))+' '+fmt(PRO_MONTH*12-PRO_YEAR)+' '+esc(sum)+' '+esc(L("vs 12 monthly payments","по сравнению с 12 помесячными платежами","12 oylik to‘lovga nisbatan"))+'</p><div class="pc-features">'+feats(proList)+'</div><button class="btn btn-primary btn-wide" data-action="pricing-buy">'+esc(L("Get Pro for a year","Оформить Pro на год","Pro’ni bir yilga olish"))+' · '+fmt(PRO_YEAR)+' '+esc(sum)+'</button></div>'
+    +'<div class="pricing-card"><div class="pc-head"><h3>Pro · 1 '+esc(L("month","месяц","oy"))+'</h3><p class="pc-sub">'+esc(L("A full month of Pro, renews until cancelled","Полный месяц Pro, продлевается до отмены","Bir oy to‘liq Pro, bekor qilinguncha yangilanadi"))+'</p></div><div class="pc-price"><b>'+fmt(PRO_MONTH)+' '+esc(sum)+'</b><small>'+esc(L("full price for 1 month","полная цена за 1 месяц","1 oy uchun to‘liq narx"))+'</small></div><div class="pc-features">'+feats(proList)+'</div><button class="btn btn-outline btn-wide" disabled>'+esc(L("Pro is not on sale yet","Pro ещё не продаётся","Pro hali sotuvda emas"))+'</button></div>'
+    +'<div class="pricing-card pc-featured"><div class="pc-head"><h3>Pro · 12 '+esc(L("months","месяцев","oy"))+'</h3><p class="pc-sub">'+esc(L("A full year of Pro at a lower monthly price","Полный год Pro по меньшей цене в месяц","Yillik to‘liq Pro — oyiga arzonroq"))+'</p></div><div class="pc-price"><b>'+fmt(PRO_YEAR)+' '+esc(sum)+'</b><small>'+fmt(perMonth)+' '+esc(sum)+' '+esc(L("/ month · full price for 12 months","/ месяц · полная цена за 12 месяцев","/ oy · 12 oy uchun to‘liq narx"))+'</small><span class="pc-discount">-'+savePct+'%</span></div><p class="pc-save">'+esc(L("You save","Выгода","Tejaysiz:"))+' '+fmt(PRO_MONTH*12-PRO_YEAR)+' '+esc(sum)+' '+esc(L("vs 12 monthly payments","по сравнению с 12 помесячными платежами","12 oylik to‘lovga nisbatan"))+'</p><div class="pc-features">'+feats(proList)+'</div><button class="btn btn-primary btn-wide" disabled>'+esc(L("Pro is not on sale yet","Pro ещё не продаётся","Pro hali sotuvda emas"))+'</button></div>'
     +'</div>'
     +'<section class="pricing-terms"><h2>'+esc(L("Terms, in plain words","Условия — простыми словами","Shartlar — sodda so‘zlar bilan"))+'</h2><ul>'
     +'<li>'+esc(L("Prices above are full amounts for the whole period — nothing extra is added at checkout.","Цены выше — полные суммы за весь период, доплат при оформлении нет.","Yuqoridagi narxlar butun davr uchun to‘liq summa — to‘lovda qo‘shimcha summa yo‘q."))+'</li>'
@@ -941,23 +1123,28 @@ function pricing(){document.body.classList.add("in-funnel");
     +'<button class="link-button pricing-back" data-page="home">← '+esc(L("Back to home","На главную","Bosh sahifaga"))+'</button>'
     +'</section>';
 }
-function updateWritePace(){var el=document.getElementById("writePace");if(!el)return;var d=S.drafts[wp&&wp.id]||{text:""},n=wc(d.text),mins=Math.max(1,Math.round((Date.now()-(writeStart||Date.now()))/60000));el.textContent=n+" words · ~"+Math.round(n/mins)+" w/min";}
+function updateWritePace(){var el=document.getElementById("writePace");if(!el)return;var d=S.drafts[wp&&wp.id]||{text:""},n=wc(d.text),mins=Math.max(1,Math.round((Date.now()-(writeStart||Date.now()))/60000));el.textContent=L(n+" words, about "+Math.round(n/mins)+" a minute","Слов: "+n+", около "+Math.round(n/mins)+" в минуту",n+" so‘z, daqiqasiga "+Math.round(n/mins)+" ga yaqin");}
 var writeStart=0;
-function editor(){writeStart=Date.now();var p=wp,d=S.drafts[p.id]||{text:""},text=d.text||"";app.innerHTML='<div class="studio-top"><button class="back-link" data-action="write-back">← Prompt library</button></div><div class="writing-workspace"><section class="writing-brief"><span class="eyebrow">'+p.kind.toUpperCase()+' · '+p.type.toUpperCase()+'</span><h1>'+esc(p.title)+'</h1><div class="task-prompt">'+esc(p.prompt)+'</div>'+(p.visual?chartSVG(p.visual):"")+'<div class="minimum-note">At least '+p.minimum+' words · '+p.minutes+' minutes</div>'+'<details class="band-checklist"><summary>'+L("Band 5–9 descriptor checklist","Чек-лист критериев Band 5–9")+'</summary>'
-  +'<div><b>5.0</b> '+L("Answers the task in a basic way; limited cohesion, simple vocabulary, frequent errors.","Базовое выполнение; простые связки, ограниченная лексика, частые ошибки.")+'</div>'
-  +'<div><b>6.0</b> '+L("Clear position, organised paragraphs, sufficient vocabulary, understandable despite errors.","Ясная позиция, логичные абзацы, достаточная лексика, ошибки не мешают пониманию.")+'</div>'
-  +'<div><b>7.0</b> '+L("Clear progression, ideas extended with examples, less common lexis with control, mostly error-free sentences.","Чёткое развитие идей с примерами, точная лексика, в основном безошибочные предложения.")+'</div>'
-  +'<div><b>8.0+</b> '+L("Fully developed argument, wide precise vocabulary, smooth cohesion, flexibility and accuracy.","Полностью раскрытый аргумент, широкая точная лексика, естественная связность.")+'</div></details>'
-  +'<div class="rubric-mini"><div>01 · '+(p.task==="task1"?"Task Achievement":"Task Response")+'</div><div>02 · Coherence & Cohesion</div><div>03 · Lexical Resource</div><div>04 · Grammar Range & Accuracy</div></div></section><section class="editor-panel"><div class="editor-top"><span class="eyebrow">'+t('writing.yourResponse')+'</span><button class="focus-btn" data-action="focus-mode">⛶</button><span class="write-pace" id="writePace">0 words</span><button data-action="timer">Start '+p.minutes+' min timer</button><b id="writeClock"></b></div><textarea id="essay" class="essay-editor" placeholder="Start writing… Your draft saves in this browser.">'+esc(text)+'</textarea><div class="editor-bottom"><div class="word-count"><b id="wordCount">'+wc(text)+'</b> words</div><div class="editor-actions"><button data-action="clear-draft" class="btn btn-outline">Clear</button><button data-action="eval-write" class="btn btn-primary">'+t('speaking.requestFeedback2')+'</button></div></div></section></div>';}
-function writeScore(){var d=S.drafts[wp.id],text=d&&d.text||"";if(wc(text)<70){toast(t('writing.minWords70'));return;}if(!csrf){if(personalKey()){aiWritingOnline(text);return;}showWritingReport(localWritingAssessment(wp,text),"Built-in checker");return;}if(!confirm("Send your response for an unofficial AI assessment?"))return;var b=document.querySelector('[data-action="eval-write"]');b.disabled=true;b.textContent="Assessing…";fetch("/api/evaluate/writing",{method:"POST",credentials:"same-origin",headers:{"Content-Type":"application/json","X-CSRF-Token":csrf},body:JSON.stringify({type:wp.task,prompt:wp.prompt,response:text})}).then(function(r){return r.json().then(function(x){if(!r.ok)throw Error(x.error);return x.assessment;});}).then(function(a){var x={id:"w"+Date.now(),skill:"Writing",title:wp.title,date:new Date().toISOString(),estimatedBand:Number(a.estimated_band||a.band||a.overallBand),assessment:a,official:false};if(!Number.isFinite(x.estimatedBand))throw Error("No band returned.");S.attempts.unshift(x);save();var cs=(a.criteria||[]).map(function(c){return '<div class="criterion-row"><span>'+esc(c.name)+'</span><b>'+Number(c.band).toFixed(1)+'</b><small>'+esc(c.evidence||"")+'</small></div>';}).join("");app.innerHTML='<section class="assessment-hero"><div><span class="eyebrow">AI FEEDBACK · UNOFFICIAL ESTIMATE</span><h1>'+esc(x.title)+'</h1></div><div class="assessment-band"><span>ESTIMATED TASK BAND</span><b>'+x.estimatedBand.toFixed(1)+'</b></div></section><div class="surface assessment-section"><span class="eyebrow">IELTS CRITERIA</span><div class="criteria-list">'+cs+'</div><p>'+esc(a.summary||"")+'</p><h3>Strengths</h3><p>'+esc((a.strengths||[]).join(" · "))+'</p><h3>Next steps</h3><p>'+esc((a.next_steps||[]).join(" · "))+'</p></div><button class="btn btn-primary" data-page="results">My results →</button>';}).catch(function(e){toast(e.message||"Assessment failed.");b.disabled=false;b.textContent="Request AI feedback →";});}
+function writeScore(){
+  xr={res:null,sel:-1,prev:null,ctx:{id:wp.id,task:wp.task,title:wp.title,prompt:wp.prompt,minimum:wp.minimum,type:wp.type+" "+wp.kind},view:"edit"};
+  clearInterval(writeInt);writeInt=null;runXray();
+}
+function aiWriting(){
+  var text=xr.text||"";if(!wp)return;
+  if(wc(text)<70){toast(t('writing.minWords70'));return;}
+  if(!(csrf&&ai)){aiWritingOnline(text);return;}
+  if(!confirm(L("Send your essay for an unofficial AI assessment?","Отправить эссе на неофициальную оценку ИИ?","Inshoni norasmiy AI bahosiga yuborasizmi?")))return;
+  toast(L("Assessing…","Проверяем…","Tekshirilmoqda…"));
+  serverFetch("/api/evaluate/writing",{method:"POST",headers:{"Content-Type":"application/json","X-CSRF-Token":csrf},body:JSON.stringify({type:wp.task,prompt:wp.prompt,response:text})}).then(function(r){return r.json().then(function(x){if(!r.ok)throw Error(x.error);return x.assessment;});}).then(function(a){showWritingReport(a,"AI estimate");}).catch(function(e){toast(e.message||"Assessment failed.");});
+}
 function writing(){
-  if(wp){var p=wp,d=S.drafts[p.id]||{text:""};app.innerHTML='<button class="back-link" data-action="write-back">'+t('writing.backToPromptsShort')+'</button><div class="writing-workspace"><section class="writing-brief"><span class="eyebrow">'+p.kind+' · '+p.type+'</span><h1>'+esc(p.title)+'</h1><p>'+esc(p.prompt)+'</p>'+(p.visual?chartSVG(p.visual):"")+'<p>At least '+p.minimum+' words · '+p.minutes+' minutes</p><details class="band-checklist"><summary>'+L("Band 5–9 descriptor checklist","Чек-лист критериев Band 5–9")+'</summary><div><b>5.0</b> '+L("Basic task answer; limited cohesion, simple vocabulary, frequent errors.","Базовый ответ; простые связки, ограниченная лексика, частые ошибки.")+'</div><div><b>6.0</b> '+L("Clear position, organised paragraphs, sufficient lexis, errors do not impede meaning.","Ясная позиция, логичные абзацы, достаточная лексика, ошибки не мешают смыслу.")+'</div><div><b>7.0</b> '+L("Extended ideas with examples, precise lexis, mostly error-free sentences.","Развитые идеи с примерами, точная лексика, в основном безошибочные предложения.")+'</div><div><b>8.0+</b> '+L("Fully developed argument, wide accurate vocabulary, smooth cohesion.","Полностью раскрытый аргумент, широкая точная лексика, естественная связность.")+'</div></details><details class="band-checklist"><summary>'+t('misc.sampleCompare')+'</summary><p>'+esc(t('misc.sampleCompareNote'))+'</p><div><b>6.0</b> '+esc(t('misc.sample6'))+'</div><div><b>7.0</b> '+esc(t('misc.sample7'))+'</div></details><div class="rubric-mini">'+t('writing.coherence')+' · '+t('writing.lexical')+' · '+t('writing.grammar')+'</div></section><section class="editor-panel"><div class="editor-top"><span>'+t('writing.yourResponse')+'</span><button class="focus-btn" data-action="focus-mode">⛶</button><span class="write-pace" id="writePace">'+wc(d.text)+' words</span><button data-action="timer">'+t('writing.timer',{min:p.minutes})+'</button><b id="writeClock"></b></div><textarea id="essay" class="essay-editor" placeholder="'+L("Start writing…","Начните писать…","Yozishni boshlang…")+'" >'+esc(d.text||"")+'</textarea><div class="editor-bottom"><span><b id="wordCount">'+wc(d.text)+'</b> words · target '+p.minimum+'</span><button class="btn btn-outline" data-action="clear-draft">'+t('writing.clear')+'</button><button class="btn btn-primary" data-action="eval-write">'+t('writing.requestFeedback')+'</button></div></section></div>';return;}
+  if(wp){var p=wp,d=S.drafts[p.id]||{text:""};app.innerHTML='<button class="back-link" data-action="write-back">'+t('writing.backToPromptsShort')+'</button><div class="writing-workspace"><section class="writing-brief"><span class="eyebrow">'+p.kind+' · '+p.type+'</span><h1>'+esc(p.title)+'</h1><p>'+esc(p.prompt)+'</p>'+(p.visual?chartSVG(p.visual):"")+'<p>'+L("At least "+p.minimum+" words, "+p.minutes+" minutes","Минимум "+p.minimum+" слов, "+p.minutes+" минут","Kamida "+p.minimum+" so‘z, "+p.minutes+" daqiqa")+'</p><details class="band-checklist"><summary>'+L("Band 5–9 descriptor checklist","Чек-лист критериев Band 5–9","Band 5–9 mezonlari ro‘yxati")+'</summary><div><b>5.0</b> '+L("Basic task answer; limited cohesion, simple vocabulary, frequent errors.","Базовый ответ; простые связки, ограниченная лексика, частые ошибки.","Sodda javob; bog‘lanish kam, lug‘at oddiy, xatolar ko‘p.")+'</div><div><b>6.0</b> '+L("Clear position, organised paragraphs, sufficient lexis, errors do not impede meaning.","Ясная позиция, логичные абзацы, достаточная лексика, ошибки не мешают смыслу.","Aniq fikr, tartibli abzaslar, yetarli lug‘at, xatolar tushunishga xalal bermaydi.")+'</div><div><b>7.0</b> '+L("Extended ideas with examples, precise lexis, mostly error-free sentences.","Развитые идеи с примерами, точная лексика, в основном безошибочные предложения.","Misollar bilan ochilgan g‘oyalar, aniq lug‘at, gaplarning aksariyati xatosiz.")+'</div><div><b>8.0+</b> '+L("Fully developed argument, wide accurate vocabulary, smooth cohesion.","Полностью раскрытый аргумент, широкая точная лексика, естественная связность.","To‘liq ochilgan dalillar, boy va aniq lug‘at, ravon bog‘lanish.")+'</div></details><details class="band-checklist"><summary>'+t('misc.sampleCompare')+'</summary><p>'+esc(t('misc.sampleCompareNote'))+'</p><div><b>6.0</b> '+esc(t('misc.sample6'))+'</div><div><b>7.0</b> '+esc(t('misc.sample7'))+'</div></details><div class="rubric-mini">'+t('writing.coherence')+' · '+t('writing.lexical')+' · '+t('writing.grammar')+'</div></section><section class="editor-panel"><div class="editor-top"><span>'+t('writing.yourResponse')+'</span><button class="focus-btn" data-action="focus-mode">⛶</button><span class="write-pace" id="writePace">'+wc(d.text)+' words</span><button data-action="timer">'+t('writing.timer',{min:p.minutes})+'</button><b id="writeClock"></b></div><textarea id="essay" class="essay-editor" placeholder="'+L("Start writing…","Начните писать…","Yozishni boshlang…")+'" >'+esc(d.text||"")+'</textarea><div class="editor-bottom"><span><b id="wordCount">'+wc(d.text)+'</b> / '+p.minimum+' '+L("words","слов","so‘z")+'</span><button class="btn btn-outline" data-action="clear-draft">'+t('writing.clear')+'</button><button class="btn btn-primary" data-action="eval-write">'+L("X-Ray my essay","Просветить эссе","Inshoni tekshirish")+' →</button></div></section></div>';return;}
   var all=C.writingPrompts||[],items=all.filter(function(x){return x.task===wf;}),n1=all.filter(function(x){return x.task==="task1";}).length,n2=all.length-n1;
   if(wcat!=="All")items=items.filter(function(x){return (x.kind+x.type).toLowerCase().indexOf(wcat.toLowerCase())>=0;});
   if(wq)items=items.filter(function(x){return (x.title+x.prompt).toLowerCase().indexOf(wq.toLowerCase())>=0;});
   var cats=(wf==="task1"?["All","line graph","bar chart","pie chart","table","map","process"]:["All","Opinion","Discussion","Advantages","Problem","Two-part"]).map(function(x){return '<button class="filter-pill" data-action="wcat" data-value="'+x+'">'+x+'</button>';}).join("");
-  var cards=items.map(function(x){return '<article class="prompt-card"><span class="prompt-tag">'+x.kind.toUpperCase()+' · '+x.type+'</span><h3>'+esc(x.title)+'</h3>'+(x.visual?'<div class="prompt-visual">'+chartSVG(x.visual)+'</div>':"")+'<p>'+esc(x.prompt)+'</p><div class="prompt-card-foot"><span>'+x.minutes+' min · '+x.minimum+' words</span><button data-action="open-write" data-id="'+x.id+'">'+t('common.next')+' →</button></div></article>';}).join("");
-  app.innerHTML=heading(t('writing.kicker'),t('writing.title'),t('writing.subtitle'),'<span class="library-count"><b>'+all.length+'</b><small>'+t('writing.prompts')+'</small></span>')+'<section class="writing-banner"><div><span class="eyebrow">BUILD A BETTER RESPONSE</span><h2>Practise with purpose.<br><em>Improve one step at a time.</em></h2><p>Task 1 visuals, letters and Task 2 essays.</p></div><div class="banner-stat"><b>'+n1+'</b><span>TASK 1</span><b>'+n2+'</b><span>TASK 2</span></div></section><label class="search-field"><span>⌕</span><input id="writeSearch" placeholder="'+t('writing.searchPlaceholder')+'" value="'+esc(wq)+'"></label><div class="task-switch"><button data-action="wtask" data-value="task1">Task 1 · '+n1+' '+t('writing.prompts')+'</button><button data-action="wtask" data-value="task2">Task 2 · '+n2+' '+t('writing.prompts')+'</button></div><div class="filter-row">'+cats+'<span>'+items.length+' '+t('writing.promptsCount')+'</span></div><div class="prompt-grid">'+cards+'</div>';
+  var cards=items.map(function(x){return '<article class="prompt-card"><span class="prompt-tag">'+x.kind.toUpperCase()+' · '+x.type+'</span><h3>'+esc(x.title)+'</h3>'+(x.visual?'<div class="prompt-visual">'+chartSVG(x.visual)+'</div>':"")+'<p>'+esc(x.prompt)+'</p><div class="prompt-card-foot"><span>'+x.minutes+' '+L("min","мин","daq")+', '+x.minimum+'+ '+L("words","слов","so‘z")+'</span><button data-action="open-write" data-id="'+x.id+'">'+t('common.next')+' →</button></div></article>';}).join("");
+  app.innerHTML=heading(t('writing.kicker'),t('writing.title'),t('writing.subtitle'),'<span class="library-count"><b>'+all.length+'</b><small>'+t('writing.prompts')+'</small></span>')+'<label class="search-field"><span>⌕</span><input id="writeSearch" placeholder="'+t('writing.searchPlaceholder')+'" value="'+esc(wq)+'"></label><div class="task-switch"><button data-action="wtask" data-value="task1">Task 1 · '+n1+' '+t('writing.prompts')+'</button><button data-action="wtask" data-value="task2">Task 2 · '+n2+' '+t('writing.prompts')+'</button></div><div class="filter-row">'+cats+'<span>'+items.length+' '+t('writing.promptsCount')+'</span></div><div class="prompt-grid">'+cards+'</div>';
 }
 function speaking(){
   var cues=C.speakingCues||[],tops=C.speakingPart1||[],c=cues[ci]||cues[0],topic=tops[ci%tops.length];
@@ -968,11 +1155,11 @@ function speaking(){
   var p1='<div class="speaking-topic-select"><span class="eyebrow">PART 1 TOPIC</span><select id="topicSelect">'+topics+'</select></div><article class="part1-card"><div class="part1-title"><span class="part1-icon">01</span><div><span class="eyebrow">INTRODUCTION & INTERVIEW</span><h2>'+esc(topic[0])+'</h2></div></div><div class="part1-questions">'+topic.slice(1).map(function(q,i){return '<div class="part1-question"><span>0'+(i+1)+'</span><p>'+esc(q)+'</p></div>';}).join("")+'</div><div class="part1-tip">Answer in a few connected sentences. Add a reason or example.</div></article>';
   var cueHtml='<article class="cue-card"><div class="cue-card-top"><span class="eyebrow">PART 2 · LONG TURN</span><span class="difficulty-chip">'+esc(c.difficulty)+'</span></div><h2>'+esc(c.title)+'</h2><p>'+esc(c.intro)+'</p><div class="cue-points">'+c.points.map(function(x,i){return '<div><span>0'+(i+1)+'</span>'+esc(x)+'</div>';}).join("")+'</div><div class="cue-timing"><div><b>1 min</b><small>prepare</small></div><i>→</i><div><b>up to 2 min</b><small>speak</small></div><button class="btn btn-outline" data-action="prep">'+t('speaking.startPrep')+'</button></div></article><article class="part3-card"><span class="eyebrow">PART 3 · FOLLOW-UP DISCUSSION</span><h3>Develop the topic</h3>'+c.part3.map(function(x,i){return '<div class="part3-question"><span>0'+(i+1)+'</span><p>'+esc(x)+'</p></div>';}).join("")+'</article>';
   var p2only=cueHtml.slice(0,cueHtml.indexOf('<article class="part3-card">')),p3only=cueHtml.slice(cueHtml.indexOf('<article class="part3-card">'));
-  app.innerHTML=heading(t('speaking.kicker'),t('speaking.title'),t('speaking.subtitle'),'<span class="library-count"><b>'+cues.length+'</b><small>original cue cards</small></span>')+'<div class="speaking-modebar"><button class="'+(mode==="full"?"active":"")+'" data-action="mode" data-value="full">'+t('speaking.fullShort')+'</button><button class="'+(mode==="part1"?"active":"")+'" data-action="mode" data-value="part1">'+t('speaking.part1Short')+'</button><button class="'+(mode==="part2"||mode==="cue"?"active":"")+'" data-action="mode" data-value="part2">'+t('speaking.part2Short')+'</button><button class="'+(mode==="part3"?"active":"")+'" data-action="mode" data-value="part3">'+L("Part 3 only","Часть 3","3-qism")+'</button></div><div class="speaking-layout"><section class="speaking-main">'+(mode==="part1"?p1:mode==="part2"||mode==="cue"?p2only:mode==="part3"?p3only:mode==="full"?'<div class="full-practice-note"><b>Part '+(fullStep+1)+' / 3</b><p>'+(fullStep===0?"Part 1 · interview questions":fullStep===1?"Part 2 · preparation and long turn":"Part 3 · discussion follow-ups")+'</p></div>'+(fullStep===0?p1:fullStep===1?cueHtml.slice(0,cueHtml.indexOf('<article class="part3-card">')):cueHtml.slice(cueHtml.indexOf('<article class="part3-card">')))+'<div class="full-step-controls"><button data-action="full-prev" '+(fullStep===0?"disabled":"")+'>'+t('speaking.prevPart')+'</button><button data-action="full-next" '+(fullStep===2?"disabled":"")+'>'+t('speaking.nextPart')+'</button></div>':p2only)+'<div class="recording-panel surface"><div class="recording-copy"><span class="eyebrow">'+t('speaking.yourSpeaking')+'</span><h3>'+(blob?t('speaking.recordingReady'):t('speaking.record'))+'</h3><p>'+t('speaking.micStarts')+'</p></div><button class="focus-btn" data-action="focus-mode">⛶ '+L("Focus","Фокус","Fokus")+'</button><div class="record-controls"><span id="recClock">'+clock(recSec)+'</span><button class="record-button '+(rec?"is-recording":"")+'" data-action="'+(rec?"stop-rec":"start-rec")+'"><i></i><span>'+(rec?t('speaking.stop'):t('speaking.record'))+'</span></button></div>'+(blobUrl?'<audio class="playback-audio" controls src="'+blobUrl+'"></audio>':"")+(lastTranscript?'<div class="rec-transcript"><span class="eyebrow">'+t('speaking.transcript')+'</span><p>'+esc(lastTranscript)+'</p></div>':"")+(blob?'<div class="record-actions"><button class="btn btn-outline btn-sm" data-action="discard-rec">'+t('speaking.discard')+'</button><button class="btn btn-primary btn-sm" data-action="eval-speech">'+t('speaking.requestFeedback2')+'</button></div>':"")+'<div class="speaking-checklist"><b>'+L("Fluency & lexical checklist before you record","Чек-лист перед записью")+'</b>'
-  +'<span>✓ '+L("Answer with a reason and an example","Ответ + причина + пример")+'</span>'
-  +'<span>✓ '+L("Use linkers: however, because, for example","Используйте связки: however, because, for example")+'</span>'
-  +'<span>✓ '+L("Keep speaking 1–2 min without long pauses","Говорите 1–2 мин без долгих пауз")+'</span>'
-  +'<span>✓ '+L("Record in a quiet place, then listen back","Запишите в тихом месте и прослушайте")+'</span></div>'
+  app.innerHTML=heading(t('speaking.kicker'),t('speaking.title'),t('speaking.subtitle'),'<span class="library-count"><b>'+cues.length+'</b><small>original cue cards</small></span>')+'<div class="speaking-modebar"><button class="'+(mode==="full"?"active":"")+'" data-action="mode" data-value="full">'+t('speaking.fullShort')+'</button><button class="'+(mode==="part1"?"active":"")+'" data-action="mode" data-value="part1">'+t('speaking.part1Short')+'</button><button class="'+(mode==="part2"||mode==="cue"?"active":"")+'" data-action="mode" data-value="part2">'+t('speaking.part2Short')+'</button><button class="'+(mode==="part3"?"active":"")+'" data-action="mode" data-value="part3">'+L("Part 3 only","Часть 3","3-qism")+'</button></div><div class="speaking-layout"><section class="speaking-main">'+(mode==="part1"?p1:mode==="part2"||mode==="cue"?p2only:mode==="part3"?p3only:mode==="full"?'<div class="full-practice-note"><b>Part '+(fullStep+1)+' / 3</b><p>'+(fullStep===0?"Part 1 · interview questions":fullStep===1?"Part 2 · preparation and long turn":"Part 3 · discussion follow-ups")+'</p></div>'+(fullStep===0?p1:fullStep===1?cueHtml.slice(0,cueHtml.indexOf('<article class="part3-card">')):cueHtml.slice(cueHtml.indexOf('<article class="part3-card">')))+'<div class="full-step-controls"><button data-action="full-prev" '+(fullStep===0?"disabled":"")+'>'+t('speaking.prevPart')+'</button><button data-action="full-next" '+(fullStep===2?"disabled":"")+'>'+t('speaking.nextPart')+'</button></div>':p2only)+'<div class="recording-panel surface"><div class="recording-copy"><span class="eyebrow">'+t('speaking.yourSpeaking')+'</span><h3>'+(blob?t('speaking.recordingReady'):t('speaking.record'))+'</h3><p>'+t('speaking.micStarts')+'</p></div><button class="focus-btn" data-action="focus-mode">⛶ '+L("Focus","Фокус","Fokus")+'</button><div class="record-controls"><span id="recClock">'+clock(recSec)+'</span><button class="record-button '+(rec?"is-recording":"")+'" data-action="'+(rec?"stop-rec":"start-rec")+'"><i></i><span>'+(rec?t('speaking.stop'):t('speaking.record'))+'</span></button></div>'+(blobUrl?'<audio class="playback-audio" controls src="'+blobUrl+'"></audio>':"")+(lastTranscript?'<div class="rec-transcript"><span class="eyebrow">'+t('speaking.transcript')+'</span><p>'+esc(lastTranscript)+'</p></div>':"")+(blob?'<div class="record-actions"><button class="btn btn-outline btn-sm" data-action="discard-rec">'+t('speaking.discard')+'</button><button class="btn btn-primary btn-sm" data-action="eval-speech">'+L("Analyse my answer","Разобрать ответ","Javobni tahlil qilish")+'</button></div>':"")+'<div class="speaking-checklist"><b>'+L("Fluency & lexical checklist before you record","Чек-лист перед записью","Yozishdan oldin tekshiring")+'</b>'
+  +'<span>✓ '+L("Answer with a reason and an example","Ответ + причина + пример","Javob + sabab + misol")+'</span>'
+  +'<span>✓ '+L("Use linkers: however, because, for example","Используйте связки: however, because, for example","Bog‘lovchilarni ishlating: however, because, for example")+'</span>'
+  +'<span>✓ '+L("Keep speaking 1–2 min without long pauses","Говорите 1–2 мин без долгих пауз","1–2 daqiqa uzoq pauzasiz gapiring")+'</span>'
+  +'<span>✓ '+L("Record in a quiet place, then listen back","Запишите в тихом месте и прослушайте","Tinch joyda yozing va qayta tinglang")+'</span></div>'
   +''+'</div></section><aside class="speaking-side"><div class="cue-library-head"><span class="eyebrow">CUE CARD LIBRARY</span><b>'+cues.length+'</b></div><label class="search-field"><span>⌕</span><input id="cueSearch" placeholder="Search cue cards…" value="'+esc(cq)+'"></label><div class="filter-row">'+cats+'</div><div class="cue-library-list">'+cueList+'</div></aside></div>';
 }
 function startSpeechRecog(){try{var SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR)return;recog=new SR();recog.lang="en-GB";recog.continuous=true;recog.interimResults=false;recog.onresult=function(ev){for(var i=ev.resultIndex;i<ev.results.length;i++){if(ev.results[i].isFinal)lastTranscript+=" "+ev.results[i][0].transcript;}};recog.onerror=function(){};recog.start();}catch(e){recog=null;}}
@@ -995,23 +1182,24 @@ function record(){
 function stopRec(){clearInterval(recTick);stopSpeechRecog();if(rec&&rec.state==="recording"){try{rec.stop();}catch(e){rec=null;cleanupRecTracks();if(page==="speaking")speaking();}}else{rec=null;cleanupRecTracks();}}
 function discardRec(){clearInterval(recTick);stopSpeechRecog();if(rec){try{rec.onstop=null;if(rec.state==="recording")rec.stop();}catch(e){}rec=null;}cleanupRecTracks();blob=null;parts=[];recSec=0;lastTranscript="";if(blobUrl)URL.revokeObjectURL(blobUrl);blobUrl="";}
 function prep(){toast("One minute to prepare; then record your response.");var n=60;var t=setInterval(function(){n--;if(!document.querySelector('[data-action="prep"]')){clearInterval(t);return;}if(n===0){clearInterval(t);record();}else document.querySelector('[data-action="prep"]').textContent="Prepare · "+clock(n);},1000);}
-function localSpeakingAssessment(){
-  var dur=Math.max(recSec,1),tr=(lastTranscript||"").trim(),words=tr?tr.split(/\s+/).filter(Boolean).length:0;
-  var wpm=words?Math.round(words/(dur/60)):0;
-  var fillers=(tr.match(/\b(um|uh|erm|like|you know|actually)\b/gi)||[]).length;
-  var sentences=tr?tr.split(/[.!?]+/).filter(function(x){return x.trim();}).length:0;
-  var avgSent=sentences?words/sentences:0;
-  var toks=tr.toLowerCase().match(/[a-z']+/g)||[],uniq={};toks.forEach(function(w){uniq[w]=1;});var uniqRatio=toks.length?Object.keys(uniq).length/toks.length:0;
-  var flu=dur<20?5.0:dur<40?6.0:words>=80?7.0:6.5;if(fillers>6)flu=Math.max(5.0,flu-0.5);
-  var lex=words?uniqRatio>=0.5?7.0:uniqRatio>=0.4?6.5:6.0:5.5;
-  var gra=words?(avgSent>=8&&avgSent<=24?6.5:avgSent>24?6.0:5.5):5.5;
-  var overall=Math.round(((flu+lex+gra+flu)/4)*2)/2;overall=Math.max(4,Math.min(8.5,overall));
-  var strengths=[],next=[];
-  if(dur>=45)strengths.push("You sustained your answer for "+clock(dur)+".");else next.push("Speak for at least 45–60 seconds and develop a reason or example.");
-  if(words)strengths.push("You spoke about "+words+" words ("+wpm+" words per minute).");else next.push("No transcript was captured. In Chrome, speech recognition can transcribe you automatically.");
-  if(fillers>6)next.push("Reduce filler words (um / like / you know) — about "+fillers+" were detected.");else if(words)strengths.push("Your speech sounded fairly fluent, with few fillers.");
-  if(lex>=6.5)strengths.push("Good vocabulary variety.");else if(words)next.push("Use a wider range of topic words and less common expressions.");
-  return {estimated_band:overall,criteria:[{name:"Fluency & Coherence",band:flu,evidence:clock(dur)+" · "+words+" words · "+fillers+" fillers"},{name:"Lexical Resource",band:lex,evidence:words?"vocabulary variety "+Math.round(uniqRatio*100)+"%":"no transcript"},{name:"Grammar Range & Accuracy",band:gra,evidence:sentences?sentences+" sentences · average "+Math.round(avgSent)+" words":"no transcript"},{name:"Pronunciation",band:flu,evidence:"timing proxy — full AI pronunciation needs server scoring"}],summary:"Built-in speaking checker based on your recording length, pace and transcript (when available). It is not an official band.",strengths:strengths,next_steps:next,transcript:tr};
+function speechLocal(){
+  var tr=(lastTranscript||"").trim(),n=wc(tr),dur=Math.max(recSec,1),wpm=Math.round(n/(dur/60)),fill=(tr.match(/\b(um+|uh+|erm*|you know|i mean|kind of|sort of)\b/gi)||[]).length;
+  var r=n>=15?X.analyse(tr,{speech:true}):null,errs=r&&r.ok?r.errors:[];
+  errs.forEach(function(e){if(X.drills[e.id])S.xrayErr[e.id]=(S.xrayErr[e.id]||0)+1;});
+  S.attempts.unshift({id:"s"+Date.now(),skill:"Speaking",title:(C.speakingCues[ci]||{}).title||"Speaking practice",date:new Date().toISOString(),speech:{sec:dur,wpm:n?wpm:null,errors:errs.length},official:false,source:"local"});save();
+  var long=mode!=="part1"&&mode!=="part3";
+  var tip=long&&dur<90?L("Part 2 needs up to 2 minutes. Add one example and one feeling to each point.","В Part 2 говорят до 2 минут. Добавьте к каждому пункту пример и своё отношение.","Part 2 da 2 daqiqagacha gapiriladi. Har bir bandga misol va munosabatingizni qo‘shing.")
+    :n&&wpm<90?L("Your pace is slow. Record the same answer again without stopping.","Темп медленный. Запишите тот же ответ ещё раз, не останавливаясь.","Tezlik past. Shu javobni to‘xtamasdan yana yozing.")
+    :fill>4?L("Replace fillers with a short pause.","Вместо слов-паразитов делайте короткую паузу.","Ortiqcha so‘zlar o‘rniga qisqa pauza qiling.")
+    :L("Now answer the same question again and aim for one more example.","Ответьте на тот же вопрос ещё раз и добавьте один пример.","Shu savolga yana javob bering va bitta misol qo‘shing.");
+  xr.ctx=null;
+  app.innerHTML='<button class="back-link" data-action="speech-back">← '+L("Back to Speaking","Назад к Speaking","Speakingga qaytish")+'</button><section class="surface sp-rep"><h1>'+L("What we can measure","Что можно измерить","Nimani o‘lchash mumkin")+'</h1>'
+    +'<div class="tx-facts"><div><b>'+clock(dur)+'</b><small>'+L("speaking time","время речи","nutq vaqti")+'</small></div><div><b>'+(n?wpm:"—")+'</b><small>'+L("words per minute","слов в минуту","daqiqasiga so‘z")+'</small></div><div><b>'+(n?fill:"—")+'</b><small>'+L("fillers","слов-паразитов","ortiqcha so‘z")+'</small></div><div><b>'+(r&&r.ok?errs.length:"—")+'</b><small>'+L("grammar errors","ошибок","xato")+'</small></div></div>'
+    +'<p class="tx-tip">'+tip+'</p>'+(blobUrl?'<audio class="playback-audio" controls src="'+blobUrl+'"></audio>':"")
+    +(n?'<h2>'+L("Transcript","Расшифровка","Matn")+'</h2><div class="xr-text">'+markText(tr,errs,-1)+'</div>'+errs.map(function(e){return '<p class="sp-err"><s>'+esc(e.bad)+'</s> → <b>'+esc(e.fix)+'</b><br><small>'+esc(L(e.msg.en,e.msg.ru,e.msg.uz))+'</small></p>';}).join(""):'<p class="fine-print">'+L("This browser gave no transcript, so we only have your recording. Chrome can usually transcribe.","Браузер не дал расшифровку, поэтому есть только запись. Обычно это умеет Chrome.","Brauzer matn bermadi, faqat yozuv bor. Odatda Chrome buni qila oladi.")+'</p>')
+    +'<p class="fine-print">'+L("No band here on purpose: pronunciation and fluency cannot be scored honestly from a transcript.","Балла здесь нет намеренно: произношение и беглость нельзя честно оценить по расшифровке.","Bu yerda ataylab ball yo‘q: talaffuz va ravonlikni matn bo‘yicha halol baholab bo‘lmaydi.")+'</p>'
+    +(aiOn()?'<button class="btn btn-outline" data-action="eval-speech-ai">'+L("Ask AI for a band estimate","Запросить оценку ИИ","AI bahosini so‘rash")+'</button>':"")+'</section>';
+  window.scrollTo(0,0);
 }
 function showSpeakingReport(a,source){
   var bands=(a.criteria||[]).map(function(x){return Number(x.band);}).filter(Number.isFinite);
@@ -1024,19 +1212,19 @@ function showSpeakingReport(a,source){
 function aiSpeakingOnline(){
   if(!confirm("Send your transcript to OpenAI for speaking feedback?"))return;
   toast("Assessing\u2026");
-  fetch("https://api.openai.com/v1/chat/completions",{method:"POST",headers:{"Content-Type":"application/json","Authorization":"Bearer "+personalKey()},body:JSON.stringify({model:"gpt-4o-mini",response_format:{type:"json_object"},messages:[{role:"system",content:"You are an IELTS speaking examiner. Return JSON only: estimated_band, criteria [{name,band,evidence}] for Fluency, Lexical Resource, Grammar, Pronunciation, summary, strengths [], next_steps [], transcript. Unofficial estimate."},{role:"user",content:"Cue: "+((C.speakingCues[ci]||{}).title||"practice")+"\nDuration seconds: "+recSec+"\nTranscript:\n"+lastTranscript}]})}).then(function(r){return r.json().then(function(x){if(!r.ok)throw Error((x.error&&x.error.message)||"AI request failed");return JSON.parse(x.choices[0].message.content);});}).then(function(a){a.transcript=a.transcript||lastTranscript;showSpeakingReport(a,"AI estimate");}).catch(function(e){toast(e.message||"AI failed — use the built-in checker.");});
+  fetch("https://api.openai.com/v1/chat/completions",{method:"POST",headers:{"Content-Type":"application/json","Authorization":"Bearer "+personalKey()},body:JSON.stringify({model:"gpt-4o-mini",response_format:{type:"json_object"},messages:[{role:"system",content:"You are an IELTS speaking examiner. Return JSON only: estimated_band, criteria [{name,band,evidence}] for Fluency, Lexical Resource, Grammar, Pronunciation, summary, strengths [], next_steps [], transcript. Unofficial estimate."},{role:"user",content:"Cue: "+((C.speakingCues[ci]||{}).title||"practice")+"\nDuration seconds: "+recSec+"\nTranscript:\n"+lastTranscript}]})}).then(function(r){return r.json().then(function(x){if(!r.ok)throw Error((x.error&&x.error.message)||"AI request failed");return JSON.parse(x.choices[0].message.content);});}).then(function(a){a.transcript=a.transcript||lastTranscript;showSpeakingReport(a,"AI estimate");}).catch(function(e){toast(e.message||"AI failed. The X-Ray report still works.");});
 }
 function speechScore(){
   if(!blob)return;
-  var words=wc(lastTranscript);
-  if(recSec<12||(!csrf&&words<12)){
-    toast(L("Speak for at least 12 seconds and say 12+ words before requesting feedback — otherwise no honest band can be given.","Говорите минимум 12 секунд и 12+ слов перед запросом обратной связи — иначе честный балл невозможен."));
-    return;
-  }
-  if(!csrf){if(personalKey()&&lastTranscript){aiSpeakingOnline();return;}showSpeakingReport(localSpeakingAssessment(),"Built-in checker");return;}
-  if(!confirm("Send this audio for an unofficial IELTS speaking assessment?"))return;
+  if(recSec<12){toast(L("Speak for at least 12 seconds first.","Сначала поговорите хотя бы 12 секунд.","Avval kamida 12 soniya gapiring."));return;}
+  speechLocal();
+}
+function aiSpeech(){
+  if(!blob)return;
+  if(!(csrf&&ai)){aiSpeakingOnline();return;}
+  if(!confirm(L("Send this audio for an unofficial AI assessment?","Отправить запись на неофициальную оценку ИИ?","Yozuvni norasmiy AI bahosiga yuborasizmi?")))return;
   toast("Preparing the audio assessment…");
-  blob.arrayBuffer().then(function(b){var ctx=new (window.AudioContext||window.webkitAudioContext)();return ctx.decodeAudioData(b).then(function(src){var rate=16000,len=Math.ceil(src.duration*rate),f=new Float32Array(len);for(var ch=0;ch<src.numberOfChannels;ch++){var a=src.getChannelData(ch);for(var i=0;i<len;i++){var p=i*src.sampleRate/rate,l=Math.floor(p),h=Math.min(l+1,a.length-1);f[i]+=(a[l]+(a[h]-a[l])*(p-l))/src.numberOfChannels;}}var out=new ArrayBuffer(44+len*2),v=new DataView(out),put=function(o,s){for(var j=0;j<s.length;j++)v.setUint8(o+j,s.charCodeAt(j));};put(0,"RIFF");v.setUint32(4,36+len*2,true);put(8,"WAVE");put(12,"fmt ");v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,rate,true);v.setUint32(28,rate*2,true);v.setUint16(32,2,true);v.setUint16(34,16,true);put(36,"data");v.setUint32(40,len*2,true);for(var k=0;k<len;k++)v.setInt16(44+k*2,Math.max(-32768,Math.min(32767,f[k]*32767)),true);ctx.close();var bytes=new Uint8Array(out),binary="";for(var z=0;z<bytes.length;z++)binary+=String.fromCharCode(bytes[z]);return btoa(binary);});}).then(function(audio){return fetch("/api/evaluate/speaking",{method:"POST",credentials:"same-origin",headers:{"Content-Type":"application/json","X-CSRF-Token":csrf},body:JSON.stringify({audio:audio,cue:(C.speakingCues[ci]||{}).title||"Part 1 practice"})});}).then(function(r){return r.json().then(function(x){if(!r.ok)throw Error(x.error);return x.assessment;});}).then(function(a){var bands=(a.criteria||[]).map(function(x){return Number(x.band);}).filter(Number.isFinite),score=bands.length?Math.round(bands.reduce(function(x,y){return x+y;},0)/bands.length*2)/2:Number(a.estimated_band||a.band);if(!Number.isFinite(score))throw Error("No estimated band returned.");S.attempts.unshift({id:"s"+Date.now(),skill:"Speaking",title:(C.speakingCues[ci]||{}).title,date:new Date().toISOString(),estimatedBand:score,assessment:a,official:false});save();speakingReport(a,score);}).catch(function(e){toast(e.message||"Assessment failed.");});
+  blob.arrayBuffer().then(function(b){var ctx=new (window.AudioContext||window.webkitAudioContext)();return ctx.decodeAudioData(b).then(function(src){var rate=16000,len=Math.ceil(src.duration*rate),f=new Float32Array(len);for(var ch=0;ch<src.numberOfChannels;ch++){var a=src.getChannelData(ch);for(var i=0;i<len;i++){var p=i*src.sampleRate/rate,l=Math.floor(p),h=Math.min(l+1,a.length-1);f[i]+=(a[l]+(a[h]-a[l])*(p-l))/src.numberOfChannels;}}var out=new ArrayBuffer(44+len*2),v=new DataView(out),put=function(o,s){for(var j=0;j<s.length;j++)v.setUint8(o+j,s.charCodeAt(j));};put(0,"RIFF");v.setUint32(4,36+len*2,true);put(8,"WAVE");put(12,"fmt ");v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,rate,true);v.setUint32(28,rate*2,true);v.setUint16(32,2,true);v.setUint16(34,16,true);put(36,"data");v.setUint32(40,len*2,true);for(var k=0;k<len;k++)v.setInt16(44+k*2,Math.max(-32768,Math.min(32767,f[k]*32767)),true);ctx.close();var bytes=new Uint8Array(out),binary="";for(var z=0;z<bytes.length;z++)binary+=String.fromCharCode(bytes[z]);return btoa(binary);});}).then(function(audio){return serverFetch("/api/evaluate/speaking",{method:"POST",headers:{"Content-Type":"application/json","X-CSRF-Token":csrf},body:JSON.stringify({audio:audio,cue:(C.speakingCues[ci]||{}).title||"Part 1 practice"})});}).then(function(r){return r.json().then(function(x){if(!r.ok)throw Error(x.error);return x.assessment;});}).then(function(a){var bands=(a.criteria||[]).map(function(x){return Number(x.band);}).filter(Number.isFinite),score=bands.length?Math.round(bands.reduce(function(x,y){return x+y;},0)/bands.length*2)/2:Number(a.estimated_band||a.band);if(!Number.isFinite(score))throw Error("No estimated band returned.");S.attempts.unshift({id:"s"+Date.now(),skill:"Speaking",title:(C.speakingCues[ci]||{}).title,date:new Date().toISOString(),estimatedBand:score,assessment:a,official:false});save();speakingReport(a,score);}).catch(function(e){toast(e.message||"Assessment failed.");});
 }
 function speakingReport(a,score){var cs=(a.criteria||[]).map(function(x){return '<div class="criterion-row"><span>'+esc(x.name)+'</span><b>'+Number(x.band).toFixed(1)+'</b><small>'+esc(x.evidence||"")+'</small></div>';}).join("");app.innerHTML='<section class="assessment-hero"><div><span class="eyebrow">SPEAKING FEEDBACK · UNOFFICIAL</span><h1>Your response, reviewed.</h1><p>Feedback is based on your recording.</p></div><div class="assessment-band"><span>ESTIMATED BAND</span><b>'+score.toFixed(1)+'</b></div></section><div class="surface assessment-section"><span class="eyebrow">FOUR IELTS CRITERIA</span><div class="criteria-list">'+cs+'</div><p>'+esc(a.summary||"")+'</p>'+(a.transcript?'<h3>Transcript</h3><p>'+esc(a.transcript)+'</p>':"")+'<button class="btn btn-primary" data-page="results">My results →</button></div>';}
 function generatePlanDays(target,dateStr,minutes){
@@ -1084,21 +1272,33 @@ function vocab(){
     +'<button class="srs-btn srs-good" data-action="vocab-rate" data-grade="2">'+t('hub.good')+'</button>'
     +'<button class="srs-btn srs-easy" data-action="vocab-rate" data-grade="3">'+t('hub.easy')+'</button>';
   var cards=S.vocab.map(function(w){var overdue=w.nextReview<=now;var meta=w.interval?Math.round(w.interval)+t("misc.days")+" · ease "+(Number(w.ease)||2.2).toFixed(1):t("misc.newWord");return '<div class="vocab-card"><div class="vocab-word">'+esc(w.word)+' <button class="speak-btn" data-action="vocab-speak" data-id="'+w.id+'" title="'+t('misc.listen')+'" aria-label="'+t('misc.listen')+'">\u25b6</button></div><div class="vocab-translate">'+esc(w.translation||"")+'</div>'+(w.example?'<div class="vocab-example">'+esc(w.example)+'</div>':"")+'<div class="vocab-meta">'+meta+(overdue?" · "+t("misc.dueNow"):"")+'</div><div class="vocab-ratings">'+srsBtns.replace(/data-action="vocab-rate"/g,'data-action="vocab-rate" data-id="'+w.id+'"')+'</div><div class="vocab-actions"><button data-action="vocab-delete" data-id="'+w.id+'" class="btn btn-outline btn-sm">'+t('vocab.deleteWord')+'</button></div></div>';}).join("");
-  app.innerHTML=heading(t('vocab.kicker'),t('vocab.title'),t('vocab.subtitle'),'<span class="due-pill">'+due.length+' '+L('due today','к повторению','takrorlashga')+'</span>')+'<div class="vocab-add-form"><label class="vocab-add-field"><input id="vocabWord" placeholder="Word"></label><label class="vocab-add-field"><input id="vocabTrans" placeholder="Translation"></label><label class="vocab-add-field"><input id="vocabEx" placeholder="Example"></label><button class="btn btn-primary" data-action="vocab-add">'+t('vocab.saveWord')+'</button></div><div class="vocab-grid">'+(S.vocab.length?cards:'<div class="empty-box">'+t('vocab.noWords')+'</div>')+'</div><div style="margin-top:14px"><span class="badge">'+S.vocab.length+' words</span><span class="badge accent">'+due.length+' due</span></div>';
+  app.innerHTML=heading(t('vocab.kicker'),t('vocab.title'),t('vocab.subtitle'),'<span class="due-pill">'+due.length+' '+L('due today','к повторению','takrorlashga')+'</span>')+'<div class="vocab-add-form"><label class="vocab-add-field"><input id="vocabWord" placeholder="'+L("Word","Слово","So‘z")+'"></label><label class="vocab-add-field"><input id="vocabTrans" placeholder="'+L("Translation","Перевод","Tarjima")+'"></label><label class="vocab-add-field"><input id="vocabEx" placeholder="'+L("Example","Пример","Misol")+'"></label><button class="btn btn-primary" data-action="vocab-add">'+t('vocab.saveWord')+'</button></div><div class="vocab-grid">'+(S.vocab.length?cards:'<div class="empty-box">'+t('vocab.noWords')+'</div>')+'</div><div style="margin-top:14px"><span class="badge">'+S.vocab.length+' words</span><span class="badge accent">'+due.length+' due</span></div>';
 }
 var GAME_WORDS=[
-  {w:"meticulous",d:"showing great attention to detail",x:["reluctant","spacious","temporary"]},
-  {w:"abundant",d:"existing in large quantities",x:["scarce","fragile","willing"]},
-  {w:"reluctant",d:"unwilling to do something",x:["eager","careless","polite"]},
-  {w:"feasible",d:"possible to do successfully",x:["expensive","forbidden","sudden"]},
-  {w:"tedious",d:"boring because it lasts too long",x:["thrilling","simple","noisy"]},
-  {w:"vivid",d:"producing clear, strong images in the mind",x:["faint","ancient","formal"]},
-  {w:"sustainable",d:"able to continue without damaging resources",x:["temporary","costly","popular"]},
-  {w:"obsolete",d:"no longer used because something newer exists",x:["essential","modern","portable"]},
-  {w:"concise",d:"giving information clearly in few words",x:["lengthy","vague","friendly"]},
-  {w:"resilient",d:"able to recover quickly from difficulty",x:["fragile","stubborn","silent"]},
-  {w:"ambiguous",d:"having more than one possible meaning",x:["obvious","precise","honest"]},
-  {w:"innovative",d:"introducing new and original ideas",x:["traditional","expensive","cautious"]}
+  {w:"meticulous",ru:"тщательный",uz:"puxta",d:"showing great attention to detail",x:["reluctant","spacious","temporary"]},
+  {w:"abundant",ru:"обильный",uz:"mo‘l",d:"existing in large quantities",x:["scarce","fragile","willing"]},
+  {w:"reluctant",ru:"неохотный",uz:"istamaydigan",d:"unwilling to do something",x:["eager","careless","polite"]},
+  {w:"feasible",ru:"осуществимый",uz:"amalga oshirsa bo‘ladigan",d:"possible to do successfully",x:["expensive","forbidden","sudden"]},
+  {w:"tedious",ru:"утомительный, нудный",uz:"zerikarli",d:"boring because it lasts too long",x:["thrilling","simple","noisy"]},
+  {w:"vivid",ru:"яркий, живой",uz:"yorqin",d:"producing clear, strong images in the mind",x:["faint","ancient","formal"]},
+  {w:"sustainable",ru:"устойчивый, экологичный",uz:"barqaror",d:"able to continue without damaging resources",x:["temporary","costly","popular"]},
+  {w:"obsolete",ru:"устаревший",uz:"eskirgan",d:"no longer used because something newer exists",x:["essential","modern","portable"]},
+  {w:"concise",ru:"краткий, ёмкий",uz:"lo‘nda",d:"giving information clearly in few words",x:["lengthy","vague","friendly"]},
+  {w:"resilient",ru:"стойкий",uz:"bardoshli",d:"able to recover quickly from difficulty",x:["fragile","stubborn","silent"]},
+  {w:"ambiguous",ru:"неоднозначный",uz:"ikki ma’noli",d:"having more than one possible meaning",x:["obvious","precise","honest"]},
+  {w:"innovative",ru:"новаторский",uz:"innovatsion",d:"introducing new and original ideas",x:["traditional","expensive","cautious"]},
+  {w:"inevitable",ru:"неизбежный",uz:"muqarrar",d:"certain to happen",x:["optional","unlikely","harmful"]},
+  {w:"substantial",ru:"значительный",uz:"salmoqli",d:"large in amount or importance",x:["minor","hollow","recent"]},
+  {w:"alleviate",ru:"облегчать, смягчать",uz:"yengillashtirmoq",d:"to make a problem less severe",x:["worsen","ignore","measure"]},
+  {w:"detrimental",ru:"вредный",uz:"zararli",d:"causing harm",x:["helpful","neutral","distant"]},
+  {w:"prevalent",ru:"распространённый",uz:"keng tarqalgan",d:"very common in a place or at a time",x:["rare","hidden","expired"]},
+  {w:"scarce",ru:"дефицитный",uz:"taqchil",d:"not available in large enough amounts",x:["plentiful","shared","cheap"]},
+  {w:"fluctuate",ru:"колебаться",uz:"o‘zgarib turmoq",d:"to rise and fall many times",x:["remain","decline","double"]},
+  {w:"allocate",ru:"выделять, распределять",uz:"ajratmoq",d:"to give money or time to a particular purpose",x:["waste","borrow","delay"]},
+  {w:"deteriorate",ru:"ухудшаться",uz:"yomonlashmoq",d:"to become worse",x:["recover","expand","settle"]},
+  {w:"compelling",ru:"убедительный",uz:"ishonarli",d:"making you believe something is true",x:["weak","lengthy","casual"]},
+  {w:"curb",ru:"сдерживать",uz:"jilovlamoq",d:"to control or limit something harmful",x:["encourage","observe","repeat"]},
+  {w:"discrepancy",ru:"расхождение",uz:"tafovut",d:"a difference between things that should match",x:["agreement","summary","schedule"]}
 ];
 function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),x=a[i];a[i]=a[j];a[j]=x;}return a;}
 function gameHud(label,extra){
@@ -1358,11 +1558,16 @@ function endColloc(){
     +'<div class="game-actions"><button class="btn btn-primary" data-action="game-colloc">Play again</button><button class="btn btn-outline" data-action="back-games">All games</button></div>'
     +'</div></div>';
 }
+function nySeason(){var d=new Date();return d.getMonth()===11||(d.getMonth()===0&&d.getDate()<=14);}
 function games(){
-  app.innerHTML=heading(t('games.kicker'),t('games.title'),t('games.subtitle'))+'<div class="games-grid"><div class="game-card"><h3>IELTS Runner</h3><p>Reading speed game — spot the correct word before time runs out.</p><button class="btn btn-primary" data-action="game-runner">Play</button></div><div class="game-card"><h3>Speak or Die</h3><p>Quick speaking drills on a timer.</p><button class="btn btn-primary" data-action="game-speak">Play</button></div><div class="game-card"><h3>Speaking Challenge</h3><p>Answer cue-card questions under pressure.</p><button class="btn btn-primary" data-action="game-challenge">Play</button></div><div class="game-card ny-card"><h3 style="color:#b45309">✦ New Year Word Tree</h3><p>'+L("Educational New Year game — learn vocabulary and decorate the tree.","Новогодняя игра — учите слова и украшайте ёлку.","Yangi yil o‘yini — so‘z o‘rganing va daraxtni bezang.")+'</p><button class="btn btn-primary" data-action="game-nytree">Play</button></div><div class="game-card"><h3>Collocations</h3><p>Complete phrases with the word that fits best.</p><button class="btn btn-primary" data-action="game-colloc">Play</button></div></div>';
+  app.innerHTML=heading(t('games.kicker'),t('games.title'),t('games.subtitle'))+'<div class="games-grid"><div class="game-card"><h3>IELTS Runner</h3><p>'+L("Reading speed game — spot the correct word before time runs out.","Игра на скорость: найдите нужное слово, пока не вышло время.","Tezlik o‘yini: vaqt tugaguncha to‘g‘ri so‘zni toping.")+'</p><button class="btn btn-primary" data-action="game-runner">'+L("Play","Играть","O‘ynash")+'</button></div><div class="game-card"><h3>Speak or Die</h3><p>'+L("Quick speaking drills on a timer.","Быстрые ответы вслух на время.","Vaqtga og‘zaki javoblar.")+'</p><button class="btn btn-primary" data-action="game-speak">'+L("Play","Играть","O‘ynash")+'</button></div><div class="game-card"><h3>Speaking Challenge</h3><p>'+L("Answer cue-card questions under pressure.","Ответ по карточке Part 2 с таймером.","Part 2 kartochkasi bo‘yicha taymerli javob.")+'</p><button class="btn btn-primary" data-action="game-challenge">'+L("Play","Играть","O‘ynash")+'</button></div>'+(nySeason()?'<div class="game-card ny-card"><h3 style="color:#b45309">✦ New Year Word Tree</h3><p>'+L("Educational New Year game — learn vocabulary and decorate the tree.","Новогодняя игра — учите слова и украшайте ёлку.","Yangi yil o‘yini — so‘z o‘rganing va daraxtni bezang.")+'</p><button class="btn btn-primary" data-action="game-nytree">'+L("Play","Играть","O‘ynash")+'</button></div>':'')+'<div class="game-card"><h3>Collocations</h3><p>'+L("Complete phrases with the word that fits best.","Подберите слово, которое сочетается с фразой.","Iboraga mos so‘zni tanlang.")+'</p><button class="btn btn-primary" data-action="game-colloc">'+L("Play","Играть","O‘ynash")+'</button></div></div>';
 }
 function tools(){
-  app.innerHTML=heading(t('tools.kicker'),t('tools.title'),t('tools.subtitle'))+'<div class="tools-grid"><div class="tool-card"><h3>IELTS band score calculator</h3><p>Average your four skill bands.</p><div class="calc-row"><input id="calcL" placeholder="Listening 0-40"><input id="calcR" placeholder="Reading 0-40"></div><div class="calc-row"><input id="calcW" placeholder="Writing 0-9"><input id="calcS" placeholder="Speaking 0-9"></div><button class="btn btn-primary" data-action="calc-band">Calculate</button><div class="calc-result" id="calcResult"></div></div><div class="tool-card"><h3>Listening score calculator</h3><p>Get your Listening band from correct answers out of 40.</p><div class="calc-row"><input id="calcListening" placeholder="Correct answers 0-40"></div><button class="btn btn-primary" data-action="calc-listening">Calculate</button><div class="calc-result" id="calcListeningResult"></div></div><div class="tool-card"><h3>Reading score calculator</h3><p>Get your Academic Reading band from correct answers out of 40.</p><div class="calc-row"><input id="calcReading" placeholder="Correct answers 0-40"></div><button class="btn btn-primary" data-action="calc-reading">Calculate</button><div class="calc-result" id="calcReadingResult"></div></div></div>';
+  var num=function(id,label,max,step){return '<label>'+label+'<input id="'+id+'" type="number" inputmode="decimal" min="0" max="'+max+'" step="'+step+'"></label>';};
+  var right=L("correct of 40","верных из 40","40 dan to‘g‘ri"),calc=L("Calculate","Посчитать","Hisoblash");
+  app.innerHTML=heading(t('tools.kicker'),t('tools.title'),t('tools.subtitle'))+'<div class="tools-grid"><div class="tool-card"><h3>'+L("Overall band","Общий балл","Umumiy ball")+'</h3><p>'+L("Correct answers for Listening and Reading, bands for Writing and Speaking.","Верные ответы для Listening и Reading, баллы для Writing и Speaking.","Listening va Reading uchun to‘g‘ri javoblar, Writing va Speaking uchun ball.")+'</p><div class="calc-row">'+num("calcL","Listening, "+right,40,1)+num("calcR","Reading, "+right,40,1)+'</div><div class="calc-row">'+num("calcW","Writing 0–9",9,.5)+num("calcS","Speaking 0–9",9,.5)+'</div><button class="btn btn-primary" data-action="calc-band">'+calc+'</button><div class="calc-result" id="calcResult" aria-live="polite"></div></div>'
+    +'<div class="tool-card"><h3>Listening</h3><p>'+L("Band from correct answers.","Балл по числу верных ответов.","To‘g‘ri javoblar bo‘yicha ball.")+'</p><div class="calc-row">'+num("calcListening",right,40,1)+'</div><button class="btn btn-primary" data-action="calc-listening">'+calc+'</button><div class="calc-result" id="calcListeningResult" aria-live="polite"></div></div>'
+    +'<div class="tool-card"><h3>Academic Reading</h3><p>'+L("Band from correct answers.","Балл по числу верных ответов.","To‘g‘ri javoblar bo‘yicha ball.")+'</p><div class="calc-row">'+num("calcReading",right,40,1)+'</div><button class="btn btn-primary" data-action="calc-reading">'+calc+'</button><div class="calc-result" id="calcReadingResult" aria-live="polite"></div></div></div><p class="fine-print">'+L("Conversion differs slightly between test versions.","Перевод в баллы немного отличается между вариантами теста.","Ballga o‘tkazish test variantlariga qarab biroz farq qiladi.")+'</p>';
 }
 function overallBand(){
   var skills=["Listening","Reading","Writing","Speaking"],vals=skills.map(function(sk){var x=latest(sk);return x?Number(x.estimatedBand):null;});
@@ -1383,6 +1588,7 @@ function certAttemptsCount(){return (S.attempts||[]).length;}
 function certDateStr(){var d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");}
 function certScore(ob){if(ob===null||ob===undefined)return "\u2014";var n=Number(ob);if(!isFinite(n))return "\u2014";return String(Math.round(n*2)/2).replace(/\.0$/,"");}
 function certHTML(){
+  if(!S.attempts.some(function(a){return bandOf(a)!==null;}))return "";
   var ob=overallBand();
   var pb=ob===null?provisionalBand():null;
   var displayBand=ob!==null?ob:pb;
@@ -1399,7 +1605,7 @@ function certHTML(){
   else photoHtml='<div class="cert-photo-empty">'+esc((certName()||"F").charAt(0).toUpperCase())+'</div>';
   return '<section class="cert-trf" id="certCard" aria-label="Alioth IELTS mock certificate">'
     +'<div class="cert-trf-top"><div class="cert-trf-brand"><img class="cert-logo-sm" src="assets/alioth-logo.png" alt=""><div><b>Alioth</b><small>IELTS MOCK TEST \u00b7 by selvaro</small></div></div>'
-    +'<div class="cert-trf-title"><h2>Test Report Form</h2><span>MOCK \u00b7 PRACTICE CERTIFICATE \u00b7 NOT AN OFFICIAL IELTS RESULT</span></div>'
+    +'<div class="cert-trf-title"><h2>'+L("Practice report","Отчёт о практике","Mashq hisoboti")+'</h2><span>'+L("Not an official IELTS result","Не официальный результат IELTS","Rasmiy IELTS natijasi emas")+'</span></div>'
     +'<div class="cert-trf-mark"><span class="cert-mark-big">MOCK</span><small>Practice only</small></div></div>'
     +'<div class="cert-trf-body"><div class="cert-trf-photo">'+photoHtml+'</div>'
     +'<div class="cert-trf-fields"><div class="cert-field"><span>Candidate name</span><b>'+esc(certName())+'</b></div>'
@@ -1416,28 +1622,34 @@ function certHTML(){
 function nextStepHTML(){
   var target=Number((S.profile&&S.profile.target)||7);
   var bySkill={};
-  (S.attempts||[]).forEach(function(a){var b=Number(a.estimatedBand);if(!isFinite(b))return;(bySkill[a.skill]=bySkill[a.skill]||[]).push(b);});
+  (S.attempts||[]).forEach(function(a){var b=bandOf(a);if(b===null)return;(bySkill[a.skill]=bySkill[a.skill]||[]).push(b);});
   var avgs=Object.keys(bySkill).map(function(k){var arr=bySkill[k];return {skill:k,avg:arr.reduce(function(x,y){return x+y;},0)/arr.length,count:arr.length};}).sort(function(a,b){return a.avg-b.avg;});
   var weakest=avgs[0];
   var now=provisionalBand();
-  var progress=now===null?0:Math.min(100,Math.round(now/target*100));
+  var level=now!==null?Number(now):weakest?weakest.avg:null;
+  var progress=level===null?0:Math.min(100,Math.round(level/target*100));
   var title,text,action,page;
-  if(!S.attempts.length){title="Start with a full mock";text="One Listening or Reading mock gives you a baseline band and unlocks this report.";action=L("Open mock tests","Открыть тесты","Mock testlarni ochish");page="mocks";}
-  else if(weakest&&weakest.avg<target){title=L("Focus on ","Сфокусируйтесь на ","Eʼtibor bering: ")+weakest.skill;text=L("Your average ","Ваш средний ","O‘rtacha ")+weakest.skill+" "+L("band is ","балл ","balli ")+weakest.avg.toFixed(1)+" "+L("across ","по ","bo‘yicha ")+weakest.count+" "+(CURRENT_LANG==="en"?("attempt"+(weakest.count===1?"":"s")):L("attempt","попытке","urinish"))+" · "+L("Target is ","Цель ","Maqsad ")+target.toFixed(1)+" — "+L("practise this skill next.","практикуйте этот навык дальше.","bu ko‘nikmani mashq qiling.");action="Practice "+weakest.skill.toLowerCase();page=weakest.skill==="Writing"?"writing":weakest.skill==="Speaking"?"speaking":"mocks";}
-  else{title="You are at your target level";text="Your provisional band is "+certBandText(now)+", at or above your target of "+target.toFixed(1)+". Keep the momentum with another full mock.";action="Take another mock";page="mocks";}
-  return '<section class="next-step surface"><div class="next-step-top"><span class="eyebrow">'+L("RECOMMENDED NEXT STEP","РЕКОМЕНДУЕМЫЙ СЛЕДУЮЩИЙ ШАГ","KEYINGI QADAM")+'</span><span class="badge accent">'+L("target","цель","maqsad")+' '+target.toFixed(1)+'</span></div><h2>'+title+'</h2><p>'+text+'</p><div class="next-progress" role="progressbar" aria-valuenow="'+progress+'" aria-valuemin="0" aria-valuemax="100"><i style="width:'+progress+'%"></i></div><div class="next-progress-label"><span>'+(now===null?"0.0":certBandText(now))+' '+L("now","сейчас","hozir")+'</span><span>'+target.toFixed(1)+' '+L("target","цель","maqsad")+'</span></div><button class="btn btn-primary btn-sm" data-page="'+page+'">'+action+' →</button></section>';
+  if(!avgs.length){title=L("Start with a full mock","Начните с полного теста","To‘liq testdan boshlang");text=L("One Listening or Reading mock gives you a baseline band.","Один тест Listening или Reading даст исходный балл.","Bitta Listening yoki Reading testi boshlang‘ich ball beradi.");action=L("Open mock tests","Открыть тесты","Mock testlarni ochish");page="mocks";}
+  else if(weakest&&weakest.avg<target){title=L("Focus on ","Сфокусируйтесь на ","Eʼtibor bering: ")+weakest.skill;text=L("Your average ","Ваш средний ","O‘rtacha ")+weakest.skill+" "+L("band is ","балл ","balli ")+weakest.avg.toFixed(1)+" "+L("across ","по ","bo‘yicha ")+weakest.count+" "+(CURRENT_LANG==="en"?("attempt"+(weakest.count===1?"":"s")):L("attempt","попытке","urinish"))+" · "+L("Target is ","Цель ","Maqsad ")+target.toFixed(1)+" — "+L("practise this skill next.","практикуйте этот навык дальше.","bu ko‘nikmani mashq qiling.");action=L("Practise ","Тренировать ","Mashq: ")+weakest.skill;page=weakest.skill==="Writing"?"writing":weakest.skill==="Speaking"?"speaking":"mocks";}
+  else{title=L("You are at your target level","Вы на уровне своей цели","Siz maqsad darajasidasiz");text=L("Your practice results reach "+target.toFixed(1)+". Confirm it with another full mock.","Результаты практики дотягивают до "+target.toFixed(1)+". Подтвердите ещё одним полным тестом.","Mashq natijalari "+target.toFixed(1)+" ga yetdi. Yana bitta to‘liq test bilan tasdiqlang.");action=L("Take another mock","Пройти ещё тест","Yana test ishlash");page="mocks";}
+  return '<section class="next-step surface"><div class="next-step-top"><span class="eyebrow">'+L("RECOMMENDED NEXT STEP","РЕКОМЕНДУЕМЫЙ СЛЕДУЮЩИЙ ШАГ","KEYINGI QADAM")+'</span><span class="badge accent">'+L("target","цель","maqsad")+' '+target.toFixed(1)+'</span></div><h2>'+title+'</h2><p>'+text+'</p><div class="next-progress" role="progressbar" aria-valuenow="'+progress+'" aria-valuemin="0" aria-valuemax="100"><i style="width:'+progress+'%"></i></div><div class="next-progress-label"><span>'+(level===null?"":level.toFixed(1)+' '+L("now","сейчас","hozir"))+'</span><span>'+target.toFixed(1)+' '+L("target","цель","maqsad")+'</span></div><button class="btn btn-primary btn-sm" data-page="'+page+'">'+action+' →</button></section>';
 }
 function results(){
-  var names=["Listening","Reading","Writing","Speaking"],cards=names.map(function(s){var x=latest(s);var prev=x?S.attempts.filter(function(a){return a.skill===s&&a.id!==x.id;}).sort(function(a,b){return new Date(b.date)-new Date(a.date);})[0]:null;var delta=(x&&prev)?Number(x.estimatedBand)-Number(prev.estimatedBand):null;var trend=delta===null?"":(delta>0?" ▲ +":delta<0?" ▼ ":" — ±")+Math.abs(delta).toFixed(1);return '<div class="score-skill"><small>'+s.toUpperCase()+'</small><b>'+(x?Number(x.estimatedBand).toFixed(1):"—")+'</b><span>'+(x?L("Latest","Последняя","Oxirgi")+" · "+date(x.date)+" · "+t('mvp.preliminaryShort')+trend:L("No assessed practice yet","Пока нет оценённых попыток","Hali baholangan urinish yo‘q"))+'</span></div>';}).join("");
-  var rows=S.attempts.map(function(x,xi){var prevA=S.attempts.slice(xi+1).filter(function(a){return a.skill===x.skill;})[0];var dA=prevA?Number(x.estimatedBand)-Number(prevA.estimatedBand):null;var dHtml=dA===null?"":'<small class="hist-delta '+(dA>0?"up":dA<0?"down":"")+'">'+(dA>0?"▲ +":dA<0?"▼ ":"±")+Math.abs(dA).toFixed(1)+' '+t('mvp.vsPrevious')+'</small>';return '<div class="history-row"><div class="history-date">'+date(x.date)+'</div><div class="history-main"><b>'+esc(x.title)+'</b><small>'+x.skill+(x.rawScore!=null?" · "+x.rawScore+" / 40":" · AI estimate")+' · '+t('mvp.preliminaryShort')+'</small></div><div class="history-band"><strong>'+Number(x.estimatedBand).toFixed(1)+'</strong>'+dHtml+'</div></div>';}).join("");
+  var names=["Listening","Reading","Writing","Speaking"],cards=names.map(function(s){var x=latest(s);var prev=x?S.attempts.filter(function(a){return a.skill===s&&a.id!==x.id&&bandOf(a)!==null;}).sort(function(a,b){return new Date(b.date)-new Date(a.date);})[0]:null;var delta=(x&&prev)?Number(x.estimatedBand)-Number(prev.estimatedBand):null;var trend=delta===null?"":(delta>0?" ▲ +":delta<0?" ▼ ":" — ±")+Math.abs(delta).toFixed(1);return '<div class="score-skill"><small>'+s.toUpperCase()+'</small><b>'+(x?Number(x.estimatedBand).toFixed(1):"—")+'</b><span>'+(x?L("Latest","Последняя","Oxirgi")+" · "+date(x.date)+" · "+t('mvp.preliminaryShort')+trend:L("No assessed practice yet","Пока нет оценённых попыток","Hali baholangan urinish yo‘q"))+'</span></div>';}).join("");
+  var rows=S.attempts.map(function(x,xi){
+    var b=bandOf(x),prevA=S.attempts.slice(xi+1).filter(function(a){return a.skill===x.skill&&bandOf(a)!==null;})[0],dA=prevA&&b!==null?b-bandOf(prevA):null;
+    var dHtml=dA===null?"":'<small class="hist-delta '+(dA>0?"up":dA<0?"down":"")+'">'+(dA>0?"▲ +":dA<0?"▼ ":"±")+Math.abs(dA).toFixed(1)+' '+t('mvp.vsPrevious')+'</small>';
+    var sub=x.xray?x.xray.errors+' '+L("errors","ошибок","xato")+', '+x.xray.words+' '+L("words","слов","so‘z"):x.speech?clock(x.speech.sec)+(x.speech.wpm?', '+x.speech.wpm+' '+L("words/min","слов/мин","so‘z/daq"):""):x.rawScore!=null?x.rawScore+" / 40 · "+t('mvp.preliminaryShort'):b!==null?L("AI estimate","Оценка ИИ","AI bahosi"):L("Old checker, no reliable band","Старая проверка, балл ненадёжен","Eski tekshiruv, ball ishonchsiz");
+    return '<div class="history-row"><div class="history-date">'+date(x.date)+'</div><div class="history-main"><b>'+esc(x.title)+'</b><small>'+x.skill+' · '+sub+'</small></div><div class="history-band"><strong>'+(x.xray?'≤ '+ceilText(x.xray):b!==null?b.toFixed(1):"—")+'</strong>'+dHtml+'</div></div>';
+  }).join("");
   var mistakes=(S.mistakes||[]),mRows=mistakes.length?mistakes.map(function(m,i){
     return '<details class="mistake-item"><summary><span class="mistake-skill">'+esc(m.skill||"Mock")+'</span><b>'+esc(String(m.q||"").slice(0,110))+'</b><small>'+date(m.date)+'</small></summary>'
-      +'<div class="mistake-body"><p><span>'+L("Your answer:","Ваш ответ:")+'</span> '+esc(m.answer||"—")+'</p><p><span>'+L("Correct:","Правильно:")+'</span> '+esc(m.correct||"—")+'</p><p><span>'+L("Why:","Почему:")+'</span> '+esc(m.why||"—")+'</p>'
-      +'<button class="link-button" data-action="mistake-delete" data-index="'+i+'">'+L("Remove from notebook","Убрать из тетради")+'</button></div></details>';
-  }).join(''):'<p class="fine-print">'+L("Wrong mock answers appear here automatically with explanations.","Неверные ответы из мок-тестов появятся здесь с разбором.")+'</p>';
-  var notebook='<section class="history-panel surface"><div class="section-head"><div><span class="eyebrow">'+L("MISTAKE NOTEBOOK","ТЕТРАДЬ ОШИБОК")+'</span><h2>'+L("Learn from every miss","Разбор ошибок")+'</h2></div>'
-    +(mistakes.length?'<button class="link-button" data-action="mistake-clear">'+L("Clear all","Очистить")+'</button>':'')+'</div>'+mRows+'</section>';
-  app.innerHTML=heading(t('results.kicker'),t('results.title'),t('results.subtitle'))+'<div class="score-skill-grid">'+cards+'</div>'+certHTML()+nextStepHTML()+notebook+'<section class="history-panel surface"><span class="eyebrow">'+L("YOUR ATTEMPTS","ВАШИ ПОПЫТКИ","URINISHLARINGIZ")+'</span><h2>'+L("Practice history","История попыток","Urinishlar tarixi")+'</h2>'+(rows||'<div class="empty-box">Complete a mock or request AI feedback to see a result.</div>')+'</section><p class="score-disclaimer">'+t('results.allScoresEstimate')+' · '+t('misc.provenanceDet')+'</p>';
+      +'<div class="mistake-body"><p><span>'+L("Your answer:","Ваш ответ:","Sizning javobingiz:")+'</span> '+esc(m.answer||"—")+'</p><p><span>'+L("Correct:","Правильно:","To‘g‘ri javob:")+'</span> '+esc(m.correct||"—")+'</p><p><span>'+L("Why:","Почему:","Nima uchun:")+'</span> '+esc(m.why||"—")+'</p>'
+      +'<button class="link-button" data-action="mistake-delete" data-index="'+i+'">'+L("Remove from notebook","Убрать из тетради","Daftardan o‘chirish")+'</button></div></details>';
+  }).join(''):'<p class="fine-print">'+L("Wrong mock answers appear here automatically with explanations.","Неверные ответы из мок-тестов появятся здесь с разбором.","Testlardagi xato javoblar izohlari bilan shu yerda chiqadi.")+'</p>';
+  var notebook='<section class="history-panel surface"><div class="section-head"><div><span class="eyebrow">'+L("MISTAKE NOTEBOOK","ТЕТРАДЬ ОШИБОК","XATOLAR DAFTARI")+'</span><h2>'+L("Learn from every miss","Разбор ошибок","Har bir xatodan o‘rganing")+'</h2></div>'
+    +(mistakes.length?'<button class="link-button" data-action="mistake-clear">'+L("Clear all","Очистить","Hammasini o‘chirish")+'</button>':'')+'</div>'+mRows+'</section>';
+  app.innerHTML=heading(t('results.kicker'),t('results.title'),t('results.subtitle'))+'<div class="score-skill-grid">'+cards+'</div>'+leaksHTML(5)+nextStepHTML()+certHTML()+notebook+'<section class="history-panel surface"><span class="eyebrow">'+L("YOUR ATTEMPTS","ВАШИ ПОПЫТКИ","URINISHLARINGIZ")+'</span><h2>'+L("Practice history","История попыток","Urinishlar tarixi")+'</h2>'+(rows||'<div class="empty-box">'+L("Your mocks, essays and recordings will appear here.","Здесь появятся ваши тесты, эссе и записи.","Testlar, insholar va yozuvlaringiz shu yerda chiqadi.")+'</div>')+'</section><p class="score-disclaimer">'+t('results.allScoresEstimate')+' · '+t('misc.provenanceDet')+'</p>';
 }
 function profile(){
   var p=S.profile||{name:"",target:"7.0",level:"",date:"",minutes:60};
@@ -1496,7 +1708,7 @@ function settings(){
     +'<div class="set-row"><div class="set-label"><b>'+t('settingsV2.language')+'</b><small>'+L("Interface language","Язык интерфейса","Interfeys tili")+'</small></div><div class="set-segs">'+langBtn('en','English')+langBtn('ru','Русский')+langBtn('uz','O‘zbek')+'</div></div>'
     +'<div class="set-row"><div class="set-label"><b>'+t('settingsV2.colourTheme')+'</b><small>'+L("Light is calm in the day, dark at night.","Светлая — днём, тёмная — вечером.","Kunduzi yorug‘, kechasi to‘q.")+'</small></div><div class="set-segs">'+themeBtn('light',t('settingsV2.light'))+themeBtn('dark',t('settingsV2.dark'))+'</div></div>'
     +'<div class="set-row"><div class="set-label"><b>'+t('settingsV2.accent')+'</b></div><div class="accent-row set-swatches">'
-      +["coral","violet","ocean","teal","amber","pink"].map(function(k){return '<button class="accent-swatch '+(st.accent===k?'active':'')+'" data-action="accent" data-value="'+k+'" title="'+k+'"><i style="background:'+({coral:"#ff4d4d",violet:"#7c3aed",ocean:"#2563eb",teal:"#0d9488",amber:"#d97706",pink:"#db2777"}[k])+'"></i></button>';}).join("")
+      +["violet","coral","ocean","teal","amber","pink"].map(function(k){return '<button class="accent-swatch '+(st.accent===k?'active':'')+'" data-action="accent" data-value="'+k+'" title="'+k+'"><i style="background:'+(ACCENTS[k].a)+'"></i></button>';}).join("")
     +'</div></div>'
     +'<div class="set-row"><div class="set-label"><b>'+L("Study reminders","Напоминания о занятиях","Mashq eslatmalari")+'</b><small>'+L("A gentle nudge to keep your streak.","Мягкое напоминание, чтобы не терять серию.","Seriyani saqlash uchun muloyim eslatma.")+'</small></div><button class="set-toggle '+(st.reminders?'on':'')+'" data-action="reminder-toggle" role="switch" aria-checked="'+!!st.reminders+'"><i></i><span>'+(st.reminders?L("On","Вкл","Yoqilgan"):L("Off","Выкл","O‘chiq"))+'</span></button></div>'
     +'<div class="set-row"><div class="set-label"><b>'+t('data.account')+'</b><small>'+(server?esc(account):currentLocalUser()?esc(currentLocalUser().email):L("Sign in to sync progress across devices.","Войдите, чтобы синхронизировать прогресс.","Sinxron uchun kiring."))+'</small></div><button class="btn btn-outline btn-sm" data-action="open-account">'+(server||currentLocalUser()?t('accountV2.connected'):t('accountV2.signIn'))+'</button></div>'
@@ -1506,15 +1718,18 @@ function settings(){
     +'<div class="set-row set-danger"><div class="set-label"><b>'+t('settingsV2.clearData')+'</b><small>'+L("Export a backup first — this cannot be undone.","Сначала экспортируйте копию — действие нельзя отменить.","Avval zaxira oling — qaytarib bo‘lmaydi.")+'</small></div><button class="btn btn-outline btn-sm set-clear-btn" data-action="clear-data">'+t('settingsV2.clearBtn')+'</button></div>'
   +'</section>';
 }
-var ACCENTS={coral:{a:"#ff4d4d",s:"#ffe6e6",p:"#a855f7"},violet:{a:"#7c3aed",s:"#ede9fe",p:"#ff4d4d"},ocean:{a:"#2563eb",s:"#dbeafe",p:"#06b6d4"},teal:{a:"#0d9488",s:"#ccfbf1",p:"#4f46e5"},amber:{a:"#d97706",s:"#fef3c7",p:"#e11d48"},pink:{a:"#db2777",s:"#fce7f3",p:"#8b5cf6"}};
+var ACCENTS={coral:{a:"#d92d20",s:"#fdeceb",p:"#7c3aed"},violet:{a:"#4f46e5",s:"#eceafd",p:"#4f46e5"},ocean:{a:"#2563eb",s:"#dbeafe",p:"#06b6d4"},teal:{a:"#0f766e",s:"#ccfbf1",p:"#4f46e5"},amber:{a:"#b45309",s:"#fef3c7",p:"#e11d48"},pink:{a:"#db2777",s:"#fce7f3",p:"#8b5cf6"}};
 function applyAccent(){
-  var key=(S.settings&&S.settings.accent)||"coral";
-  var ac=ACCENTS[key]||ACCENTS.coral;
+  var key=(S.settings&&S.settings.accent)||"violet";
+  var ac=ACCENTS[key]||ACCENTS.violet;
   var r=document.documentElement.style;
-  r.setProperty("--accent",ac.a);
-  r.setProperty("--accent-soft",ac.s);
-  r.setProperty("--accent-purple",ac.p);
-  r.setProperty("--accent-purple-soft",ac.s);
+  var dark=S.settings&&S.settings.theme==="dark",mix=function(c){return dark?"color-mix(in srgb,"+c+" 72%,white)":c;},soft=dark?"color-mix(in srgb,"+ac.a+" 24%,#141d2e)":ac.s;
+  r=document.body.style;
+  r.setProperty("--accent",mix(ac.a));
+  r.setProperty("--btn",ac.a);
+  r.setProperty("--accent-soft",soft);
+  r.setProperty("--accent-purple",mix(ac.p));
+  r.setProperty("--accent-purple-soft",soft);
 }
 function speakWord(w){
   if(!w)return;
@@ -1538,30 +1753,54 @@ function shortDevice(ua){
   return "Browser";
 }
 function render(){
-  try{document.body.classList.toggle("in-exam",!!run);document.body.classList.remove("in-funnel");chrome();if(page==="home")home();else if(page==="mocks")mocks();else if(page==="writing")writing();else if(page==="speaking")speaking();else if(page==="plan")plan();else if(page==="vocab")vocab();else if(page==="games")games();else if(page==="tools")tools();else if(page==="results")results();else if(page==="profile")profile();else if(page==="quiz")quiz();else if(page==="pricing")pricing();else settings();document.querySelectorAll("[data-page]").forEach(function(b){b.onclick=function(){nav(b.dataset.page);};});
+  try{migrateContent();document.body.classList.toggle("in-exam",!!run);document.body.classList.remove("in-funnel");chrome();if(page==="home")home();else if(page==="mocks")mocks();else if(page==="writing")writing();else if(page==="speaking")speaking();else if(page==="plan")plan();else if(page==="vocab")vocab();else if(page==="games")games();else if(page==="tools")tools();else if(page==="results")results();else if(page==="profile")profile();else if(page==="today")today();else if(page==="xray")xrayPage();else if(page==="pricing")pricing();else settings();
   }catch(err){
     console.error("Alioth render error:",err);
     clearInterval(examTick);run=null;
     document.body.classList.remove("in-exam","in-funnel");
     var v=document.getElementById("view");
-    if(v)v.innerHTML='<section class="error-boundary surface"><span class="eyebrow">ALIOTH · RECOVERY</span><h2>'+esc(L("This section could not be displayed","Не удалось открыть раздел","Bo‘limni ko‘rsatib bo‘lmadi"))+'</h2><p>'+esc(L("Your saved progress is intact. Try reopening this section.","Сохранённый прогресс цел. Попробуйте открыть раздел снова."))+'</p><button class="btn btn-primary" data-action="recover-render">'+esc(L("Reload section","Перезагрузить раздел"))+'</button></section>';
+    if(v)v.innerHTML='<section class="error-boundary surface"><span class="eyebrow">ALIOTH · RECOVERY</span><h2>'+esc(L("This section could not be displayed","Не удалось открыть раздел","Bo‘limni ko‘rsatib bo‘lmadi"))+'</h2><p>'+esc(L("Your saved progress is intact. Try reopening this section.","Сохранённый прогресс цел. Попробуйте открыть раздел снова.","Saqlangan natijalaringiz joyida. Bo‘limni qayta ochib ko‘ring."))+'</p><button class="btn btn-primary" data-action="recover-render">'+esc(L("Reload section","Перезагрузить раздел","Bo‘limni qayta yuklash"))+'</button></section>';
   }
 }
 document.addEventListener("click",function(e){
-  var b=e.target.closest("[data-action]");if(!b)return;var a=b.dataset.action;
+  var b=e.target.closest("[data-action],[data-page]");if(!b)return;
+  if(!b.dataset.action){nav(b.dataset.page);return;}
+  var a=b.dataset.action;
+  if(a==="today-start"){startSession();return;}
+  if(a==="today-kind"){startSession(b.dataset.kind);return;}
+  if(a==="tx-answer"){txAnswer(Number(b.dataset.index));return;}
+  if(a==="tx-check"){var ti=document.getElementById("txInput"),tv=ti?ti.value:ses.val;if(!tv||(tv.trim&&!tv.trim())){toast(L("Write an answer first.","Сначала впишите ответ.","Avval javob yozing."));return;}txAnswer(tv);return;}
+  if(a==="tx-multi"){var mv=Array.isArray(ses.val)?ses.val.slice():[],mi=Number(b.dataset.index),mp=mv.indexOf(mi);if(mp>=0)mv.splice(mp,1);else mv.push(mi);ses.val=mv;b.classList.toggle("on",mp<0);return;}
+  if(a==="tx-reveal"){ses.val=0;today();return;}
+  if(a==="tx-rate"){var wi=ses.items[ses.i],g=Number(b.dataset.grade);reviewWord(wi.id,g);if(g>0)ses.ok++;txNext();return;}
+  if(a==="tx-next"){txNext();return;}
+  if(a==="share-app"){shareApp(b.dataset.kind);return;}
+  if(a==="xr-sel"){xrSelect(Number(b.dataset.index));return;}
+  if(a==="xr-apply"){xrApply(Number(b.dataset.index));return;}
+  if(a==="xr-run"){runXray();return;}
+  if(a==="xr-demo"){xr.ctx=null;S.drafts.xray={text:X.demo,task:"task2"};runXray();S.drafts.xray={text:"",task:"task2"};return;}
+  if(a==="xr-task"){S.drafts.xray=Object.assign({text:""},S.drafts.xray,{task:b.dataset.value});save();xrayPage();return;}
+  if(a==="xr-edit"||a==="xr-back"){xr.view="edit";if(xr.ctx&&wp){page="writing";location.hash="writing";}render();window.scrollTo(0,0);return;}
+  if(a==="eval-ai"){aiWriting();return;}
+  if(a==="eval-speech-ai"){aiSpeech();return;}
+  if(a==="speech-back"){speaking();return;}
+  if(a==="open-skill"){mockFilter=b.dataset.value;nav("mocks");return;}
+  if(a==="onboard-start"){MINI.answers={};miniSaveState('ready');renderMiniReady();window.scrollTo(0,0);return;}
+  if(a==="onboard-essay"){finishOnboarding();nav("xray");return;}
+  if(a==="pick-target"){document.querySelectorAll(".ld-chip").forEach(function(x){x.classList.toggle("on",x===b);x.setAttribute("aria-pressed",String(x===b));});return;}
   if(a==="close"){if(b.classList.contains("modal-backdrop")&&e.target.closest(".modal"))return;modalRoot.innerHTML="";return;}
   if(a==="start-test"){startTest(b.dataset.id);return;}
-  if(a==="resume-test"){startTest(b.dataset.id);return;}
+  if(a==="resume-test"){startTest(b.dataset.id,true);return;}
   if(a==="mock-filter"){mockFilter=b.dataset.value;mocks();return;}
-  if(a==="leave"){if(run&&!confirm("Leave this mock? Answers will not be submitted."))return;clearInterval(examTick);run=null;mocks();return;}
+  if(a==="leave"){saveMockDraft();stopAudio(true);clearInterval(examTick);run=null;document.body.classList.remove("in-exam","qnav-open");mocks();toast(L("Saved. You can resume this mock from Home.","Сохранено. Продолжить можно с главной.","Saqlandi. Bosh sahifadan davom ettirish mumkin."));return;}
   if(a==="back-mocks"){nav("mocks");return;}
   if(a==="answer"){var qa=Number(b.dataset.q);run.answers[qa]=Number(b.dataset.index);saveMockDraft();run.i=qa;var cardA=b.closest(".sheet-q")||b.closest(".pq-mcq")||b.parentElement;if(cardA){cardA.querySelectorAll(".answer-option,.pq-opt").forEach(function(x){x.classList.toggle("chosen",x===b);});}var dq=document.querySelectorAll(".mini-map-dots .question-dot")[qa];if(dq)dq.classList.toggle("answered",true);updateAnsweredCount();return;}
   if(a==="multi-answer"){var qm=Number(b.dataset.q);run.answers[qm]=Array.isArray(run.answers[qm])?run.answers[qm]:[];var curM2=run.answers[qm].slice();var ixM2=Number(b.dataset.index);var posM2=curM2.indexOf(ixM2);if(posM2>=0)curM2.splice(posM2,1);else curM2.push(ixM2);run.answers[qm]=curM2;saveMockDraft();run.i=qm;var cardM=b.closest(".sheet-q")||b.closest(".pq-mcq")||b.parentElement;if(cardM){var optsM=cardM.querySelectorAll(".answer-option,.pq-opt");optsM.forEach(function(x){x.classList.toggle("chosen",curM2.indexOf(Number(x.dataset.index))>=0);});}var dq2=document.querySelectorAll(".mini-map-dots .question-dot")[qm];if(dq2)dq2.classList.toggle("answered",curM2.length>0);updateAnsweredCount();return;}
   if(a==="jump"){document.body.classList.remove("qnav-open");var tJ=cur(),nJ=Number(b.dataset.index);run.i=nJ;var sJ=sec(tJ,nJ);if(sJ!==run.sec){run.sec=sJ;exam();}var rJ=sheetRange(tJ,sJ);var yJ=document.getElementById("q-"+nJ);if(yJ)window.scrollTo(0,Math.max(0,yJ.getBoundingClientRect().top+window.scrollY-180));return;}
   if(a==="jump-section"){var tJ2=cur();run.sec=Number(b.dataset.section);run.i=sheetRange(tJ2,run.sec)[0];if(tJ2.skill==="Listening"){listenPrepStart(run.sec);return;}exam();window.scrollTo(0,0);return;}
-  if(a==="submit"){var ttSub=cur();var n=ttSub.questions.filter(function(qq,jj){return !hasAns(qq,run.answers[jj]);}).length;if(n&&!confirm(n+" unanswered questions. Submit anyway?"))return;finish(false);return;}
+  if(a==="submit"){var ttSub=cur();var n=ttSub.questions.filter(function(qq,jj){return !hasAns(qq,run.answers[jj]);}).length;if(n&&!confirm(L(n+" unanswered questions. Submit anyway?","Без ответа: "+n+". Всё равно завершить?","Javobsiz savollar: "+n+". Baribir yakunlaysizmi?")))return;finish(false);return;}
   if(a==="audio"){playAudio(Number(b.dataset.section));return;}
-  if(a==="review-audio"){var rt=tests.find(function(x){return x.id===b.dataset.id;});if(!rt)return;stopAudio(true);audioFiles=sectionAudioFiles(rt.sections[Number(b.dataset.section)]);audioIdx=0;playAudio(Number(b.dataset.section),rt);return;}
+  if(a==="review-audio"){var rt=tests.find(function(x){return x.id===b.dataset.id;});if(!rt)return;if(audioPlaying){stopAudio(true);return;}playAudio(Number(b.dataset.section),rt);return;}
   if(a==="audio-prev"){audioSkip(-10);return;}
   if(a==="audio-next"){audioSkip(10);return;}
   if(a==="listen-start"){listenPrepFinish();return;}
@@ -1570,7 +1809,7 @@ document.addEventListener("click",function(e){
   if(a==="wcat"){wcat=b.dataset.value;writing();return;}
   if(a==="open-write"){wp=getPrompt(b.dataset.id);if(!wp)return;writeLeft=wp.minutes*60;writeStart=Date.now();writing();return;}
   if(a==="write-back"){clearInterval(writeInt);wp=null;writing();return;}
-  if(a==="clear-draft"){if(confirm("Clear this draft?")){S.drafts[wp.id]={text:""};save();editor();}return;}
+  if(a==="clear-draft"){if(confirm("Clear this draft?")){S.drafts[wp.id]={text:""};save();writing();}return;}
   if(a==="eval-write"){writeScore();return;}
   if(a==="timer"){writeStart=Date.now();writeLeft=wp.minutes*60;clearInterval(writeInt);writeInt=setInterval(function(){writeLeft=Math.max(0,writeLeft-1);var x=document.getElementById("writeClock");if(x)x.textContent=clock(writeLeft);updateWritePace();if(writeLeft===0){clearInterval(writeInt);toast("Writing time is up. Your draft is saved.");}},1000);b.textContent="Timer running";return;}
   if(a==="full-next"){fullStep=Math.min(2,fullStep+1);speaking();return;}
@@ -1591,13 +1830,8 @@ document.addEventListener("click",function(e){
   if(a==="challenge-speak"){challengePhase("speak");return;}
   if(a==="challenge-new"){startChallenge();return;}
   if(a==="back-games"){clearInterval(gameTick);game=null;games();return;}
-  if(a==="quiz-ans"){quizAns(Number(b.dataset.index));return;}
-  if(a==="quiz-back"){if(QUIZ_STEP>0){QUIZ_STEP--;}quiz();return;}
-  if(a==="quiz-next"){quizNext();return;}
   if(a==="plan-get-access"){planGetAccess();return;}
   if(a==="sale-enter"){planLoading();return;}
-  if(a==="my-plan"){if(localStorage.getItem('fp.funnel')==='v2'){planResult();return;}QUIZ_STEP=0;QUIZ_ANS={};quiz();return;}
-  if(a==="pricing-buy"){if(server||localStorage.getItem('fp.session')){toast(L("Online payment is being connected — the prices on the pricing page are full and final, and nothing is charged yet.","Онлайн-оплата подключается — цены на странице тарифов полные и окончательные, списание пока не производится.","Onlayn to‘lov ulanmoqda — tariflar sahifasidagi narxlar to‘liq va yakuniy, hozircha pul yechilmaydi."));}else{showAuthGate("register");}return;}
   if(a==="game-nytree"){startNYTree();return;}
   if(a==="nytree-answer"){nytreeAnswer(Number(b.dataset.index));return;}
   if(a==="game-colloc"){startColloc();return;}
@@ -1620,20 +1854,12 @@ document.addEventListener("click",function(e){
     }catch(e){}
     return;
   }
-  if(a==="onboard-next"){
-    var nm=(document.getElementById('quizName')||{}).value||"";
-    nm=String(nm).trim();
-    if(nm.length<2){toast(L("Enter your name or skip it — you can add it later in Profile.","Введите имя или пропустите — добавите позже в профиле.","Ismingizni kiriting yoki o‘tkazib yuboring."));return;}
-    MINI.name=nm;MINI.answers={};miniSaveState('ready');renderMiniReady();return;
-  }
-  if(a==="onboard-skip"){MINI.name="";MINI.answers={};miniSaveState('ready');renderMiniReady();return;}
-  if(a==="mini-start"){MINI.answers={};MINI.startedAt=Date.now();miniSaveState('mock');renderMiniMock();return;}
-  if(a==="mini-skip"){finishOnboarding();page="home";location.hash="home";render();return;}
+  if(a==="mini-start"){saveGoal();MINI.answers={};MINI.startedAt=Date.now();miniSaveState('mock');renderMiniMock();return;}
+  if(a==="mini-skip"){if(document.getElementById("obDate"))saveGoal();finishOnboarding();page="home";location.hash="home";render();return;}
   if(a==="mini-play"){miniPlayToggle();return;}
   if(a==="mini-ans"){var mq=Number(b.dataset.q);MINI.answers[mq]=Number(b.dataset.index);miniSaveState('mock');document.querySelectorAll(".pq-opt[data-q=\""+mq+"\"]").forEach(function(x){x.classList.toggle("chosen",x===b);});miniUpdateCount();return;}
   if(a==="mini-submit"){finishMini();return;}
   if(a==="qnav-toggle"){var open=document.body.classList.toggle('qnav-open');b.setAttribute('aria-expanded',String(open));return;}
-  if(a==="welcome-go"){modalRoot.innerHTML="";nav(b.dataset.page);return;}
   if(a==="recover-render"){page="home";location.hash="home";render();return;}
   if(a==="oauth-apple"){startApple();return;}
   if(a==="oauth-google"){startGoogle();return;}
@@ -1654,7 +1880,7 @@ document.addEventListener("click",function(e){
   if(a==="export-data"){exportBackup();return;}
   if(a==="import-data"){var fi=document.getElementById("importFile");if(fi)fi.click();return;}
   if(a==="mistake-delete"){if(S.mistakes&&S.mistakes[Number(b.dataset.index)]){S.mistakes.splice(Number(b.dataset.index),1);save();results();}return;}
-  if(a==="mistake-clear"){if(confirm(L("Clear all saved mistakes?","Очистить все ошибки?"))){S.mistakes=[];save();results();}return;}
+  if(a==="mistake-clear"){if(confirm(L("Clear all saved mistakes?","Очистить все ошибки?","Barcha saqlangan xatolar o‘chirilsinmi?"))){S.mistakes=[];save();results();}return;}
   if(a==="clear-data"){if(confirm("Clear this browser's profile, drafts and attempts?")){S=fresh();localStorage.removeItem(KEY);save();render();toast("Local data cleared.");}return;}
   if(a==="auth-gate-mode"){renderGateMode(b.dataset.value);return;}
   if(a==="signout-local"){flushSave().then(function(){localStorage.removeItem('fp.session');server=false;csrf="";account="";admin=false;modalRoot.innerHTML="";render();toast("Signed out.");showAuthGate("register");});return;}
@@ -1662,9 +1888,13 @@ document.addEventListener("click",function(e){
   if(a==="account"){accountModal();return;}
   if(a==="auth-mode"){renderAuthMode(b.dataset.value);return;}
   if(a==="signout"){flushSave().then(function(){return serverFetch("/api/logout",{method:"POST",headers:{"X-CSRF-Token":csrf}}).catch(function(){});}).finally(function(){server=false;ai=false;csrf="";account="";admin=false;localStorage.removeItem('fp.session');modalRoot.innerHTML="";render();showAuthGate("register");});return;}
-  if(a==="calc-band"){var l=Number(document.getElementById("calcL").value||0),r=Number(document.getElementById("calcR").value||0),w=Number(document.getElementById("calcW").value||0),s=Number(document.getElementById("calcS").value||0);var avg=((l/40*9)+(r/40*9)+w+s)/4;document.getElementById("calcResult").textContent="Estimated overall band: "+Math.round(avg*2)/2;return;}
-  if(a==="calc-listening"){var n=Number(document.getElementById("calcListening").value||0);var b=bandRaw(n);document.getElementById("calcListeningResult").textContent="Estimated Listening band: "+b;return;}
-  if(a==="calc-reading"){var n=Number(document.getElementById("calcReading").value||0);var b=bandRaw(n);document.getElementById("calcReadingResult").textContent="Estimated Reading band: "+b;return;}
+  if(a==="calc-band"||a==="calc-listening"||a==="calc-reading"){
+    var val=function(id,max){var x=(document.getElementById(id)||{}).value;return x===""||x==null||Number(x)<0||Number(x)>max?null:Number(x);};
+    var bad=L("Fill in every field with a valid number.","Заполните все поля корректными числами.","Barcha maydonlarni to‘g‘ri to‘ldiring."),out;
+    if(a==="calc-band"){var l=val("calcL",40),rr=val("calcR",40),w=val("calcW",9),sp=val("calcS",9);out=[l,rr,w,sp].indexOf(null)>=0?bad:(function(x,y){return "Listening "+x.toFixed(1)+", Reading "+y.toFixed(1)+". "+L("Overall: ","Общий: ","Umumiy: ")+(Math.round((x+y+w+sp)/4*2)/2).toFixed(1);})(bandRaw(l),bandRaw(rr,true));document.getElementById("calcResult").textContent=out;}
+    else{var id=a==="calc-listening"?"calcListening":"calcReading",n=val(id,40);document.getElementById(id+"Result").textContent=n===null?bad:bandRaw(n,a==="calc-reading").toFixed(1);}
+    return;
+  }
   if(a==="vocab-add"){var word=document.getElementById("vocabWord").value.trim(),trans=document.getElementById("vocabTrans").value.trim(),ex=document.getElementById("vocabEx").value.trim();if(!word)return;S.vocab.push({id:"v"+Date.now(),word:word,translation:trans,example:ex,level:0,nextReview:Date.now(),lastReview:null});save();document.getElementById("vocabWord").value="";document.getElementById("vocabTrans").value="";document.getElementById("vocabEx").value="";vocab();return;}
   if(a==="vocab-rate"){reviewWord(b.dataset.id,Number(b.dataset.grade));vocab();return;}
   if(a==="vocab-review"){reviewWord(b.dataset.id,2);vocab();return;}
@@ -1677,11 +1907,14 @@ document.addEventListener("click",function(e){
     generatePlanDays(tg,dt,mn);plan();return;}
 });
 document.addEventListener("keydown",function(e){
-  if(e.key==="Enter"&&(e.target.id==="quizName"||e.target.id==="quizEmail")){e.preventDefault();quizNext();return;}
+  if(e.key!=="Enter")return;
+  var go=e.target.id==="quizName"?'[data-action="mini-start"]':e.target.id==="txInput"?'[data-action="tx-check"]':"";
+  if(go){e.preventDefault();var gb=document.querySelector(go);if(gb)gb.click();}
 });
 document.addEventListener("input",function(e){
   if(e.target.classList&&e.target.classList.contains("pq-blank")&&e.target.dataset.miniQ!==undefined){MINI.answers[Number(e.target.dataset.miniQ)]=e.target.value;miniSaveState('mock');miniUpdateCount();return;}
-  if(e.target.classList&&e.target.classList.contains("fill-answer")&&run){var qf=Number(e.target.dataset.q);run.answers[qf]=e.target.value;saveMockDraft();var df=document.querySelectorAll(".mini-map-dots .question-dot")[qf];if(df)df.classList.toggle("answered",String(e.target.value).trim()!=="");updateAnsweredCount();return;}
+  if(e.target.classList&&e.target.classList.contains("fill-answer")&&run){var qf=Number(e.target.dataset.q);run.answers[qf]=parseSheet(cur().questions[qf],e.target.value);saveMockDraft();var df=document.querySelectorAll(".mini-map-dots .question-dot")[qf];if(df)df.classList.toggle("answered",String(e.target.value).trim()!=="");updateAnsweredCount();return;}
+  if(e.target.id==="xrText"){S.drafts.xray=Object.assign({task:"task2"},S.drafts.xray,{text:e.target.value,updated:new Date().toISOString()});clearTimeout(essaySaveT);essaySaveT=setTimeout(save,600);var xc=document.getElementById("xrCount");if(xc)xc.textContent=wc(e.target.value);return;}
   if(e.target.id==="essay"&&wp){var d=S.drafts[wp.id]||{text:""};d.text=e.target.value;d.updated=new Date().toISOString();S.drafts[wp.id]=d;clearTimeout(essaySaveT);essaySaveT=setTimeout(save,600);var x=document.getElementById("wordCount");if(x)x.textContent=wc(d.text);updateWritePace();}
   if(e.target.id==="writeSearch"||e.target.id==="cueSearch"){
     var id=e.target.id,val=e.target.value,pos=e.target.selectionStart;
@@ -1692,7 +1925,7 @@ document.addEventListener("input",function(e){
     },220);
   }
 });
-document.addEventListener("change",function(e){if(e.target.classList&&e.target.classList.contains("pq-select")&&run){var qn=Number(e.target.dataset.q);run.answers[qn]=Number(e.target.value);saveMockDraft();return;} if(e.target.id==="essay"){clearTimeout(essaySaveT);save();}if(e.target.id==="topicSelect"){ci=Number(e.target.value);speaking();}if(e.target.id==="photoInput"&&e.target.files&&e.target.files[0])readPhotoFile(e.target.files[0]);if(e.target.id==="importFile"&&e.target.files&&e.target.files[0])importBackup(e.target.files[0]);});
+document.addEventListener("change",function(e){if(e.target.classList&&e.target.classList.contains("pq-select")&&run){var qn=Number(e.target.dataset.q);run.answers[qn]=e.target.value===""?null:Number(e.target.value);saveMockDraft();updateAnsweredCount();return;} if(e.target.id==="essay"){clearTimeout(essaySaveT);save();}if(e.target.id==="topicSelect"){ci=Number(e.target.value);speaking();}if(e.target.id==="photoInput"&&e.target.files&&e.target.files[0])readPhotoFile(e.target.files[0]);if(e.target.id==="importFile"&&e.target.files&&e.target.files[0])importBackup(e.target.files[0]);});
 document.addEventListener("submit",function(e){
   if(e.target.id==="profileForm"){e.preventDefault();var f=new FormData(e.target);S.profile={name:String(f.get("name")||"").trim(),target:f.get("target"),level:f.get("level"),date:f.get("date"),minutes:Number(f.get("minutes")),photo:(pendingPhoto!==null?pendingPhoto:(((S.profile||{}).photo)||""))};if(currentLocalUser())updateLocalUser({photo:S.profile.photo,name:S.profile.name});pendingPhoto=null;save();toast("Profile saved.");nav("home");}
   if(e.target.id==="accountForm"){e.preventDefault();saveAccount(e.target);}
@@ -1702,7 +1935,7 @@ document.getElementById("themeToggle").onclick=function(){S.settings.theme=S.set
 document.getElementById("accountButton").onclick=dataDrawer;
 document.getElementById("sidebarToggle").onclick=function(){var x=document.body.classList.toggle("sidebar-collapsed");this.setAttribute("aria-expanded",String(!x));this.textContent=x?"›":"‹";};
 window.addEventListener("beforeunload",function(e){if(unsavedWork()){e.preventDefault();e.returnValue="";}});
-window.addEventListener("hashchange",function(){if(!guardLeave()){history.replaceState(null,"",""+(page?"#"+page:""));return;}var p=location.hash.slice(1);if(["home","mocks","writing","speaking","plan","vocab","games","tools","results","profile","quiz","plan","pricing","settings"].indexOf(p)>=0){page=p;run=null;clearInterval(examTick);clearInterval(gameTick);clearInterval(pricingTick);clearInterval(planLoadTick);clearInterval(saleTick);render();}});
+window.addEventListener("hashchange",function(){if(!guardLeave()){history.replaceState(null,"",""+(page?"#"+page:""));return;}var p=location.hash.slice(1);if(["home","mocks","writing","speaking","plan","vocab","games","tools","results","profile","today","xray","pricing","settings"].indexOf(p)>=0){if(p===page&&!run)return;stopAudio(true);page=p;run=null;clearInterval(examTick);clearInterval(gameTick);clearInterval(pricingTick);clearInterval(planLoadTick);clearInterval(saleTick);render();}});
 function localUsers(){try{return JSON.parse(localStorage.getItem('fp.users')||'{}');}catch(e){return {};}}
 function saveLocalUsers(u){try{localStorage.setItem('fp.users',JSON.stringify(u));}catch(e){}}
 function currentLocalUser(){var em=localStorage.getItem('fp.session');if(!em)return null;var u=localUsers()[em];return u?Object.assign({email:em},u):null;}
@@ -1713,7 +1946,7 @@ function avatarInner(p){var lu=currentLocalUser(),ph=(lu&&lu.photo)||(p&&p.photo
 function readPhotoFile(file){var rd=new FileReader();rd.onload=function(){var img=new Image();img.onload=function(){var max=256,sc=Math.min(1,max/Math.max(img.width||1,img.height||1)),cv=document.createElement("canvas");cv.width=Math.max(1,Math.round((img.width||1)*sc));cv.height=Math.max(1,Math.round((img.height||1)*sc));cv.getContext("2d").drawImage(img,0,0,cv.width,cv.height);var data=cv.toDataURL("image/jpeg",0.85);pendingPhoto=data;if(S.profile){S.profile.photo=data;save();}updateLocalUser({photo:data});var av=document.getElementById("profileAvatar");if(av)av.innerHTML='<img src="'+data+'" alt="">';chrome();var av2=document.getElementById("profileAvatar");if(av2)av2.innerHTML='<img src="'+data+'" alt="">';};img.src=String(rd.result||"");};rd.readAsDataURL(file);}
 function authGateHTML(mode){
   var create=mode!=="login";
-  return '<div class="modal-backdrop auth-gate"><section class="modal auth-gate-card"><img class="auth-logo-img" src="assets/alioth-logo.png" alt="Alioth logo"><p class="eyebrow">ALIOTH \u00b7 BY SELVARO</p><h2>'+L("Welcome to Alioth","\u0414\u043e\u0431\u0440\u043e \u043f\u043e\u0436\u0430\u043b\u043e\u0432\u0430\u0442\u044c \u0432 Alioth","Aliothga xush kelibsiz")+'</h2><p class="modal-lead">'+L("Create an account with your email and a password to save your personal plan, progress and results.","Создайте аккаунт с email и паролем — персональный план и прогресс сохранятся.","Email va parol bilan hisob yarating — shaxsiy reja va natijalar saqlanadi.")+'</p><div class="account-tabs"><button class="'+(create?"active":"")+'" data-action="auth-gate-mode" data-value="register">'+L("Create account","\u0421\u043e\u0437\u0434\u0430\u0442\u044c \u0430\u043a\u043a\u0430\u0443\u043d\u0442","Hisob yaratish")+'</button><button class="'+(!create?"active":"")+'" data-action="auth-gate-mode" data-value="login">'+L("Sign in","\u0412\u043e\u0439\u0442\u0438","Kirish")+'</button></div><form id="gateForm" data-mode="'+(create?"register":"login")+'"><label>Email<input name="email" type="email" required placeholder="you@gmail.com" value="'+esc(QUIZ_ANS[1]||(S.profile&&S.profile.email)||"")+'"></label><label>'+L("Password (min. 9 characters)","\u041f\u0430\u0440\u043e\u043b\u044c (\u043c\u0438\u043d. 9 \u0441\u0438\u043c\u0432\u043e\u043b\u043e\u0438)","Parol (kamida 9 belgi)")+'<input name="password" type="password" minlength="9" required></label><button class="btn btn-primary full-width" id="gateSubmit">'+(create?L("Create account \u2192","\u0421\u043e\u0437\u0434\u0430\u0442\u044c \u0430\u043a\u043a\u0430\u0443\u043d\u0442 \u2192","Hisob yaratish \u2192"):L("Sign in \u2192","\u0412\u043e\u0439\u0442\u0438 \u2192","Kirish \u2192"))+'</button></form><button type="button" class="link-button" data-action="close" style="display:block;margin:10px auto 0">← Назад</button></form><p class="fine-print">'+L("By selvaro \u00b7 Accounts and results are saved on the server.","By selvaro \u00b7 \u0410\u043a\u043a\u0430\u0443\u043d\u0442 \u0438 \u0440\u0435\u0437\u0443\u043b\u044c\u0442\u0430\u0442\u044b \u0441\u043e\u0445\u0440\u0430\u043d\u044f\u044e\u0442\u0441\u044f \u043d\u0430 \u0441\u0435\u0440\u0432\u0435\u0440\u0435.","By selvaro \u00b7 Hisob va natijalar serverda saqlanadi.")+'</p></section></div>';
+  return '<div class="modal-backdrop auth-gate"><section class="modal auth-gate-card"><img class="auth-logo-img" src="assets/alioth-logo.png" alt="Alioth logo"><p class="eyebrow">ALIOTH \u00b7 BY SELVARO</p><h2>'+L("Welcome to Alioth","\u0414\u043e\u0431\u0440\u043e \u043f\u043e\u0436\u0430\u043b\u043e\u0432\u0430\u0442\u044c \u0432 Alioth","Aliothga xush kelibsiz")+'</h2><p class="modal-lead">'+L("Create an account with your email and a password to save your personal plan, progress and results.","Создайте аккаунт с email и паролем — персональный план и прогресс сохранятся.","Email va parol bilan hisob yarating — shaxsiy reja va natijalar saqlanadi.")+'</p><div class="account-tabs"><button class="'+(create?"active":"")+'" data-action="auth-gate-mode" data-value="register">'+L("Create account","\u0421\u043e\u0437\u0434\u0430\u0442\u044c \u0430\u043a\u043a\u0430\u0443\u043d\u0442","Hisob yaratish")+'</button><button class="'+(!create?"active":"")+'" data-action="auth-gate-mode" data-value="login">'+L("Sign in","\u0412\u043e\u0439\u0442\u0438","Kirish")+'</button></div><form id="gateForm" data-mode="'+(create?"register":"login")+'"><label>Email<input name="email" type="email" required placeholder="you@gmail.com" value="'+esc(QUIZ_ANS[1]||(S.profile&&S.profile.email)||"")+'"></label><label>'+L("Password (min. 9 characters)","\u041f\u0430\u0440\u043e\u043b\u044c (\u043c\u0438\u043d. 9 \u0441\u0438\u043c\u0432\u043e\u043b\u043e\u0438)","Parol (kamida 9 belgi)")+'<input name="password" type="password" minlength="9" required></label><button class="btn btn-primary full-width" id="gateSubmit">'+(create?L("Create account \u2192","\u0421\u043e\u0437\u0434\u0430\u0442\u044c \u0430\u043a\u043a\u0430\u0443\u043d\u0442 \u2192","Hisob yaratish \u2192"):L("Sign in \u2192","\u0412\u043e\u0439\u0442\u0438 \u2192","Kirish \u2192"))+'</button></form><button type="button" class="link-button" data-action="close" style="display:block;margin:10px auto 0">'+L("Not now","Не сейчас","Hozir emas")+'</button><p class="fine-print">'+L("By selvaro \u00b7 Accounts and results are saved on the server.","By selvaro \u00b7 \u0410\u043a\u043a\u0430\u0443\u043d\u0442 \u0438 \u0440\u0435\u0437\u0443\u043b\u044c\u0442\u0430\u0442\u044b \u0441\u043e\u0445\u0440\u0430\u043d\u044f\u044e\u0442\u0441\u044f \u043d\u0430 \u0441\u0435\u0440\u0432\u0435\u0440\u0435.","By selvaro \u00b7 Hisob va natijalar serverda saqlanadi.")+'</p></section></div>';
 }
 function showAuthGate(mode){root.innerHTML=authGateHTML(mode||"register");}
 function renderGateMode(m){var f=document.getElementById("gateForm");if(f)f.dataset.mode=m;var b=document.getElementById("gateSubmit");if(b)b.textContent=m==="login"?L("Sign in \u2192","\u0412\u043e\u0439\u0442\u0438 \u2192","Kirish \u2192"):L("Create account \u2192","\u0421\u043e\u0437\u0434\u0430\u0442\u044c \u0430\u043a\u043a\u0430\u0443\u043d\u0442 \u2192","Hisob yaratish \u2192");document.querySelectorAll(".account-tabs button").forEach(function(x){x.classList.toggle("active",x.dataset.value===m);});}
@@ -1746,7 +1979,7 @@ function dataDrawer(){
 }
 function unsavedWork(){
   if(run)return t('status.leaveMock');
-  if(wp){var d=S.drafts[wp.id]||{text:""};if(wc(d.text)>0||writeInt)return t('guard.writing');}
+  if(wp){var d=S.drafts[wp.id]||{text:""};if(writeInt)return t('guard.writing');}
   if((rec&&rec.state==="recording")||blob)return t('guard.speaking');
   return null;
 }
@@ -1776,7 +2009,7 @@ async function oauthFinish(provider,payload){
     server=true;csrf=x.csrf;account=x.user.email;admin=!!(x.user&&x.user.admin);ai=!!(x.features&&x.features.aiEvaluation);
     localStorage.removeItem('fp.session');
     var local=S;S=Object.assign(fresh(),x.data||{});
-    S.settings=Object.assign({theme:"light",accent:"coral",dailyGoal:20},S.settings||{});
+    S.settings=Object.assign({theme:"light",accent:"violet",dailyGoal:20},S.settings||{});
     var sa=Array.isArray(S.attempts)?S.attempts:[],la=Array.isArray(local.attempts)?local.attempts:[];
     if(la.length>sa.length)S.attempts=la;
     if((!S.profile||!S.profile.name)&&local.profile)S.profile=local.profile;
@@ -1817,25 +2050,6 @@ function oauthProvidersHTML(){
 function initOAuthButtons(){
   if(oauthIds().google)loadScriptOnce('https://accounts.google.com/gsi/client',renderGoogleButton);
 }
-function welcomeBackModal(){
-  if(localStorage.getItem('fp.funnel')!=='v2')return;
-  if(page!=="home"||run)return;
-  try{if(sessionStorage.getItem('fp.welcomed'))return;sessionStorage.setItem('fp.welcomed','1');}catch(e){}
-  var p=S.profile||{},name=p.name||"",target=p.target||"—";
-  var days=p.date?Math.max(0,Math.ceil((new Date(p.date+"T00:00:00")-new Date())/86400000)):null;
-  var planDays=(S.plan&&S.plan.days||[]).length;
-  var title=L(name?"Welcome back, "+name+".":"Welcome to Alioth.","С возвращением"+(name?", "+name+".":"."),"Xush kelibsiz"+(name?", "+name+".":"."));
-  var lead=L(
-    "Your IELTS workspace is ready · target band "+target+(days!==null?" · "+days+" days to exam":"")+(planDays?" · "+planDays+" study days planned":""),
-    "Ваше пространство IELTS готово · цель "+target+(days!==null?" · до экзамена "+days+" дн.":"")+(planDays?" · план на "+planDays+" дн.":""),
-    "IELTS maydoningiz tayyor · maqsad "+target+(days!==null?" · imtihongacha "+days+" kun":"")+(planDays?" · "+planDays+" kunlik reja":"")
-  );
-  modal(title,'<div class="welcome-card"><div class="welcome-hero"><span class="avatar avatar-lg" id="welcomeAvatar">'+avatarInner(p)+'</span><div><span class="eyebrow">ALIOTH · @ALIOTH BY SELVARO</span><h3>'+esc(name||L("Your profile","Ваш профиль","Profilingiz"))+'</h3><p>'+esc(lead)+'</p></div></div>'
-    +'<div class="welcome-stats"><div><span>'+L("TARGET BAND","ЦЕЛЕВОЙ БАНД","MAQSAD BALL")+'</span><b>'+esc(target)+'</b></div><div><span>'+L("STUDY PLAN","УЧЕБНЫЙ ПЛАН","O‘QUV REJA")+'</span><b>'+(planDays||"—")+'</b></div></div>'
-    +'<div class="welcome-actions"><button class="btn btn-primary full-width" data-action="welcome-go" data-page="home">'+L("Continue practice →","Продолжить практику →","Mashqni davom ettirish →")+'</button>'
-    +'<button class="btn btn-outline full-width" data-action="welcome-go" data-page="plan">'+L("Open Study Plan →","Открыть Study Plan →","Study Plan ni ochish →")+'</button>'
-    +(name?'':'<button class="link-button" data-action="welcome-go" data-page="profile">'+L("Set your name →","Указать имя →","Ismingizni kiriting →")+'</button>')+'</div></div>');
-}
 function accountModal(){
   if(server){modal(t('accountV2.connected'),'<p>'+t('accountV2.cloudBody')+' <b>'+esc(account)+'</b>. '+t('accountV2.cloudNote')+'</p><p class="fine-print">'+t('status.savedAt')+': <b>'+esc(savedLabel())+'</b></p><button class="btn btn-outline" data-action="signout">'+t('accountV2.signOut')+'</button>');return;}
   var luAcc=currentLocalUser();
@@ -1862,16 +2076,7 @@ async function serverAuthSubmit(form,isGate){
     if(!r.ok)throw new Error(x.error||"Could not connect");
     csrf=x.csrf;account=x.user.email;admin=!!(x.user&&x.user.admin);ai=!!(x.features&&x.features.aiEvaluation);server=true;
     localStorage.removeItem('fp.session');
-    var local=S;
-    S=Object.assign(fresh(),x.data||{});
-    S.settings=Object.assign({theme:"light"},S.settings||{});
-    var srvAttempts=Array.isArray(S.attempts)?S.attempts:[];
-    var locAttempts=Array.isArray(local.attempts)?local.attempts:[];
-    if(srvAttempts.length>=locAttempts.length&&srvAttempts.length>0){ /* server copy wins */ }
-    else if(locAttempts.length>srvAttempts.length){ S.attempts=locAttempts; }
-    if((!S.profile||!S.profile.name)&&local.profile)S.profile=local.profile;
-    if(!S.drafts||!Object.keys(S.drafts).length)S.drafts=local.drafts;
-    if(!S.vocab||!S.vocab.length)S.vocab=local.vocab;
+    mergeServerState(x.data||{},true);
     save();modalRoot.innerHTML="";toast(L("Welcome! Account created \u2713","\u0414\u043e\u0431\u0440\u043e \u043f\u043e\u0436\u0430\u043b\u043e\u0432\u0430\u0442\u044c! \u0410\u043a\u043a\u0430\u0443\u043d\u0442 \u0441\u043e\u0437\u0434\u0430\u043d \u2713","Xush kelibsiz! Hisob yaratildi \u2713"));render();
   }catch(e){toast(e.message||"Could not connect to server.");if(b)b.disabled=false;}
 }
@@ -1898,91 +2103,58 @@ function listenStatus(msg){
   var el=document.getElementById("listenStatus");if(el&&msg)el.textContent=msg;
   var bar=document.getElementById("lpBar");
   if(bar&&audioObj&&audioObj.duration)bar.style.width=Math.min(100,Math.round((audioObj.currentTime||0)/audioObj.duration*100))+"%";
-  var main=document.querySelector('[data-action="audio"].lp-main');
-  if(main)main.textContent=(audioPlaying?"⏸ Stop":"▶ Play");
+  var main=document.querySelector('[data-action="audio"].lp-main,.tx-audio .lp-main');
+  if(main)main.textContent=(audioPlaying?"■ "+L("Stop","Стоп","To‘xtatish"):"▶ "+L("Play","Слушать","Tinglash"));
 }
-function playAudio(i,tOverride){
-  var t=tOverride||cur(),s2=t&&t.sections[i];
-  if(!s2){toast("Audio is not available for this section.");return;}
+function audioProbe(f){
+  if(audioBase!==null)return Promise.resolve();
+  return fetch("audio/"+f,{method:"HEAD",cache:"no-store"}).then(function(r){audioBase=r.ok?"audio/":"";}).catch(function(){audioBase="";});
+}
+/* One file plays at a time: the next part starts only on ended, on a load error, or when playback has been stuck for 20 s. */
+function playAudio(i,review){
+  var t=review||cur(),s2=t&&t.sections[i];
+  if(!s2){toast(L("Audio is not available for this section.","Для этой секции нет аудио.","Bu bo‘lim uchun audio yo‘q."));return;}
   if(audioPlaying){stopAudio(false);return;}
   if(window.speechSynthesis)speechSynthesis.cancel();
-  var btn=document.querySelector('[data-action="audio"][data-section="'+i+'"]');
-  var mySeq=++audioSeq;
-  function setBtn(txt,sub){
-    if(!btn)return;btn.disabled=false;
-    var bEl=btn.querySelector("b");if(bEl)bEl.textContent=txt;
-    var sm=btn.querySelector("small");if(sm)sm.textContent=sub;
+  var mySeq=++audioSeq,a=new Audio(),triedAlt=false,cur1="",last=0,still=0;
+  function live(){return audioPlaying&&mySeq===audioSeq;}
+  audioPlaying=true;audioObj=a;audioIdx=0;
+  audioFiles=sectionAudioFiles(s2).map(function(f){return f.replace(/^audio\//,"");});
+  clearTimeout(audioTimer);clearTimeout(audioMidTimer);clearTimeout(audioPreTimer);
+  /* Unlock the element inside the tap: Safari can refuse a play() that first happens after a pause or a network check. */
+  a.muted=true;a.src=(audioBase||"")+audioFiles[0];var un=a.play();if(un&&un.catch)un.catch(function(){});
+  function start(src){
+    a.muted=false;last=0;still=0;a.src=src;
+    var p=a.play();
+    if(p&&p.catch)p.catch(function(e){if(live()&&e&&e.name==="NotAllowedError"){stopAudio(true);listenStatus(L("Your browser blocked the sound. Press Play again.","Браузер заблокировал звук. Нажмите «Слушать» ещё раз.","Brauzer ovozni blokladi. Yana bosing."));}});
   }
-  audioPlaying=true;
-  audioFiles=sectionAudioFiles(s2);
-  audioIdx=0;
-  if(audioBase===null&&audioFiles.length){var probeF=audioFiles[0].replace(/^audio\//,"");audioBase="";try{fetch("audio/"+probeF,{method:"HEAD",cache:"no-store"}).then(function(r){audioBase=r.ok?"audio/":"";}).catch(function(){});}catch(e){}}
-  if(audioTimer)clearTimeout(audioTimer);
-  if(audioMidTimer)clearTimeout(audioMidTimer);
-  if(audioPreTimer)clearTimeout(audioPreTimer);
   function step(){
-    if(!audioPlaying||mySeq!==audioSeq)return;
-    if(audioIdx>=audioFiles.length){
-      audioPlaying=false;
-      setBtn("Play section "+(i+1),"Natural voice \u00b7 tap Play to replay");
-      listenStatus("Section finished. You can replay it or move to the next part.");
-      return;
-    }
-    var f=audioFiles[audioIdx++];
-    var a=new Audio();
-    a.preload="auto";
-    audioObj=a;
-    var done=false;
-    function fin(){
-      if(done)return;done=true;
-      if(!audioPlaying||mySeq!==audioSeq)return;
-      if(audioIdx>=audioFiles.length){
-        audioTimer=setTimeout(step,180);
-      }else if(audioIdx===Math.ceil(audioFiles.length/2)){
-        audioTimer=setTimeout(step,180);
-      }else{
-        audioTimer=setTimeout(step,180);
-      }
-    }
-    a.onended=function(){
-      if(!audioPlaying||mySeq!==audioSeq){fin();return;}
-      if(audioIdx===Math.ceil(audioFiles.length/2)&&audioIdx<audioFiles.length){
-        listenStatus("Pause \u2014 read the remaining questions ("+audioFiles.length+" parts in total).");
-        audioMidTimer=setTimeout(function(){
-          if(!audioPlaying||mySeq!==audioSeq)return;
-          listenStatus("Audio continues\u2026");
-          fin();
-        },20000);
-      }else{
-        fin();
-      }
-    };
-    var triedAlt=false;
-    a.onerror=function(){if(!triedAlt&&f.indexOf("audio/")!==0){triedAlt=true;a.src=f;try{a.load();}catch(e){fin();}return;}fin();};
-    a.oncanplaythrough=function(){
-      if(!audioPlaying||mySeq!==audioSeq){fin();return;}
-      try{
-        var pr=a.play();
-        if(pr&&pr.catch)pr.catch(function(){});
-      }catch(e){}
-      var est=(a.duration&&isFinite(a.duration)?a.duration*1000+1500:9000);
-      setTimeout(fin,est);
-    };
-    a.src=f.indexOf("audio/")===0?f:((audioBase||"")+f);
-    try{a.load();}catch(e){fin();}
-    setTimeout(function(){
-      if(done)return;
-      try{var pr2=a.play();if(pr2&&pr2.catch)pr2.catch(function(){});}catch(e){}
-      setTimeout(fin,9000);
-    },1800);
+    if(!live())return;
+    if(audioIdx>=audioFiles.length){audioPlaying=false;clearInterval(guard);audioObj=null;listenStatus(L("Section finished.","Секция закончилась.","Bo‘lim tugadi."));return;}
+    cur1=audioFiles[audioIdx++];triedAlt=false;
+    listenStatus(L("Audio is playing…","Идёт запись…","Audio ketmoqda…"));start((audioBase||"")+cur1);
   }
-  if(btn){btn.disabled=false;var bEl0=btn.querySelector("b");if(bEl0)bEl0.textContent="Playing\u2026 tap to stop";}
-  listenStatus("Reading time \u2014 look through the questions on this sheet\u2026");
-  audioPreTimer=setTimeout(function(){
-    if(!audioPlaying||mySeq!==audioSeq)return;
-    listenStatus("Audio is playing\u2026 tap the button to stop.");
-    step();
-  },20000);
+  function next(){
+    if(!live())return;
+    if(!review&&audioIdx===Math.ceil(audioFiles.length/2)&&audioIdx<audioFiles.length){
+      listenStatus(L("Pause: read the remaining questions.","Пауза: прочитайте оставшиеся вопросы.","Pauza: qolgan savollarni o‘qing."));
+      audioMidTimer=setTimeout(step,20000);
+    }else audioTimer=setTimeout(step,250);
+  }
+  a.onended=function(){if(!a.muted)next();};
+  a.onerror=function(){
+    if(!live()||a.muted||!cur1)return;
+    if(!triedAlt){triedAlt=true;start(audioBase==="audio/"?cur1:"audio/"+cur1);return;}
+    listenStatus(L("Part of the audio did not load.","Часть аудио не загрузилась.","Audioning bir qismi yuklanmadi."));next();
+  };
+  a.ontimeupdate=function(){if(live()&&!a.muted){var bar=document.getElementById("lpBar");if(bar&&a.duration)bar.style.width=Math.min(100,a.currentTime/a.duration*100)+"%";}};
+  var guard=setInterval(function(){
+    if(!live()){clearInterval(guard);return;}
+    if(!cur1||a.ended||a.muted)return;
+    if(a.currentTime!==last){last=a.currentTime;still=0;return;}
+    if(++still===20){still=0;cur1="";a.pause();next();}
+  },1000);
+  audioProbe(audioFiles[0]).then(step);
 }
 function stopAudio(silent){
   audioSeq++;
@@ -2002,7 +2174,8 @@ function stopAudio(silent){
   }
 }
 function aiHelp(){modal("Enable full AI feedback",'<p class="modal-lead">On this public site the built-in checker works instantly. For full AI feedback you can paste a personal OpenAI key in Settings (stored only in this browser), or run the local server with OPENAI_API_KEY=your-key.</p><div class="setup-steps"><code>OPENAI_API_KEY=your-key</code><p>PowerShell: $env:OPENAI_API_KEY="your-key"; node server.js</p></div>');}
-function bandRaw(n){var t=[[39,9],[37,8.5],[35,8],[32,7.5],[30,7],[27,6.5],[23,6],[19,5.5],[15,5],[13,4.5],[10,4],[8,3.5],[6,3],[4,2.5],[2,2],[1,1]];for(var i=0;i<t.length;i++)if(n>=t[i][0])return t[i][1];return 1;}
+/* Public IELTS average conversions: Listening and Academic Reading differ below band 8. */
+function bandRaw(n,reading){var t=reading?[[39,9],[37,8.5],[35,8],[33,7.5],[30,7],[27,6.5],[23,6],[19,5.5],[15,5],[13,4.5],[10,4],[8,3.5],[6,3],[4,2.5],[2,2]]:[[39,9],[37,8.5],[35,8],[32,7.5],[30,7],[26,6.5],[23,6],[18,5.5],[16,5],[13,4.5],[10,4],[8,3.5],[6,3],[4,2.5],[2,2]];for(var i=0;i<t.length;i++)if(n>=t[i][0])return t[i][1];return n>0?1:0;}
 
 async function init(){
   try{
@@ -2029,51 +2202,12 @@ async function init(){
     try{history.replaceState(null,"",location.pathname);}catch(e){}
   }
   var p=startFresh?"":location.hash.slice(1);
-  if(["home","mocks","writing","speaking","plan","vocab","games","tools","results","profile","quiz","pricing","settings"].indexOf(p)>=0)page=p;
-  render();initOAuthButtons();welcomeBackModal();
+  if(["home","mocks","writing","speaking","plan","vocab","games","tools","results","profile","today","xray","pricing","settings"].indexOf(p)>=0)page=p;
+  render();initOAuthButtons();
   if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').then(function(reg){reg.addEventListener('updatefound',function(){var nw=reg.installing;if(!nw)return;nw.addEventListener('statechange',function(){if(nw.state==='installed'&&navigator.serviceWorker.controller){var b=document.getElementById('swUpdate');if(b)b.hidden=false;}});});}).catch(function(){});});var swb=document.getElementById('swUpdate');if(swb)swb.addEventListener('click',function(){if(navigator.serviceWorker&&navigator.serviceWorker.controller)navigator.serviceWorker.controller.postMessage('SKIP_WAITING');setTimeout(function(){location.reload();},350);});}
   if(apiBase()!==null&&(localStorage.getItem('fp.oauthGoogle')||localStorage.getItem('fp.oauthApple'))){try{var cfg=await serverFetch('/api/config');if(cfg.ok){var cj=await cfg.json();if(cj&&cj.oauth){OAUTH.googleId=cj.oauth.googleId||"";OAUTH.appleId=cj.oauth.appleId||"";initOAuthButtons();}}}catch(e){}}
 }
 init();
-})();
-
-/* v6: band-score count-up (respects prefers-reduced-motion) */
-(function(){
-  if(window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;
-  var seen=new WeakSet(),queued=false;
-  var SELECTOR=".latest-band,.skill-tile-band,.cert-band,.assessment-band,.result-band,.skill-score-grid b,.cert-trf-overall b,.cert-trf .cert-skill b";
-  function countUp(el){
-    var raw=(el.textContent||"").trim(),m=raw.match(/^(\d+(?:\.\d+)?)$/);
-    if(!m)return;
-    var target=parseFloat(m[1]),dec=(m[1].split(".")[1]||"").length;
-    var tn=document.createTextNode((0).toFixed(dec));
-    el.textContent="";el.appendChild(tn);
-    var start=null,done=false;
-    function finish(){if(done)return;done=true;tn.nodeValue=m[1];}
-    function step(ts){
-      if(done)return;
-      if(start===null)start=ts;
-      var p=Math.min(1,(ts-start)/750),eased=1-Math.pow(1-p,3);
-      tn.nodeValue=(target*eased).toFixed(dec);
-      if(p<1)requestAnimationFrame(step);else finish();
-    }
-    requestAnimationFrame(step);
-    setTimeout(finish,1000);
-  }
-  function scan(){
-    var nodes=document.querySelectorAll(SELECTOR);
-    for(var i=0;i<nodes.length;i++){
-      if(seen.has(nodes[i]))continue;
-      seen.add(nodes[i]);countUp(nodes[i]);
-    }
-  }
-  function schedule(){
-    if(queued)return;queued=true;
-    requestAnimationFrame(function(){queued=false;scan();});
-  }
-  new MutationObserver(schedule).observe(document.body,{childList:true,subtree:true});
-  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",schedule);
-  else schedule();
 })();
 
 /* mobile: compact bottom nav + "all sections" sheet */
@@ -2081,7 +2215,7 @@ init();
   var btn=document.getElementById("mobileMoreBtn"),sheet=document.getElementById("mobileSheet"),
       back=document.getElementById("mobileSheetBackdrop"),close=document.getElementById("mobileSheetClose");
   if(!btn||!sheet||!back)return;
-  var sheetPages=["plan","vocab","games","tools","results","profile","settings"];
+  var sheetPages=["today","writing","speaking","plan","vocab","games","tools","profile","settings"];
   function setOpen(open){
     sheet.hidden=!open;back.hidden=!open;
     btn.setAttribute("aria-expanded",open?"true":"false");

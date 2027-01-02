@@ -9,7 +9,7 @@ function run(cmd, args, label) {
   try { execFileSync(cmd, args, { cwd: baseDir, stdio: 'pipe' }); console.log('PASS', label); }
   catch (e) { failed = true; console.log('FAIL', label, String(e.stderr || e.message).slice(0, 400)); console.log(String(e.stdout || '').slice(-2000)); }
 }
-for (const f of ['app.js', 'server.js', 'admin.js', 'sw.js']) run('node', ['--check', f], 'syntax ' + f);
+for (const f of ['app.js', 'server.js', 'admin.js', 'sw.js', 'xray.js', 'data.js']) run('node', ['--check', f], 'syntax ' + f);
 const app = fs.readFileSync(baseDir + 'app.js', 'utf8');
 const i = app.indexOf('var TR =');
 const j = app.indexOf('var CURRENT_LANG', i);
@@ -28,6 +28,7 @@ const brandBad = /Fluentpath/i.test((html.match(/<title>[^<]*<\/title>/) || ['']
 if (brandBad) { failed = true; console.log('FAIL brand title/og contains Fluentpath'); } else console.log('PASS brand title/og');
 if (!html.includes('rel="manifest"')) { failed = true; console.log('FAIL manifest link'); } else console.log('PASS manifest link');
 run('node', ['scripts/check-learning.mjs'], 'learning scenarios (data, scoring, persistence, wiring)');
+run('node', ['scripts/check-xray.mjs'], 'Essay X-Ray rules (catches, no false alarms, drills)');
 run('node', ['scripts/check-seo.mjs'], 'SEO pages (canonical, hreflang, sitemap, robots)');
 run('node', ['scripts/check-pricing.mjs'], 'monetization honesty (no fake discounts/guarantees/proof)');
 console.log(failed ? 'RESULT: FAIL' : 'RESULT: PASS');
