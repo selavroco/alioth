@@ -71,15 +71,18 @@ check(!!safSrc, 'extracted sectionAudioFiles() from app.js');
 const safCtx = {};
 try { vm.runInNewContext(safSrc + ';this.fn=sectionAudioFiles;', safCtx); } catch (e) { console.log('eval sectionAudioFiles error', e.message); }
 check(typeof safCtx.fn === 'function', 'sectionAudioFiles evaluates');
-check(app.includes('a.src=f.indexOf("audio/")===0?f:"audio/"+f;'), 'player prefixes bare audio filenames with audio/');
+check(app.includes('audioBase') && app.includes('method:"HEAD"'), 'player probes audio/ prefix once (HEAD) before choosing path');
+check(app.includes('triedAlt') && app.includes('miniAudio.alt'), 'players fall back to alternate filename layout on error (local audio/ vs Pages repo-root mp3s)');
 let audioTotal = 0, audioMissing = 0;
 const missingEx = [];
 if (typeof safCtx.fn === 'function') {
   for (const t of listening) for (const sec of t.sections || []) {
     for (const f of safCtx.fn(sec)) {
       audioTotal++;
-      const resolved = f.indexOf('audio/') === 0 ? f : 'audio/' + f;
-      if (!fs.existsSync(path.join(baseDir, resolved))) { audioMissing++; if (missingEx.length < 5) missingEx.push(t.id + ' -> ' + resolved); }
+      const bare = f.indexOf('audio/') === 0 ? f.slice(6) : f;
+      // Player resolves audio/<file> first, then bare <file>: accept either layout
+      // (local folder vs GitHub Pages repo-root mp3s).
+      if (!fs.existsSync(path.join(baseDir, 'audio', bare)) && !fs.existsSync(path.join(baseDir, bare))) { audioMissing++; if (missingEx.length < 5) missingEx.push(t.id + ' -> ' + bare); }
     }
   }
 }
