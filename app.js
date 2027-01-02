@@ -110,7 +110,9 @@ var EXTRA6={"en":{"hub":{"fullMocks":"full mocks","prompts":"prompts","cueCards"
 Object.keys(EXTRA6).forEach(function(lang){Object.keys(EXTRA6[lang]).forEach(function(g){TR[lang][g]=Object.assign(TR[lang][g]||{},EXTRA6[lang][g]);});});
 var EXTRA7={"en":{"syncUI":{"syncing":"Saving…","synced":"Synced","local":"Local only","offline":"Offline · saved locally","conflict":"Sync conflict","error":"Sync error","keepLocal":"Keep this device","useServer":"Use server version","conflictText":"This device and the server both changed since the last sync. Choose which copy to keep — attempts from both are merged either way.","diag":"Download diagnostics"}},"ru":{"syncUI":{"syncing":"Сохраняем…","synced":"Синхронизировано","local":"Только локально","offline":"Офлайн · сохранено локально","conflict":"Конфликт синхронизации","error":"Ошибка синхронизации","keepLocal":"Оставить этот прибор","useServer":"Взять серверную версию","conflictText":"Это устройство и сервер менялись с последней синхронизации. Выберите копию — попытки с обоих устройств всё равно объединятся.","diag":"Скачать диагностику"}},"uz":{"syncUI":{"syncing":"Saqlanmoqda…","synced":"Sinxronlangan","local":"Faqat lokal","offline":"Oflayn · lokal saqlandi","conflict":"Sinxron ziddiyati","error":"Sinxron xatosi","keepLocal":"Shu qurilmani qoldirish","useServer":"Server versiyasini olish","conflictText":"Bu qurilma va server oxirgi sinxrondan beri o‘zgardi. Qaysi nusxani saqlashni tanlang — urinishlar baribir birlashadi.","diag":"Diagnostikani yuklash"}}};
 Object.keys(EXTRA7).forEach(function(lang){Object.keys(EXTRA7[lang]).forEach(function(g){TR[lang][g]=Object.assign(TR[lang][g]||{},EXTRA7[lang][g]);});});
-var BUILD_ID="2027.01.02-1";
+var BUILD_ID="2027.01.02-2";
+var EXTRA8={"en":{"mvp":{"preliminary":"Preliminary estimate","preliminaryShort":"Preliminary","vsPrevious":"vs previous"}},"ru":{"mvp":{"preliminary":"Предварительная оценка","preliminaryShort":"Предварительно","vsPrevious":"к предыдущей"}},"uz":{"mvp":{"preliminary":"Dastlabki baho","preliminaryShort":"Dastlabki","vsPrevious":"oldingisiga nisbatan"}}};
+Object.keys(EXTRA8).forEach(function(lang){Object.keys(EXTRA8[lang]).forEach(function(g){TR[lang][g]=Object.assign(TR[lang][g]||{},EXTRA8[lang][g]);});});
 var CURRENT_LANG = localStorage.getItem('fp.lang') || 'en';
 function t(path, vars){
   var parts = path.split('.');
@@ -357,7 +359,7 @@ function home(){
     var a2=latest(skill);
     var action=testId?'<button class="skill-tile-btn" data-action="start-test" data-id="'+testId+'">'+t('home.start')+' →</button>':'<button class="skill-tile-btn" data-page="'+pageName+'">'+t('home.open')+' →</button>';
     return '<article class="skill-tile '+cls+'">'
-      +'<div class="skill-tile-top"><span class="skill-tile-icon">'+icon+'</span><span class="skill-tile-band">'+(a2?Number(a2.estimatedBand).toFixed(1):'–')+'</span></div>'
+      +'<div class="skill-tile-top"><span class="skill-tile-icon">'+icon+'</span><span class="skill-tile-band" title="'+t('mvp.preliminary')+'">'+(a2?Number(a2.estimatedBand).toFixed(1):'–')+'</span></div>'
       +'<h3>'+skill+'</h3><p>'+meta+'</p>'
       +'<div class="skill-tile-foot"><small>'+(a2?L('Latest · ','Последний · ')+date(a2.date):L('No practice yet','Пока нет практики'))+'</small>'+action+'</div>'
       +'</article>';
@@ -631,7 +633,7 @@ try{S.trainWords=t.questions.filter(function(q,i){return q.type==="fill"&&!isCor
 save();run=null;resultsMock(a,t,auto);}
 function resultsMock(a,tt,auto){
   var list=tt.questions.map(function(q,i){var ok=isCorrect(q,a.answers[i]);return '<details class="review-item '+(ok?"correct":"incorrect")+'"><summary><span class="review-mark">'+(ok?"✓":"×")+'</span><span class="review-question"><b>'+t('mocks.q')+(i+1)+' · '+esc(q.q)+'</b><small>'+t('mocks.yourAnswer')+' '+esc(ansText(q,a.answers[i]))+'</small></span><strong>'+esc(correctText(q))+'</strong></summary><div class="review-why">'+esc(q.why)+'</div>'+(Array.isArray(q.distractors)&&!ok&&q.distractors[a.answers[i]]?'<div class="distractor-note">'+esc(q.distractors[a.answers[i]])+'</div>':'')+'</details>';}).join(""),trans=tt.skill==="Listening"?'<details class="transcript-box"><summary>'+t('mocks.readTranscript')+'</summary>'+tt.sections.map(function(s,i){return '<div class="review-audio-row"><h3>'+t('common.section')+' '+(i+1)+'</h3><button class="btn btn-outline btn-sm" data-action="review-audio" data-id="'+tt.id+'" data-section="'+i+'">'+t('hub.replaySection')+' '+(i+1)+'</button></div><p>'+esc(s.script)+'</p>';}).join("")+'</details><div id="reviewAudioSlot"></div><p class="fine-print">'+t('hub.reviewMode')+'</p>':"";
-  app.innerHTML='<div class="result-page"><button class="back-link" data-action="back-mocks">'+t('misc.backLibrary')+'</button><section class="result-hero"><div><span class="eyebrow">'+(auto?t('mocks.timeComplete'):t('mocks.mockComplete'))+' · '+a.skill.toUpperCase()+'</span><h1>'+esc(a.title)+'</h1><p>'+t('misc.reviewLead')+'</p></div><div class="result-band"><span>ESTIMATED<br>PRACTICE BAND</span><b>'+Number(a.estimatedBand).toFixed(1)+'</b><small>'+a.rawScore+' / 40 correct</small></div></section><div class="result-caveat">'+t('misc.provenanceDet')+'</div><div class="result-toolbar"><div><span class="eyebrow">ANSWER REVIEW</span><h2>Learn from every answer</h2></div><button class="btn btn-primary" data-page="mocks">Choose another mock →</button></div>'+trans+'<div class="review-list">'+list+'</div>';
+  app.innerHTML='<div class="result-page"><button class="back-link" data-action="back-mocks">'+t('misc.backLibrary')+'</button><section class="result-hero"><div><span class="eyebrow">'+(auto?t('mocks.timeComplete'):t('mocks.mockComplete'))+' · '+a.skill.toUpperCase()+'</span><h1>'+esc(a.title)+'</h1><p>'+t('misc.reviewLead')+'</p></div><div class="result-band"><span>'+L('PRELIMINARY<br>ESTIMATE','ПРЕДВАРИТЕЛЬНАЯ<br>ОЦЕНКА','DASTLABKI<br>BAHO')+'</span><b>'+Number(a.estimatedBand).toFixed(1)+'</b><small>'+a.rawScore+' / 40 · '+t('mvp.preliminary')+'</small></div></section><div class="result-caveat">'+t('misc.provenanceDet')+'</div><div class="result-toolbar"><div><span class="eyebrow">ANSWER REVIEW</span><h2>Learn from every answer</h2></div><button class="btn btn-primary" data-page="mocks">Choose another mock →</button></div>'+trans+'<div class="review-list">'+list+'</div>'+nextStepHTML();
 }
 var CHART_COLORS=["#ff4d4d","#7c3aed","#f59e0b","#0d9488","#2563eb","#ec4899"];
 function chartSVG(v){
@@ -829,7 +831,7 @@ function renderMiniDone(state){
   else if(state.score===3)rec=L("Good base. Focus on the questions below, then try Listening Section 2 in the full mock.","Хорошая база. Разберите ошибки ниже и попробуйте Section 2 в полном моке.","Yaxshi baza. Quyidagi xatolarni tahlil qiling va to‘liq mockda Section 2 ni sinab ko‘ring.");
   else rec=L("Let’s build the base: start with the full Listening Mock 01, Section 1, then add due words to Vocabulary.","Начнём с базы: полный Listening Mock 01, Section 1, затем добавьте слова в словарь.","Bazadan boshlaymiz: to‘liq Listening Mock 01, Section 1, keyin so‘zlarni lug‘atga qo‘shing.");
   app.innerHTML='<section class="quiz-page mini-page"><div class="quiz-card mini-result"><span class="quiz-kicker">Alioth · Первый результат</span>'
-    +'<div class="mini-score"><b>'+state.score+' / '+state.total+'</b><span>≈ Band '+Number(state.band).toFixed(1)+'</span></div>'
+    +'<div class="mini-score"><b>'+state.score+' / '+state.total+'</b><span>≈ Band '+Number(state.band).toFixed(1)+' · '+t('mvp.preliminary')+'</span></div>'
     +'<p class="mini-sub">'+esc(rec)+'</p>'
     +'<div class="mini-review">'+review+'</div>'
     +'<div class="mini-next"><button class="btn btn-primary full-width" data-action="start-test" data-id="listen-course-01">Слушать полный Listening Mock 01 →</button>'
@@ -1443,7 +1445,7 @@ function certHTML(){
     +'<div class="cert-trf-fields"><div class="cert-field"><span>Candidate name</span><b>'+esc(certName())+'</b></div>'
     +'<div class="cert-field"><span>Test type</span><b>Alioth IELTS Mock (Academic)</b></div>'
     +'<div class="cert-field cert-field-wide"><span>Certificate date</span><b>'+esc(certDateStr())+'</b></div></div>'
-    +'<div class="cert-trf-overall"><small>'+(hasProvisional?"Provisional Overall Band":"Overall Band Score")+'</small><b>'+bandTxt+'</b>'+(hasProvisional?'<span class="cert-prov">after 2+ mocks</span>':"")+'</div></div>'
+    +'<div class="cert-trf-overall"><small>'+(hasProvisional?L("Provisional Overall Band","Предварительный общий балл","Dastlabki umumiy ball"):L("Overall Band Score · preliminary","Общий балл · предварительная оценка","Umumiy ball · dastlabki baho"))+'</small><b>'+bandTxt+'</b>'+(hasProvisional?'<span class="cert-prov">'+L("after 2+ mocks","после 2+ моков","2+ mockdan keyin")+'</span>':"")+'</div></div>'
     +'<div class="cert-trf-scores">'+chips+'</div>'
     +'<div class="cert-trf-foot"><p class="cert-trf-note">This is a <b>practice</b> certificate from Alioth mock tests. It is <b>not</b> an official IELTS result and cannot be used for university or visa applications. Official IELTS results are issued by IELTS partners (British Council / IDP / Cambridge).</p>'
     +'<div class="cert-trf-meta"><span>Attempts completed: <b>'+attempts+'</b></span><span>Overall: <b>'+scoreTxt+'</b></span><span>Issued: '+esc(certDateStr())+'</span></div>'
@@ -1461,13 +1463,13 @@ function nextStepHTML(){
   var progress=now===null?0:Math.min(100,Math.round(now/target*100));
   var title,text,action,page;
   if(!S.attempts.length){title="Start with a full mock";text="One Listening or Reading mock gives you a baseline band and unlocks this report.";action=L("Open mock tests","Открыть тесты","Mock testlarni ochish");page="mocks";}
-  else if(weakest&&weakest.avg<target){title=L("Focus on ","Сфокусируйтесь на ","Eʼtibor bering: ")+weakest.skill;text=L("Your average ","Ваш средний ","O‘rtacha ")+weakest.skill+" "+L("band is ","балл ","balli ")+weakest.avg.toFixed(1)+" "+L("across ","по ","bo‘yicha ")+weakest.count+" "+L("attempt","попытке","urinish")+" · "+L("Target is ","Цель ","Maqsad ")+target.toFixed(1)+" — "+L("practise this skill next.","практикуйте этот навык дальше.","bu ko‘nikmani mashq qiling.");action="Practice "+weakest.skill.toLowerCase();page=weakest.skill==="Writing"?"writing":weakest.skill==="Speaking"?"speaking":"mocks";}
+  else if(weakest&&weakest.avg<target){title=L("Focus on ","Сфокусируйтесь на ","Eʼtibor bering: ")+weakest.skill;text=L("Your average ","Ваш средний ","O‘rtacha ")+weakest.skill+" "+L("band is ","балл ","balli ")+weakest.avg.toFixed(1)+" "+L("across ","по ","bo‘yicha ")+weakest.count+" "+(CURRENT_LANG==="en"?("attempt"+(weakest.count===1?"":"s")):L("attempt","попытке","urinish"))+" · "+L("Target is ","Цель ","Maqsad ")+target.toFixed(1)+" — "+L("practise this skill next.","практикуйте этот навык дальше.","bu ko‘nikmani mashq qiling.");action="Practice "+weakest.skill.toLowerCase();page=weakest.skill==="Writing"?"writing":weakest.skill==="Speaking"?"speaking":"mocks";}
   else{title="You are at your target level";text="Your provisional band is "+certBandText(now)+", at or above your target of "+target.toFixed(1)+". Keep the momentum with another full mock.";action="Take another mock";page="mocks";}
-  return '<section class="next-step surface"><div class="next-step-top"><span class="eyebrow">RECOMMENDED NEXT STEP</span><span class="badge accent">target '+target.toFixed(1)+'</span></div><h2>'+title+'</h2><p>'+text+'</p><div class="next-progress" role="progressbar" aria-valuenow="'+progress+'" aria-valuemin="0" aria-valuemax="100"><i style="width:'+progress+'%"></i></div><div class="next-progress-label"><span>'+(now===null?"0.0":certBandText(now))+' now</span><span>'+target.toFixed(1)+' target</span></div><button class="btn btn-primary btn-sm" data-page="'+page+'">'+action+' →</button></section>';
+  return '<section class="next-step surface"><div class="next-step-top"><span class="eyebrow">'+L("RECOMMENDED NEXT STEP","РЕКОМЕНДУЕМЫЙ СЛЕДУЮЩИЙ ШАГ","KEYINGI QADAM")+'</span><span class="badge accent">'+L("target","цель","maqsad")+' '+target.toFixed(1)+'</span></div><h2>'+title+'</h2><p>'+text+'</p><div class="next-progress" role="progressbar" aria-valuenow="'+progress+'" aria-valuemin="0" aria-valuemax="100"><i style="width:'+progress+'%"></i></div><div class="next-progress-label"><span>'+(now===null?"0.0":certBandText(now))+' '+L("now","сейчас","hozir")+'</span><span>'+target.toFixed(1)+' '+L("target","цель","maqsad")+'</span></div><button class="btn btn-primary btn-sm" data-page="'+page+'">'+action+' →</button></section>';
 }
 function results(){
-  var names=["Listening","Reading","Writing","Speaking"],cards=names.map(function(s){var x=latest(s);return '<div class="score-skill"><small>'+s.toUpperCase()+'</small><b>'+(x?Number(x.estimatedBand).toFixed(1):"—")+'</b><span>'+(x?"Latest · "+date(x.date):"No assessed practice")+'</span></div>';}).join("");
-  var rows=S.attempts.map(function(x){return '<div class="history-row"><div class="history-date">'+date(x.date)+'</div><div class="history-main"><b>'+esc(x.title)+'</b><small>'+x.skill+(x.rawScore!=null?" · "+x.rawScore+" / 40":" · AI estimate")+'</small></div><strong>'+Number(x.estimatedBand).toFixed(1)+'</strong></div>';}).join("");
+  var names=["Listening","Reading","Writing","Speaking"],cards=names.map(function(s){var x=latest(s);var prev=x?S.attempts.filter(function(a){return a.skill===s&&a.id!==x.id;}).sort(function(a,b){return new Date(b.date)-new Date(a.date);})[0]:null;var delta=(x&&prev)?Number(x.estimatedBand)-Number(prev.estimatedBand):null;var trend=delta===null?"":(delta>0?" ▲ +":delta<0?" ▼ ":" — ±")+Math.abs(delta).toFixed(1);return '<div class="score-skill"><small>'+s.toUpperCase()+'</small><b>'+(x?Number(x.estimatedBand).toFixed(1):"—")+'</b><span>'+(x?L("Latest","Последняя","Oxirgi")+" · "+date(x.date)+" · "+t('mvp.preliminaryShort')+trend:L("No assessed practice yet","Пока нет оценённых попыток","Hali baholangan urinish yo‘q"))+'</span></div>';}).join("");
+  var rows=S.attempts.map(function(x,xi){var prevA=S.attempts.slice(xi+1).filter(function(a){return a.skill===x.skill;})[0];var dA=prevA?Number(x.estimatedBand)-Number(prevA.estimatedBand):null;var dHtml=dA===null?"":'<small class="hist-delta '+(dA>0?"up":dA<0?"down":"")+'">'+(dA>0?"▲ +":dA<0?"▼ ":"±")+Math.abs(dA).toFixed(1)+' '+t('mvp.vsPrevious')+'</small>';return '<div class="history-row"><div class="history-date">'+date(x.date)+'</div><div class="history-main"><b>'+esc(x.title)+'</b><small>'+x.skill+(x.rawScore!=null?" · "+x.rawScore+" / 40":" · AI estimate")+' · '+t('mvp.preliminaryShort')+'</small></div><div class="history-band"><strong>'+Number(x.estimatedBand).toFixed(1)+'</strong>'+dHtml+'</div></div>';}).join("");
   var mistakes=(S.mistakes||[]),mRows=mistakes.length?mistakes.map(function(m,i){
     return '<details class="mistake-item"><summary><span class="mistake-skill">'+esc(m.skill||"Mock")+'</span><b>'+esc(String(m.q||"").slice(0,110))+'</b><small>'+date(m.date)+'</small></summary>'
       +'<div class="mistake-body"><p><span>'+L("Your answer:","Ваш ответ:")+'</span> '+esc(m.answer||"—")+'</p><p><span>'+L("Correct:","Правильно:")+'</span> '+esc(m.correct||"—")+'</p><p><span>'+L("Why:","Почему:")+'</span> '+esc(m.why||"—")+'</p>'
@@ -1475,7 +1477,7 @@ function results(){
   }).join(''):'<p class="fine-print">'+L("Wrong mock answers appear here automatically with explanations.","Неверные ответы из мок-тестов появятся здесь с разбором.")+'</p>';
   var notebook='<section class="history-panel surface"><div class="section-head"><div><span class="eyebrow">'+L("MISTAKE NOTEBOOK","ТЕТРАДЬ ОШИБОК")+'</span><h2>'+L("Learn from every miss","Разбор ошибок")+'</h2></div>'
     +(mistakes.length?'<button class="link-button" data-action="mistake-clear">'+L("Clear all","Очистить")+'</button>':'')+'</div>'+mRows+'</section>';
-  app.innerHTML=heading(t('results.kicker'),t('results.title'),t('results.subtitle'))+'<div class="score-skill-grid">'+cards+'</div>'+certHTML()+nextStepHTML()+notebook+'<section class="history-panel surface"><span class="eyebrow">YOUR ATTEMPTS</span><h2>Practice history</h2>'+(rows||'<div class="empty-box">Complete a mock or request AI feedback to see a result.</div>')+'</section><p class="score-disclaimer">'+t('results.allScoresEstimate')+' · '+t('misc.provenanceDet')+'</p>';
+  app.innerHTML=heading(t('results.kicker'),t('results.title'),t('results.subtitle'))+'<div class="score-skill-grid">'+cards+'</div>'+certHTML()+nextStepHTML()+notebook+'<section class="history-panel surface"><span class="eyebrow">'+L("YOUR ATTEMPTS","ВАШИ ПОПЫТКИ","URINISHLARINGIZ")+'</span><h2>'+L("Practice history","История попыток","Urinishlar tarixi")+'</h2>'+(rows||'<div class="empty-box">Complete a mock or request AI feedback to see a result.</div>')+'</section><p class="score-disclaimer">'+t('results.allScoresEstimate')+' · '+t('misc.provenanceDet')+'</p>';
 }
 function profile(){
   var p=S.profile||{name:"",target:"7.0",level:"",date:"",minutes:60};
@@ -1599,7 +1601,7 @@ document.addEventListener("click",function(e){
   if(a==="jump-section"){var tJ2=cur();run.sec=Number(b.dataset.section);run.i=sheetRange(tJ2,run.sec)[0];if(tJ2.skill==="Listening"){listenPrepStart(run.sec);return;}exam();window.scrollTo(0,0);return;}
   if(a==="submit"){var ttSub=cur();var n=ttSub.questions.filter(function(qq,jj){return !hasAns(qq,run.answers[jj]);}).length;if(n&&!confirm(n+" unanswered questions. Submit anyway?"))return;finish(false);return;}
   if(a==="audio"){playAudio(Number(b.dataset.section));return;}
-  if(a==="review-audio"){var rt=tests.find(function(x){return x.id===b.dataset.id;});if(!rt)return;stopAudio(true);audioFiles=sectionAudioFiles(rt.sections[Number(b.dataset.section)]);audioIdx=0;playAudio(Number(b.dataset.section));return;}
+  if(a==="review-audio"){var rt=tests.find(function(x){return x.id===b.dataset.id;});if(!rt)return;stopAudio(true);audioFiles=sectionAudioFiles(rt.sections[Number(b.dataset.section)]);audioIdx=0;playAudio(Number(b.dataset.section),rt);return;}
   if(a==="audio-prev"){audioSkip(-10);return;}
   if(a==="audio-next"){audioSkip(10);return;}
   if(a==="listen-start"){listenPrepFinish();return;}
@@ -1939,8 +1941,8 @@ function listenStatus(msg){
   var main=document.querySelector('[data-action="audio"].lp-main');
   if(main)main.textContent=(audioPlaying?"⏸ Stop":"▶ Play");
 }
-function playAudio(i){
-  var t=cur(),s2=t&&t.sections[i];
+function playAudio(i,tOverride){
+  var t=tOverride||cur(),s2=t&&t.sections[i];
   if(!s2){toast("Audio is not available for this section.");return;}
   if(audioPlaying){stopAudio(false);return;}
   if(window.speechSynthesis)speechSynthesis.cancel();
@@ -2004,7 +2006,7 @@ function playAudio(i){
       var est=(a.duration&&isFinite(a.duration)?a.duration*1000+1500:9000);
       setTimeout(fin,est);
     };
-    a.src=f;
+    a.src=f.indexOf("audio/")===0?f:"audio/"+f;
     try{a.load();}catch(e){fin();}
     setTimeout(function(){
       if(done)return;

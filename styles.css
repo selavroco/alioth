@@ -2558,3 +2558,9 @@ body.theme-dark{
 html,body{max-width:100%}
 img,svg,video{max-width:100%}
 .q-diagram svg{max-width:100%;height:auto}
+
+.history-band{text-align:right;flex:none}
+.history-band strong{display:block}
+.hist-delta{display:block;font-size:11px;color:var(--muted);margin-top:2px;white-space:nowrap}
+.hist-delta.up{color:var(--success)}
+.hist-delta.down{color:var(--danger)}
