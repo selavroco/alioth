@@ -1,5 +1,5 @@
-const CACHE = 'alioth-2027-01-02-2';
-const CORE = ['./', 'index.html', 'styles.css?v=20270102-2', 'app.js?v=20270102-2', 'data.js?v=20270102-2', 'manifest.webmanifest', 'assets/alioth-logo.png'];
+const CACHE = 'alioth-2027-01-02-3';
+const CORE = ['./', 'index.html', 'styles.css?v=20270102-3', 'app.js?v=20270102-3', 'data.js?v=20270102-3', 'manifest.webmanifest', 'assets/alioth-logo.png'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(CORE); }).catch(function () {}));
 });
