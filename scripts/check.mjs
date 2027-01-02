@@ -7,7 +7,7 @@ const baseDir = (() => { const p = path.resolve(path.dirname(fileURLToPath(impor
 let failed = false;
 function run(cmd, args, label) {
   try { execFileSync(cmd, args, { cwd: baseDir, stdio: 'pipe' }); console.log('PASS', label); }
-  catch (e) { failed = true; console.log('FAIL', label, String(e.stderr || e.message).slice(0, 400)); }
+  catch (e) { failed = true; console.log('FAIL', label, String(e.stderr || e.message).slice(0, 400)); console.log(String(e.stdout || '').slice(-2000)); }
 }
 for (const f of ['app.js', 'server.js', 'admin.js', 'sw.js']) run('node', ['--check', f], 'syntax ' + f);
 const app = fs.readFileSync(baseDir + 'app.js', 'utf8');
@@ -27,5 +27,6 @@ const html = fs.readFileSync(baseDir + 'index.html', 'utf8');
 const brandBad = /Fluentpath/i.test((html.match(/<title>[^<]*<\/title>/) || [''])[0]) || /Fluentpath/i.test((html.match(/property="og:title" content="[^"]*"/) || [''])[0]);
 if (brandBad) { failed = true; console.log('FAIL brand title/og contains Fluentpath'); } else console.log('PASS brand title/og');
 if (!html.includes('rel="manifest"')) { failed = true; console.log('FAIL manifest link'); } else console.log('PASS manifest link');
+run('node', ['scripts/check-learning.mjs'], 'learning scenarios (data, scoring, persistence, wiring)');
 console.log(failed ? 'RESULT: FAIL' : 'RESULT: PASS');
 process.exit(failed ? 1 : 0);
