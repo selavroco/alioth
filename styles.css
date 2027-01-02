@@ -2402,3 +2402,10 @@ body.theme-dark .paper-sheet.pq-sheet{background:#fff!important;color:#111!impor
 @media(max-width:640px){.paper-sheet.pq-sheet{padding:20px 16px}.pq-opts{margin-left:8px}.pq-optbox{margin-left:0}.pq-blank{min-width:100px}}
 body.in-exam .pq-sheet .pq-blank{display:inline-block!important;width:150px;min-width:90px;min-height:0!important;height:auto!important;margin:0 2px;vertical-align:baseline}
 body.in-exam .pq-sheet .pq-select{display:inline-block!important;width:auto;min-width:130px;vertical-align:baseline}
+
+.app-footer{text-align:center}
+#swUpdate{position:fixed;left:50%;transform:translateX(-50%);bottom:84px;z-index:1400;border:0;border-radius:30px;padding:12px 20px;background:#111827;color:#fff;font-size:13px;font-weight:800;cursor:pointer;box-shadow:0 14px 36px rgba(0,0,0,.25)}
+#swUpdate[hidden]{display:none}
+.sync-button .status-dot{background:currentColor}
+
+.distractor-note{margin-top:6px;padding:8px 10px;border-left:3px solid #dc2626;background:rgba(220,38,38,.06);font-size:12.5px;line-height:1.5;color:var(--ink)}

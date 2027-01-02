@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=20270102-1">
   <link rel="icon" type="image/x-icon" href="logo.ico">
   <link rel="icon" type="image/svg+xml" href="logo.svg">
   <link rel="apple-touch-icon" href="assets/alioth-logo.png">
@@ -67,7 +67,6 @@
         <button data-page="tools" class="nav-item" data-i18n="nav.tools"><span class="nav-icon">🧮</span><span>Tools</span></button>
       </nav>
       <div class="sidebar-bottom">
-        <button class="profile-button" data-page="profile"><span class="avatar" id="avatarInitial">F</span><span class="profile-copy"><b id="sidebarName">Your profile</b><small id="sidebarGoal">Set your IELTS goal</small></span><span class="profile-chevron">···</span></button>
         <button data-page="profile" class="nav-item settings-link"><span class="nav-icon">👤</span><span data-i18n="nav.profile">Profile</span></button>
         <button data-page="settings" class="nav-item settings-link"><span class="nav-icon">⚙</span><span data-i18n="nav.settings">Settings</span></button>
       </div>
@@ -93,7 +92,7 @@
 
   <nav class="mobile-nav" aria-label="Main navigation">
     <button data-page="home" class="active"><span>⌂</span><small data-i18n="nav.home">Home</small></button>
-    <button data-page="mocks"><span>▤</span><small data-i18n="nav.mocks">Mocks</small></button>
+    <button data-page="mocks"><span>▤</span><small data-i18n="nav.mocks">Mock tests</small></button>
     <button data-page="vocab"><span>🗂️</span><small data-i18n="nav.vocab">Vocabulary</small></button>
     <button data-page="results"><span>↗</span><small data-i18n="nav.results">Results</small></button>
     <button type="button" id="mobileMoreBtn" aria-expanded="false" aria-controls="mobileSheet"><span>⋯</span><small>More</small></button>
@@ -105,15 +104,16 @@
       <button data-page="plan"><span>📅</span><small data-i18n="nav.plan">Study plan</small></button>
       <button data-page="games"><span>🎮</span><small data-i18n="nav.games">Games</small></button>
       <button data-page="tools"><span>🧮</span><small data-i18n="nav.tools">Tools</small></button>
-      <button data-page="profile"><span>👤</span><small>Profile</small></button>
       <button data-page="settings"><span>⚙</span><small data-i18n="nav.settings">Settings</small></button>
     </div>
   </div>
 
+  <footer class="app-footer"><span data-i18n="misc.footer">Alioth (@alioth by selvaro) · Original IELTS-style practice</span> · <span id="appBuild"></span></footer>
+  <button id="swUpdate" hidden type="button">New version available — Update</button>
   <div id="modalRoot"></div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="data.js"></script>
-  <script src="app.js"></script>
+  <script src="data.js?v=20270102-1"></script>
+  <script src="app.js?v=20270102-1"></script>
 </body>
 </html>
