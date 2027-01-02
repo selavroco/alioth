@@ -2478,3 +2478,83 @@ body.theme-dark{
 .home-bottom-grid{margin-top:0!important}
 .dashboard-meta{margin-top:20px}
 @media(max-width:640px){.home-hero{padding:24px 18px!important}.view{padding:20px 14px 96px}}
+
+/* ===== Mobile exam: compact header + collapsible question navigator ===== */
+.qnav-btn{display:none}
+@media(max-width:860px){
+  .view{padding:16px 12px 92px!important}
+  .exam-top{gap:8px;padding:10px 12px;flex-wrap:nowrap}
+  .exam-top .back-link{font-size:13px;white-space:nowrap}
+  .exam-name{min-width:0;overflow:hidden}
+  .exam-name .skill-chip{display:none}
+  .exam-name b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px}
+  .exam-clock{flex:none;text-align:right}
+  .exam-clock span{display:block;font-size:8.5px}
+  .exam-clock b{font-size:19px;font-variant-numeric:tabular-nums}
+  .qnav-btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--border-strong, var(--border));background:var(--surface);color:var(--ink);border-radius:10px;padding:9px 11px;font-size:12px;font-weight:800;min-height:42px;flex:none}
+  .focus-btn{min-height:42px;padding:8px 10px;flex:none}
+  .sheet-toggle{order:5;flex:1 1 100%;width:100%}
+  .exam-top:has(.sheet-toggle){flex-wrap:wrap}
+  .sheet-toggle button{min-height:42px;flex:1}
+  .sheet-head{padding:10px 14px}
+  .sheet-head h1{font-size:19px}
+  .part-nav{display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;padding-bottom:4px;width:100%;scroll-snap-type:x mandatory}
+  .part-nav-btn{flex:0 0 auto;min-height:44px;scroll-snap-align:start}
+  .sheet-layout{padding:12px;gap:12px}
+  .sheet-passage{position:static;max-height:46vh}
+  .sheet-foot{position:sticky;bottom:0;background:var(--surface);border-top:1px solid var(--border);padding:10px 12px;z-index:20}
+  .sheet-foot-nav .btn{min-height:48px}
+  .mini-map{display:none}
+  body.qnav-open .mini-map{display:block;position:fixed;left:0;right:0;bottom:0;z-index:80;background:var(--surface);border-top:2px solid var(--border-strong,var(--border));box-shadow:0 -14px 40px rgba(0,0,0,.22);padding:14px 14px calc(14px + env(safe-area-inset-bottom));max-height:58vh;overflow:auto}
+  .mini-map-dots{display:grid!important;grid-template-columns:repeat(8,1fr);gap:8px;margin-top:10px}
+  .question-dot{width:100%!important;height:44px!important;min-height:44px;font-size:13px}
+  .answer-option,.pq-opt{min-height:48px}
+  .lp-btn{min-height:48px}
+  .filter-pill{min-height:42px}
+  .listen-player{position:sticky;bottom:64px;z-index:15}
+}
+@media(max-width:400px){
+  .exam-clock b{font-size:17px}
+  .exam-name b{font-size:12px}
+  .qnav-btn{padding:8px 9px;font-size:11.5px}
+  .mini-map-dots{grid-template-columns:repeat(6,1fr)}
+  .pq-row{gap:8px;font-size:14px}
+  .pq-blank{min-width:96px}
+}
+@media(max-width:340px){
+  .exam-top .back-link{font-size:12px}
+  .focus-btn{padding:7px 8px}
+  .mini-map-dots{grid-template-columns:repeat(5,1fr)}
+}
+@media(max-width:640px){
+  .mobile-brand{display:flex!important;align-items:center;gap:8px}
+  .mobile-brand .brand-mark{flex:none;width:30px;height:30px}
+  .mobile-brand .brand-mark img{width:30px;height:30px;object-fit:contain}
+  .mobile-brand b{font-size:15px;white-space:nowrap}
+  .sync-button{padding:8px 10px;font-size:12px}
+  .topbar-right{gap:8px}
+}
+@media(max-width:400px){
+  .sync-button{font-size:0;padding:9px}
+  .sync-button .status-dot{margin:0}
+  .icon-button{width:38px;height:38px}
+}
+@media(max-width:640px){
+  .exam-name{display:none!important}
+  .focus-actions{display:flex!important}
+  .focus-actions .btn-primary{flex:1 1 auto;width:100%!important;min-width:0!important}
+}
+/* Final mobile header fixes (win the cascade) */
+@media(max-width:768px){
+  .part-nav{flex-direction:row!important;flex-wrap:nowrap!important;overflow-x:auto!important}
+  .part-nav-btn{white-space:nowrap}
+  .mobile-brand{display:flex!important;align-items:center;gap:8px}
+  .mobile-brand .brand-mark{flex:none!important;width:30px!important;height:30px!important;display:flex!important}
+  .mobile-brand b{font-size:15px;white-space:nowrap}
+  .sync-button{font-size:0!important;padding:9px!important}
+  .sync-button .status-dot{margin:0!important}
+}
+/* No horizontal scroll anywhere */
+html,body{max-width:100%}
+img,svg,video{max-width:100%}
+.q-diagram svg{max-width:100%;height:auto}
