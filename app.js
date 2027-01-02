@@ -110,7 +110,7 @@ var EXTRA6={"en":{"hub":{"fullMocks":"full mocks","prompts":"prompts","cueCards"
 Object.keys(EXTRA6).forEach(function(lang){Object.keys(EXTRA6[lang]).forEach(function(g){TR[lang][g]=Object.assign(TR[lang][g]||{},EXTRA6[lang][g]);});});
 var EXTRA7={"en":{"syncUI":{"syncing":"Saving…","synced":"Synced","local":"Local only","offline":"Offline · saved locally","conflict":"Sync conflict","error":"Sync error","keepLocal":"Keep this device","useServer":"Use server version","conflictText":"This device and the server both changed since the last sync. Choose which copy to keep — attempts from both are merged either way.","diag":"Download diagnostics"}},"ru":{"syncUI":{"syncing":"Сохраняем…","synced":"Синхронизировано","local":"Только локально","offline":"Офлайн · сохранено локально","conflict":"Конфликт синхронизации","error":"Ошибка синхронизации","keepLocal":"Оставить этот прибор","useServer":"Взять серверную версию","conflictText":"Это устройство и сервер менялись с последней синхронизации. Выберите копию — попытки с обоих устройств всё равно объединятся.","diag":"Скачать диагностику"}},"uz":{"syncUI":{"syncing":"Saqlanmoqda…","synced":"Sinxronlangan","local":"Faqat lokal","offline":"Oflayn · lokal saqlandi","conflict":"Sinxron ziddiyati","error":"Sinxron xatosi","keepLocal":"Shu qurilmani qoldirish","useServer":"Server versiyasini olish","conflictText":"Bu qurilma va server oxirgi sinxrondan beri o‘zgardi. Qaysi nusxani saqlashni tanlang — urinishlar baribir birlashadi.","diag":"Diagnostikani yuklash"}}};
 Object.keys(EXTRA7).forEach(function(lang){Object.keys(EXTRA7[lang]).forEach(function(g){TR[lang][g]=Object.assign(TR[lang][g]||{},EXTRA7[lang][g]);});});
-var BUILD_ID="2027.01.02-3";
+var BUILD_ID="2027.01.02-4";
 var EXTRA8={"en":{"mvp":{"preliminary":"Preliminary estimate","preliminaryShort":"Preliminary","vsPrevious":"vs previous"}},"ru":{"mvp":{"preliminary":"Предварительная оценка","preliminaryShort":"Предварительно","vsPrevious":"к предыдущей"}},"uz":{"mvp":{"preliminary":"Dastlabki baho","preliminaryShort":"Dastlabki","vsPrevious":"oldingisiga nisbatan"}}};
 Object.keys(EXTRA8).forEach(function(lang){Object.keys(EXTRA8[lang]).forEach(function(g){TR[lang][g]=Object.assign(TR[lang][g]||{},EXTRA8[lang][g]);});});
 var CURRENT_LANG = localStorage.getItem('fp.lang') || 'en';
@@ -346,10 +346,6 @@ function nyCountdownText(){
 }
 function home(){
   if(localStorage.getItem('fp.funnel')!=='v2'){
-    var stg='';try{stg=localStorage.getItem('fp.stage')||'';}catch(e){}
-    if(stg==='loading'){planLoading();return;}
-    if(stg==='sale'){showSale();return;}
-    if(stg==='wheel'){wheel();return;}
     onboarding();return;
   }
   var n=S.profile&&S.profile.name?S.profile.name.split(" ")[0]:"there",targetNum=Number(S.profile&&S.profile.target)||0,target=S.profile&&S.profile.target||"—";
@@ -897,99 +893,53 @@ function saveProfile(){
     localStorage.setItem('fp.quizDone','1');
   }catch(e){}
 }
-function wheel(){
-  document.body.classList.add("in-funnel");
-  try{localStorage.setItem('fp.stage','wheel');}catch(e){}
-  var segs=[["20%",22.5],["50%",67.5],["30%",112.5],["100%",157.5],["20%",202.5],["50%",247.5],["30%",292.5],["100%",337.5]]
-    .map(function(x){return '<span class="wheel-seg '+(x[0]==="100%"?"wheel-seg-win":"")+'" style="transform:rotate('+x[1]+'deg) translateY(-92px) rotate(-'+x[1]+'deg)">'+x[0]+'</span>';}).join('');
-  app.innerHTML='<section class="wheel-page"><div class="wheel-card"><div class="wheel-head"><span class="quiz-kicker">Alioth · Ваш результат</span><h2>Крутите барабан</h2><p>Скидки 20%, 50%, 30% и 100% — ваш приз уже ждёт</p></div><div class="wheel-wrap" id="wheelWrap"><div class="wheel" id="wheel">'+segs+'<span class="wheel-hub">ALIOTH</span></div><div class="wheel-pointer"></div></div><button class="btn btn-primary btn-wide" id="wheelSpin" style="margin-top:20px">Крутить барабан</button></div></section>';
-  document.getElementById("wheelSpin").onclick=spinWheel;
-}
-var wheelSpinning=false;
-function spinWheel(){
-  if(wheelSpinning)return;
-  wheelSpinning=true;
-  var btn=document.getElementById("wheelSpin");
-  btn.disabled=true;btn.textContent="Крутится…";
-  var wrap=document.getElementById("wheelWrap");
-  if(wrap)wrap.classList.add("spinning");
-  var wheel=document.getElementById("wheel");
-  var deg=360*6+22.5; /* pointer stops in the 100% sector */
-  wheel.style.transition="transform 4.2s cubic-bezier(.12,1.08,.32,1)";
-  wheel.style.transform="rotate("+deg+"deg)";
-  setTimeout(function(){if(wrap)wrap.classList.remove("spinning");showSale();},4300);
-}
-function showSale(){
-  document.body.classList.add("in-funnel");
-  try{localStorage.setItem('fp.stage','sale');}catch(e){}
-  var P=S.profile||{};
-  var name=QUIZ_ANS[0]||P.name||"Участник";
-  var target=QUIZ_ANS[3]||P.target||"7.0";
-  var cols=["#a855f7","#ff4d4d","#0d9488","#f59e0b","#2563eb","#16a34a","#ec4899"];
-  var bits="";
-  for(var i=0;i<48;i++){
-    var ang=(Math.PI*2*i/48)+(Math.random()-.5)*.22;
-    var dist=150+Math.random()*240;
-    var dx=Math.round(Math.cos(ang)*dist),dy=Math.round(Math.sin(ang)*dist)-40;
-    var rot=Math.round((Math.random()-.5)*900);
-    var col=cols[i%cols.length];
-    var sz=7+Math.round(Math.random()*8);
-    var rnd=i%3===0?"50%":"2px";
-    bits+='<i style="--dx:'+dx+'px;--dy:'+dy+'px;--rot:'+rot+'deg;background:'+col+';width:'+sz+'px;height:'+sz+'px;border-radius:'+rnd+';animation-delay:'+(Math.random()*.18).toFixed(2)+'s"></i>';
-  }
-  app.innerHTML='<section class="sale-page"><div class="sale-card"><div class="sale-burst" id="saleBurst" aria-hidden="true"><div class="sale-shock"></div><div class="sale-boom-text">100%</div><div class="sale-confetti">'+bits+'</div></div><div class="sale-head"><span class="sale-kicker">Alioth · Ваш результат</span><h1>Скидка <span id="salePct">0</span>%, '+esc(name)+'!</h1><p>Полный доступ к Alioth — 0 сум. Ниже — ваш персональный маршрут к банду '+esc(target)+'.</p></div><div class="sale-big"><div class="sale-price"><span class="sale-old">230 000 сум</span><b class="sale-new">0 сум</b></div><div class="sale-badge"><span id="saleBadgePct">0</span>% СКИДКА · БЕСПЛАТНЫЙ ДОСТУП</div></div><div class="sale-features"><div><span class="sale-check">✓</span><div><b>Персональный план к банду '+esc(target)+'</b><p>Пошаговый маршрут, сохранён в профиле</p></div></div><div><span class="sale-check">✓</span><div><b>300 полноразмерных мок-тестов</b><p>Listening · Reading · Writing · Speaking</p></div></div><div><span class="sale-check">✓</span><div><b>AI-проверка Writing и Speaking</b><p>Разбор по официальным критериям IELTS</p></div></div><div><span class="sale-check">✓</span><div><b>Гарантия результата</b><p>Прогресс и поддержка до нужного банда</p></div></div></div><div class="sale-actions"><button class="btn btn-primary btn-wide" data-action="sale-enter">Показать мой персональный план →</button></div></div></section>';
-  setTimeout(function(){var b=document.getElementById("saleBurst");if(b)b.remove();},2200);
-  if(saleTick)clearInterval(saleTick);
-  var n=0;
-  saleTick=setInterval(function(){
-    n=Math.min(100,n+5);
-    var a=document.getElementById("salePct"),b=document.getElementById("saleBadgePct");
-    if(a)a.textContent=n;if(b)b.textContent=n;
-    if(n>=100){clearInterval(saleTick);saleTick=null;}
-  },45);
-}
 function planLoading(){
-  document.body.classList.add("in-funnel");
-  try{localStorage.setItem('fp.stage','loading');}catch(e){}
-  app.innerHTML='<section class="plan-loading-page"><div class="plan-card"><div class="plan-head"><span class="plan-kicker">Alioth · Ваш персональный план</span><h2>Ваш план готовится…</h2><p>Строим персональный маршрут к целевому банду</p></div><div class="plan-load"><div class="plan-meter"><div class="plan-meter-ring"></div><b id="planPct">1%</b></div><div class="plan-bar"><div class="plan-bar-fill" id="planBar" style="width:1%"></div></div><p class="plan-step" id="planStep">Анализируем ваш уровень…</p></div></div></section>';
-  if(planLoadTick)clearInterval(planLoadTick);
-  var pct=1;
-  function label(v){
-    if(v<25)return "Анализируем ваш уровень…";
-    if(v<50)return "Подбираем мок-тесты и задания…";
-    if(v<75)return "Строим недельный маршрут…";
-    if(v<100)return "Проверяем гарантию результата…";
-    return "План готов ✓";
-  }
-  planLoadTick=setInterval(function(){
-    pct++;
-    if(pct>100)pct=100;
-    var el=document.getElementById("planPct"),bar=document.getElementById("planBar"),st=document.getElementById("planStep");
-    if(el)el.textContent=pct+"%";
-    if(bar)bar.style.width=pct+"%";
-    if(st)st.textContent=label(pct);
-    if(pct>=100){clearInterval(planLoadTick);planLoadTick=null;setTimeout(function(){planResult();},250);}
-  },100);
-}
-function planResult(){
-  document.body.classList.add("in-funnel");
   try{localStorage.setItem('fp.funnel','v2');localStorage.removeItem('fp.stage');localStorage.removeItem('fp.quizState');}catch(e){}
-  var P=S.profile||{};
-  var name=QUIZ_ANS[0]||P.name||"Участник";
-  var target=QUIZ_ANS[3]||P.target||"7.0";
-  var level=QUIZ_ANS[2]||P.level||"Средний";
-  var when=QUIZ_ANS[4]||"Ещё не знаю";
-  var goal=QUIZ_ANS[7]||P.goal||"Саморазвитие";
-  var weeks=when.indexOf("2–4")>=0?4:(when.indexOf("1–2")>=0?8:12);
-  app.innerHTML='<section class="plan-page"><div class="plan-card"><div class="plan-head"><span class="plan-kicker">Alioth · Персональный план</span><h1>Ваш план готов, '+name+'!</h1><p>Целевой банд '+target+' · '+level+' · '+goal+'. Маршрут сохранён в профиле.</p></div><div class="plan-chart"><svg class="plan-curve" viewBox="0 0 700 300" preserveAspectRatio="none"><defs><linearGradient id="planGrad" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#a855f7"/><stop offset="100%" stop-color="#ff4d4d"/></linearGradient></defs><path d="M 60 240 Q 220 220 420 100 T 640 40" fill="none" stroke="url(#planGrad)" stroke-width="5"/><circle cx="60" cy="240" r="6" fill="#fff"/><circle cx="420" cy="100" r="6" fill="#fff"/><circle cx="640" cy="40" r="6" fill="#fff"/><text x="34" y="262" font-size="12" fill="#64748b">'+level.charAt(0)+'.0</text><text x="406" y="122" font-size="12" fill="#64748b">'+target+'</text></svg></div><div class="plan-timeline"><div class="plan-tl-item"><div class="plan-tl-dot"></div><div><b>День 1</b><p>Определяем текущий уровень и сильные стороны.</p></div></div><div class="plan-tl-item"><div class="plan-tl-dot"></div><div><b>2 недели</b><p>Осваиваем структуру всех секций и ловушки экзамена.</p></div></div><div class="plan-tl-item"><div class="plan-tl-dot plan-tl-active"></div><div><b>1 месяц</b><p>Закрываем пробелы и отрабатываем стратегию решения.</p></div></div><div class="plan-tl-item"><div class="plan-tl-dot"></div><div><b>'+weeks+' недели</b><p>Финальная подготовка к экзамену.</p></div></div></div><div class="plan-includes"><h3>Что входит в план:</h3><div class="plan-inc-grid"><div class="plan-inc"><span class="plan-inc-ico">📝</span><div><b>300 полноразмерных мок-тестов</b><p>Все секции — Listening, Reading, Writing, Speaking.</p></div></div><div class="plan-inc"><span class="plan-inc-ico">🎯</span><div><b>Пошаговый план к целевому банду</b><p>Вы всегда знаете, что изучать дальше.</p></div></div><div class="plan-inc"><span class="plan-inc-ico">🤖</span><div><b>AI-проверка Writing и Speaking</b><p>Разбор ошибок по официальным критериям IELTS.</p></div></div></div></div><div class="plan-guarantee"><span class="plan-g-ico">✓</span><div><b>Гарантия результата</b><p>Если не будет прогресса — вернем деньги и оплатим пересдачу IELTS.</p></div></div><div class="plan-actions"><button class="btn btn-primary btn-wide" data-action="plan-get-access">Получить доступ к плану →</button><button class="btn btn-outline btn-wide" data-page="home">Вернуться дому</button></div></div></section>';
+  page="pricing";pricing();
 }
 function planGetAccess(){pricing();}
 function pricing(){document.body.classList.add("in-funnel");
-  var end=new Date(new Date().getFullYear(),11,31,23,59,59).getTime();
-  function left(){var r=end-Date.now();if(r<0)r=0;var h=Math.floor(r/3600000)%24,m=Math.floor(r/60000)%60,s=Math.floor(r/1000)%60;return String(h).padStart(2,"0")+":"+String(m).padStart(2,"0")+":"+String(s).padStart(2,"0");}
-  app.innerHTML='<section class="pricing-page"><div class="pricing-top"><div class="pricing-countdown"><span class="pc-label">Скидка истекает через</span><b id="pcTimer">'+left()+'</b></div><div class="pricing-social"><span class="ps-ico">🔥</span><span id="pcSocial">129</span> человек начали подготовку с Alioth за последний час</div></div><div class="pricing-cards"><div class="pricing-card"><div class="pc-head"><span class="pc-tag">Популярно</span><h3>3 месяца</h3><p class="pc-sub">Рекомендуем для стабильного результата</p></div><div class="pc-price"><b>2 600 сум</b><small>/ день · было 4 600 сум</small><span class="pc-discount">-50%</span></div><div class="pc-features"><div><span>✓</span><p>300 мок-тестов всех секций</p></div><div><span>✓</span><p>Пошаговый план к целевому банду</p></div><div><span>✓</span><p>AI-проверка Writing и Speaking</p></div><div><span>✓</span><p>Гарантия возврата денег</p></div></div><button class="btn btn-primary btn-wide" data-action="pricing-buy">Получить план</button></div><div class="pricing-card pc-featured"><div class="pc-badge">Рекомендуем вам</div><div class="pc-head"><span class="pc-tag pc-tag-hot">Хит Нового года</span><h3>12 месяцев</h3><p class="pc-sub">Максимальная скидка и гарантия результата</p></div><div class="pc-price"><b>1 700 сум</b><small>/ день · было 3 500 сум</small><span class="pc-discount pc-discount-hot">-52%</span></div><div class="pc-features"><div><span>✓</span><p>Все из тарифа 3 месяца</p></div><div><span>✓</span><p>Индивидуальный куратор</p></div><div><span>✓</span><p>Сертификат Alioth MOCK</p></div><div><span>✓</span><p>Гарантия результата 12 мес.</p></div></div><button class="btn btn-primary btn-wide" data-action="pricing-buy" style="background:linear-gradient(135deg,#ff4d4d,#a855f7);border:none">Получить план</button></div><div class="pricing-card"><div class="pc-head"><h3>1 месяц</h3><p class="pc-sub">Быстрый старт и диагностика</p></div><div class="pc-price"><b>5 500 сум</b><small>/ день · было 11 000 сум</small><span class="pc-discount">-50%</span></div><div class="pc-features"><div><span>✓</span><p>Доступ к всем мок-тестам</p></div><div><span>✓</span><p>Базовый план подготовки</p></div></div><button class="btn btn-outline btn-wide" data-action="pricing-buy">Начать</button></div></div><div class="pricing-foot"><div class="pf-trust"><span class="pf-ico">🕑</span><span>Защищено Cloudflare · VISA · MasterCard</span></div><div class="pf-reviews"><span class="pf-ico">⭐</span><span>4.8 из 5 · 2 847 отзывов · 700 000+ выбор пользователей · 10 000+ 5★</span></div><p class="pf-note">Никаких обязательств. Отмените в любое время.</p><button class="link-button pricing-back" data-page="home">← Вернуться на главную</button></div></section>';
-  if(pricingTick)clearInterval(pricingTick);
-  pricingTick=setInterval(function(){var el=document.getElementById("pcTimer");if(el)el.textContent=left();},1000);
+  var PRO_MONTH=49000,PRO_YEAR=390000;
+  var savePct=Math.round((PRO_MONTH*12-PRO_YEAR)/(PRO_MONTH*12)*100);
+  var perMonth=Math.round(PRO_YEAR/12);
+  var fmt=function(n){return Number(n).toLocaleString(localeTag());};
+  var sum=L("UZS","сумм","so‘m");
+  var feat=function(txt,off){return '<div'+(off?' class="pc-off"':'')+'><span>'+(off?'—':'✓')+'</span><p>'+esc(txt)+'</p></div>';};
+  var freeList=[
+    L("2-minute diagnostic (5 questions)","Диагностика за 2 минуты (5 вопросов)","2 daqiqalik diagnostika (5 savol)"),
+    L("All 11 full mocks on this device (440 questions)","Все 11 полных мок-тестов на этом устройстве (440 вопросов)","Ushbu qurilmada barcha 11 ta to‘liq mock (440 savol)"),
+    L("Writing studio: 40 prompts, timer and saved editor","Writing studio: 40 заданий, таймер и сохраняемый редактор","Writing studio: 40 topshiriq, taymer va saqlanadigan tahrirlagich"),
+    L("Speaking room: Part 1 topics, 12 cue cards, recorder","Speaking room: темы Part 1, 12 cue cards, запись ответов","Speaking room: Part 1 mavzulari, 12 cue card, yozuv"),
+    L("Vocabulary SRS, Mistake Notebook and Study plan","Словарь SRS, тетрадь ошибок и Study Plan","Vocabulary SRS, Xatolar daftari va Study Plan")
+  ];
+  var offList=[
+    L("Cloud sync across devices","Облачная синхронизация между устройствами","Qurilmalararo bulut sinxronizatsiyasi"),
+    L("AI feedback for Writing and Speaking","AI-проверка Writing и Speaking","Writing va Speaking uchun AI tekshiruvi")
+  ];
+  var proList=[
+    L("Everything in Free","Всё из тарифа Free","Free tarifdagi barchasi"),
+    L("Cloud sync across devices (account required)","Синхронизация прогресса между устройствами (нужен аккаунт)","Qurilmalar orasida sinxronizatsiya (hisob kerak)"),
+    L("AI feedback for Writing and Speaking*","AI-проверка Writing и Speaking*","Writing va Speaking uchun AI tekshiruvi*"),
+    L("Continue on phone and computer with one account","Продолжайте на телефоне и компьютере с одного аккаунта","Bitta hisob bilan telefon va kompyuterda davom eting")
+  ];
+  var feats=function(list){return list.map(function(t){return feat(t,false);}).join("");};
+  var offs=function(list){return list.map(function(t){return feat(t,true);}).join("");};
+  app.innerHTML='<section class="pricing-page">'
+    +'<div class="pricing-intro"><span class="eyebrow">'+esc(L("Alioth · Pricing","Alioth · Тарифы","Alioth · Tariflar"))+'</span><h1>'+esc(L("Simple, honest pricing","Честные тарифы без звёздочек","Yulduzchasiz halol narxlar"))+'</h1><p>'+esc(L("Full price for the whole period, exactly what is included, and how cancellation works — below. No countdowns and no invented discounts.","Полная стоимость за весь период, точный состав функций и условия отмены — ниже. Без таймеров и выдуманных скидок.","Butun davr uchun to‘liq narx, aniq funksiyalar tarkibi va bekor qilish shartlari — quyida. Taymerlarsiz va to‘qib chiqarilgan chegirmalarsiz."))+'</p></div>'
+    +'<div class="pricing-cards">'
+    +'<div class="pricing-card"><div class="pc-head"><h3>Free</h3><p class="pc-sub">'+esc(L("Forever · no card required","Бессрочно · карта не нужна","Muddatsiz · karta kerak emas"))+'</p></div><div class="pc-price"><b>0 '+esc(sum)+'</b><small>'+esc(L("full price · forever","полная цена · навсегда","to‘liq narx · abadiy"))+'</small></div><div class="pc-features">'+feats(freeList)+offs(offList)+'</div><button class="btn btn-outline btn-wide" data-page="mocks">'+esc(L("Start free","Начать бесплатно","Bepul boshlash"))+'</button></div>'
+    +'<div class="pricing-card"><div class="pc-head"><h3>Pro · 1 '+esc(L("month","месяц","oy"))+'</h3><p class="pc-sub">'+esc(L("A full month of Pro, renews until cancelled","Полный месяц Pro, продлевается до отмены","Bir oy to‘liq Pro, bekor qilinguncha yangilanadi"))+'</p></div><div class="pc-price"><b>'+fmt(PRO_MONTH)+' '+esc(sum)+'</b><small>'+esc(L("full price for 1 month","полная цена за 1 месяц","1 oy uchun to‘liq narx"))+'</small></div><div class="pc-features">'+feats(proList)+'</div><button class="btn btn-outline btn-wide" data-action="pricing-buy">'+esc(L("Get Pro","Оформить Pro","Pro olish"))+' · '+fmt(PRO_MONTH)+' '+esc(sum)+'</button></div>'
+    +'<div class="pricing-card pc-featured"><div class="pc-head"><h3>Pro · 12 '+esc(L("months","месяцев","oy"))+'</h3><p class="pc-sub">'+esc(L("A full year of Pro at a lower monthly price","Полный год Pro по меньшей цене в месяц","Yillik to‘liq Pro — oyiga arzonroq"))+'</p></div><div class="pc-price"><b>'+fmt(PRO_YEAR)+' '+esc(sum)+'</b><small>'+fmt(perMonth)+' '+esc(sum)+' '+esc(L("/ month · full price for 12 months","/ месяц · полная цена за 12 месяцев","/ oy · 12 oy uchun to‘liq narx"))+'</small><span class="pc-discount">-'+savePct+'%</span></div><p class="pc-save">'+esc(L("You save","Выгода"))+' '+fmt(PRO_MONTH*12-PRO_YEAR)+' '+esc(sum)+' '+esc(L("vs 12 monthly payments","по сравнению с 12 помесячными платежами","12 oylik to‘lovga nisbatan"))+'</p><div class="pc-features">'+feats(proList)+'</div><button class="btn btn-primary btn-wide" data-action="pricing-buy">'+esc(L("Get Pro for a year","Оформить Pro на год","Pro’ni bir yilga olish"))+' · '+fmt(PRO_YEAR)+' '+esc(sum)+'</button></div>'
+    +'</div>'
+    +'<section class="pricing-terms"><h2>'+esc(L("Terms, in plain words","Условия — простыми словами","Shartlar — sodda so‘zlar bilan"))+'</h2><ul>'
+    +'<li>'+esc(L("Prices above are full amounts for the whole period — nothing extra is added at checkout.","Цены выше — полные суммы за весь период, доплат при оформлении нет.","Yuqoridagi narxlar butun davr uchun to‘liq summa — to‘lovda qo‘shimcha summa yo‘q."))+'</li>'
+    +'<li>'+esc(L("Online payment is not connected yet, so nothing is charged today. When it launches, subscriptions renew automatically until you cancel.","Онлайн-оплата ещё не подключена, поэтому сегодня ничего не списывается. Когда она заработает, подписка будет продлеваться автоматически до отмены.","Onlayn to‘lov hali ulanmagan, shuning uchun bugun hech narsa yechilmaydi. Ishga tushgach, obuna bekor qilinguncha avtomatik yangilanadi."))+'</li>'
+    +'<li>'+esc(L("Cancel anytime in your account — no fees and no penalties. Pro stays active until the end of the paid period.","Отменить можно в любой момент в аккаунте — без комиссий и штрафов. Pro остаётся активным до конца оплаченного периода.","Hisobingizda istalgan payt bekor qilishingiz mumkin — komissiya va jarimasiz. Pro to‘langan davr oxirigacha faol qoladi."))+'</li>'
+    +'<li>'+esc(L("Cancelling never deletes local progress: your attempts, drafts and vocabulary stay available in Free on this device.","Отмена никогда не удаляет локальный прогресс: попытки, черновики и словарь остаются доступны в Free на этом устройстве.","Bekor qilish lokal progressni hech qachon o‘chirmaydi: urinishlar, qoralamalar va lug‘at ushbu qurilmada Free’da qoladi."))+'</li>'
+    +'<li>'+esc(L("*AI feedback is shown when server evaluation is enabled for your account. Otherwise you get criteria checklists and self-review tools — we never invent a score.","*AI-проверка показывается, когда серверная оценка включена для вашего аккаунта. Иначе доступны чек-листы критериев и инструменты самопроверки — балл мы не выдумываем.","*AI tekshiruvi hisobingizda server baholash yoqilganda ko‘rsatiladi. Aks holda mezon ro‘yxatlari va o‘z tekshiruvi vositalari bor — ball to‘qib chiqarmaymiz."))+'</li>'
+    +'</ul></section>'
+    +'<button class="link-button pricing-back" data-page="home">← '+esc(L("Back to home","На главную","Bosh sahifaga"))+'</button>'
+    +'</section>';
 }
 function updateWritePace(){var el=document.getElementById("writePace");if(!el)return;var d=S.drafts[wp&&wp.id]||{text:""},n=wc(d.text),mins=Math.max(1,Math.round((Date.now()-(writeStart||Date.now()))/60000));el.textContent=n+" words · ~"+Math.round(n/mins)+" w/min";}
 var writeStart=0;
@@ -1647,7 +1597,7 @@ document.addEventListener("click",function(e){
   if(a==="plan-get-access"){planGetAccess();return;}
   if(a==="sale-enter"){planLoading();return;}
   if(a==="my-plan"){if(localStorage.getItem('fp.funnel')==='v2'){planResult();return;}QUIZ_STEP=0;QUIZ_ANS={};quiz();return;}
-  if(a==="pricing-buy"){if(server||localStorage.getItem('fp.session')){toast("Оформление заказа… Скоро будет интеграция оплаты.");}else{showAuthGate("register");}return;}
+  if(a==="pricing-buy"){if(server||localStorage.getItem('fp.session')){toast(L("Online payment is being connected — the prices on the pricing page are full and final, and nothing is charged yet.","Онлайн-оплата подключается — цены на странице тарифов полные и окончательные, списание пока не производится.","Onlayn to‘lov ulanmoqda — tariflar sahifasidagi narxlar to‘liq va yakuniy, hozircha pul yechilmaydi."));}else{showAuthGate("register");}return;}
   if(a==="game-nytree"){startNYTree();return;}
   if(a==="nytree-answer"){nytreeAnswer(Number(b.dataset.index));return;}
   if(a==="game-colloc"){startColloc();return;}

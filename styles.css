@@ -2567,3 +2567,17 @@ img,svg,video{max-width:100%}
 .footer-seo{display:inline}
 .footer-seo a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 .footer-seo a:hover{color:var(--accent)}
+
+.pricing-page{max-width:1080px;margin:0 auto}
+.pricing-intro{max-width:640px;margin:0 0 22px}
+.pricing-intro h1{font-size:clamp(28px,4.5vw,40px);line-height:1.15;margin:6px 0 10px}
+.pricing-intro p{color:var(--muted)}
+.pc-features .pc-off{opacity:.55}
+.pc-features .pc-off span{color:var(--muted)}
+.pc-save{font-size:13px;color:var(--success);font-weight:700;margin:-2px 0 10px}
+.pricing-terms{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:22px;margin-top:18px}
+.pricing-terms h2{margin:0 0 10px;font-size:18px}
+.pricing-terms ul{margin:0;padding-left:20px}
+.pricing-terms li{margin:0 0 8px;font-size:14px;color:var(--ink-2)}
+.pricing-terms li:last-child{margin-bottom:0}
+@media(min-width:900px){.pricing-cards{grid-template-columns:repeat(3,1fr);align-items:start}}
