@@ -29,5 +29,6 @@ if (brandBad) { failed = true; console.log('FAIL brand title/og contains Fluentp
 if (!html.includes('rel="manifest"')) { failed = true; console.log('FAIL manifest link'); } else console.log('PASS manifest link');
 run('node', ['scripts/check-learning.mjs'], 'learning scenarios (data, scoring, persistence, wiring)');
 run('node', ['scripts/check-seo.mjs'], 'SEO pages (canonical, hreflang, sitemap, robots)');
+run('node', ['scripts/check-pricing.mjs'], 'monetization honesty (no fake discounts/guarantees/proof)');
 console.log(failed ? 'RESULT: FAIL' : 'RESULT: PASS');
 process.exit(failed ? 1 : 0);
