@@ -2564,3 +2564,6 @@ img,svg,video{max-width:100%}
 .hist-delta{display:block;font-size:11px;color:var(--muted);margin-top:2px;white-space:nowrap}
 .hist-delta.up{color:var(--success)}
 .hist-delta.down{color:var(--danger)}
+.footer-seo{display:inline}
+.footer-seo a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.footer-seo a:hover{color:var(--accent)}
