@@ -2409,3 +2409,23 @@ body.in-exam .pq-sheet .pq-select{display:inline-block!important;width:auto;min-
 .sync-button .status-dot{background:currentColor}
 
 .distractor-note{margin-top:6px;padding:8px 10px;border-left:3px solid #dc2626;background:rgba(220,38,38,.06);font-size:12.5px;line-height:1.5;color:var(--ink)}
+
+.mini-page{max-width:860px;margin:0 auto}
+.mini-top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.mini-top b{color:var(--ink)}
+.mini-count{margin-left:auto;font-weight:800;color:var(--accent)}
+.mini-player{margin-bottom:16px}
+.mini-sheet{margin-bottom:16px}
+.mini-opts{margin-left:0}
+.mini-submit{min-height:52px;font-size:15px}
+.mini-card{max-width:620px;margin:0 auto}
+.mini-sub{color:var(--muted);font-size:14px;line-height:1.6;margin:8px 0 0}
+.mini-ready-list{display:flex;flex-direction:column;gap:8px;margin:18px 0;font-size:14px;color:var(--ink)}
+.mini-result{text-align:center}
+.mini-score{display:flex;align-items:baseline;justify-content:center;gap:14px;margin:10px 0 4px}
+.mini-score b{font-size:52px;letter-spacing:-2px;color:var(--accent)}
+.mini-score span{font-size:18px;font-weight:800;color:var(--ink)}
+.mini-review{text-align:left;margin:18px 0}
+.mini-next{display:flex;flex-direction:column;gap:8px}
+.mini-note{font-size:11px;color:var(--muted);margin:12px 0 0}
+body.in-exam .mini-opts .pq-opt.chosen{background:#111!important}

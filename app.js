@@ -348,8 +348,7 @@ function home(){
     if(stg==='loading'){planLoading();return;}
     if(stg==='sale'){showSale();return;}
     if(stg==='wheel'){wheel();return;}
-    try{var qs=JSON.parse(localStorage.getItem('fp.quizState')||'null');if(qs&&typeof qs.step==='number'){QUIZ_STEP=Math.min(qs.step,QUIZ_QS.length);QUIZ_ANS=qs.ans||{};}}catch(e){}
-    quiz();return;
+    onboarding();return;
   }
   var n=S.profile&&S.profile.name?S.profile.name.split(" ")[0]:"there",targetNum=Number(S.profile&&S.profile.target)||0,target=S.profile&&S.profile.target||"—";
   var prompts=(C.writingPrompts||[]).length,cues=(C.speakingCues||[]).length;
@@ -733,9 +732,114 @@ var QUIZ_QS=[
   {q:"Цель сдачи?",opts:["Поступление в вуз","Иммиграция / работа","Саморазвитие","Другое"]}
 ];
 var QUIZ_STEP=0,QUIZ_ANS={},wheelTick=null;
+var MINI={answers:{},name:"",startedAt:0};
+var miniAudio={idx:0,audio:null,playing:false,files:[]};
+function miniSaveState(step){
+  try{localStorage.setItem('fp.miniState',JSON.stringify({step:step,name:MINI.name,answers:MINI.answers,startedAt:MINI.startedAt,savedAt:Date.now()}));}catch(e){}
+}
+function miniLoadState(){try{return JSON.parse(localStorage.getItem('fp.miniState')||'null');}catch(e){return null;}}
+function miniQuestions(){
+  var t=tests.find(function(x){return x.id==="listen-course-01";})||tests[0];
+  return {test:t,qs:t?t.questions.slice(0,5):[]};
+}
+function finishOnboarding(){
+  try{localStorage.setItem('fp.funnel','v2');localStorage.removeItem('fp.stage');localStorage.removeItem('fp.quizState');}catch(e){}
+  if(MINI.name){S.profile=S.profile||{};if(!S.profile.name)S.profile.name=MINI.name;save();}
+}
+function onboarding(){
+  document.body.classList.add("in-funnel");
+  var st=miniLoadState();
+  if(st&&st.step==="mock"){MINI.name=st.name||"";MINI.answers=st.answers||{};renderMiniMock();return;}
+  if(st&&st.step==="done"){MINI.name=st.name||"";MINI.answers=st.answers||{};renderMiniDone(st);return;}
+  app.innerHTML='<section class="quiz-page"><div class="quiz-card mini-card"><div class="quiz-head"><span class="quiz-kicker">Alioth · Быстрый старт</span><h2>Как к вам обращаться?</h2><p class="mini-sub">2 минуты — и вы уже делаете первое задание. Цель по IELTS и дату экзамена добавите позже в профиле.</p></div><div class="quiz-body"><input id="quizName" type="text" placeholder="Ваше имя" autocomplete="given-name" style="padding:14px;width:100%;border:1px solid var(--border);border-radius:12px;margin-top:6px"></div><div class="quiz-foot"><button class="btn btn-primary btn-wide" data-action="onboard-next">Далее →</button></div><button class="link-button" data-action="onboard-skip">Пропустить — позже в профиле</button></div></section>';
+  var inp=document.getElementById('quizName');if(inp)setTimeout(function(){inp.focus();},60);
+}
+function renderMiniReady(){
+  document.body.classList.add("in-funnel");
+  app.innerHTML='<section class="quiz-page"><div class="quiz-card mini-card"><div class="quiz-head"><span class="quiz-kicker">Alioth · Мини-тест</span><h2>Ваш старт готов, '+esc(MINI.name||"")+'!</h2><p class="mini-sub">5 вопросов по Listening (Section 1) — около 2 минут. Без регистрации и без обязательств: цель и дату экзамена вы укажете позже в профиле.</p></div><div class="mini-ready-list"><span>🎧 Аудио с двумя голосами</span><span>✏️ Пропуски прямо в тексте</span><span>✓ Разбор ошибок сразу после</span></div><div class="quiz-foot"><button class="btn btn-primary btn-wide" data-action="mini-start">Начать мини-тест →</button></div><button class="link-button" data-action="mini-skip">Пропустить мини-тест</button></div></section>';
+}
+function renderMiniMock(){
+  document.body.classList.add("in-funnel");
+  var m=miniQuestions(),t=m.test,qs=m.qs;
+  var rows=qs.map(function(q,k){
+    var gn=k,val=MINI.answers[gn];
+    var ctrl='';
+    if(q.type==="fill"){
+      var segs=String(q.q||'').split(/_{3,}/).map(esc);
+      ctrl='<span class="pq-text">'+segs.join('<input class="fill-answer pq-blank" data-mini-q="'+gn+'" type="text" autocomplete="off" value="'+esc(val==null?"":val)+'">')+'</span>';
+    }else{
+      ctrl='<div class="pq-opts mini-opts">'+(q.options||[]).map(function(o,j){
+        return '<button class="pq-opt '+(val===j?'chosen':'')+'" data-action="mini-ans" data-q="'+gn+'" data-index="'+j+'"><span class="pq-letter">'+String.fromCharCode(65+j)+'</span><span>'+esc(o)+'</span></button>';
+      }).join('')+'</div>';
+    }
+    return '<div class="pq-row mini-row"><span class="pq-num">'+(gn+1)+'</span><span class="pq-text">'+esc(q.q)+'</span></div>'+ctrl;
+  }).join("");
+  app.innerHTML='<section class="quiz-page mini-page"><div class="mini-top"><span class="skill-chip">LISTENING · MINI-MOCK</span><b>'+esc(t.title)+'</b><span class="mini-count" id="miniCount">0 / 5</span></div>'
+    +'<div class="listen-player mini-player"><div class="lp-row"><button class="lp-btn lp-main mini-play-btn" data-action="mini-play">▶ Play audio</button></div><div class="listen-status" id="miniStatus">Section 1 · press Play, then answer questions 1–5</div></div>'
+    +'<div class="paper-sheet pq-sheet mini-sheet"><div class="pq-sec">SECTION 1</div><div class="pq-range">Questions 1\u20135</div><div class="pq-title">'+esc((t.sections[0].title||'').replace(/^.*?· /,'').toUpperCase())+'</div>'
+    +'<div class="pq-group"><p class="pq-instr">Complete the notes below. Write NO MORE THAN THREE WORDS AND/OR A NUMBER for each answer.</p>'+rows+'</div></div>'
+    +'<button class="btn btn-primary btn-wide mini-submit" data-action="mini-submit">Завершить мини-тест →</button></section>';
+  miniUpdateCount();
+}
+function miniUpdateCount(){
+  var done=Object.keys(MINI.answers||{}).filter(function(k){return MINI.answers[k]!==""&&MINI.answers[k]!=null;}).length;
+  var el=document.getElementById('miniCount');if(el)el.textContent=done+" / 5";
+}
+function miniPlayToggle(){
+  var m=miniQuestions();
+  if(miniAudio.playing){miniStopAudio();return;}
+  miniStopAudio();
+  miniAudio.files=sectionAudioFiles(m.test.sections[0]);miniAudio.idx=0;miniAudio.playing=true;
+  var btn=document.querySelector('[data-action="mini-play"]');if(btn)btn.textContent="⏸ Stop";
+  miniPlayNext();
+}
+function miniPlayNext(){
+  if(!miniAudio.playing)return;
+  if(miniAudio.idx>=miniAudio.files.length){miniStopAudio();return;}
+  var a=new Audio('audio/'+miniAudio.files[miniAudio.idx]);miniAudio.audio=a;
+  a.onended=function(){miniAudio.idx++;setTimeout(miniPlayNext,180);};
+  a.onerror=function(){miniAudio.idx++;setTimeout(miniPlayNext,180);};
+  a.play().catch(function(){miniAudio.idx++;setTimeout(miniPlayNext,180);});
+}
+function miniStopAudio(){
+  miniAudio.playing=false;
+  if(miniAudio.audio){try{miniAudio.audio.pause();}catch(e){}miniAudio.audio=null;}
+  var btn=document.querySelector('[data-action="mini-play"]');if(btn)btn.textContent="▶ Play audio";
+  var st=document.getElementById('miniStatus');if(st)st.textContent="Section 1 · press Play, then answer questions 1–5";
+}
+function finishMini(){
+  miniStopAudio();
+  var m=miniQuestions(),qs=m.qs,score=0;
+  qs.forEach(function(q,k){if(isCorrect(q,MINI.answers[k]))score++;});
+  var estBand=band(m.test||{rawBand:[[38,9],[35,8.5],[32,8],[30,7.5],[27,7],[23,6.5],[19,6],[15,5.5],[13,5],[10,4.5],[7,4],[4,3.5]]},score*8);
+  var state={step:'done',name:MINI.name,answers:MINI.answers,score:score,total:qs.length,band:estBand,finishedAt:Date.now()};
+  try{localStorage.setItem('fp.miniState',JSON.stringify(state));}catch(e){}
+  finishOnboarding();
+  renderMiniDone(state);
+}
+function renderMiniDone(state){
+  document.body.classList.add("in-funnel");
+  var m=miniQuestions(),qs=m.qs;
+  var review=qs.map(function(q,k){
+    var ok=isCorrect(q,state.answers[k]);
+    return '<details class="review-item '+(ok?'correct':'incorrect')+'"'+(ok?'':' open')+'><summary><span class="review-mark">'+(ok?'✓':'×')+'</span><span class="review-question"><b>Q'+(k+1)+' · '+esc(q.q)+'</b><small>'+esc(L('Your answer: ','Ваш ответ: ','Javobingiz: '))+' '+esc(ansText(q,state.answers[k]))+'</small></span><strong>'+esc(correctText(q))+'</strong></summary><div class="review-why">'+esc(q.why||'')+'</div></details>';
+  }).join("");
+  var rec;
+  if(state.score>=4)rec=L("Strong start. Next: a full Listening Mock 01 (30 min) or a Reading mock to keep momentum.","Сильный старт. Следующий шаг: полный Listening Mock 01 (30 мин) или Reading — для темпа.","Ajoyib boshlanish. Keyingi qadam: to‘liq Listening Mock 01 (30 daqiqa) yoki Reading.");
+  else if(state.score===3)rec=L("Good base. Focus on the questions below, then try Listening Section 2 in the full mock.","Хорошая база. Разберите ошибки ниже и попробуйте Section 2 в полном моке.","Yaxshi baza. Quyidagi xatolarni tahlil qiling va to‘liq mockda Section 2 ni sinab ko‘ring.");
+  else rec=L("Let’s build the base: start with the full Listening Mock 01, Section 1, then add due words to Vocabulary.","Начнём с базы: полный Listening Mock 01, Section 1, затем добавьте слова в словарь.","Bazadan boshlaymiz: to‘liq Listening Mock 01, Section 1, keyin so‘zlarni lug‘atga qo‘shing.");
+  app.innerHTML='<section class="quiz-page mini-page"><div class="quiz-card mini-result"><span class="quiz-kicker">Alioth · Первый результат</span>'
+    +'<div class="mini-score"><b>'+state.score+' / '+state.total+'</b><span>≈ Band '+Number(state.band).toFixed(1)+'</span></div>'
+    +'<p class="mini-sub">'+esc(rec)+'</p>'
+    +'<div class="mini-review">'+review+'</div>'
+    +'<div class="mini-next"><button class="btn btn-primary full-width" data-action="start-test" data-id="listen-course-01">Слушать полный Listening Mock 01 →</button>'
+    +'<button class="btn btn-outline full-width" data-page="plan">Открыть Study Plan →</button>'
+    +'<button class="link-button" data-page="profile">Цель, дата экзамена и время — позже в профиле →</button></div>'
+    +'<p class="mini-note">'+esc(t('misc.provenanceDet'))+'</p></div></section>';
+}
 function quiz(){
   document.body.classList.add("in-funnel");
-  if(QUIZ_STEP>=QUIZ_QS.length){if(localStorage.getItem('fp.funnel')==='v2'){planResult();return;}saveProfile();wheel();return;}
+  if(QUIZ_STEP>=QUIZ_QS.length){if(localStorage.getItem('fp.funnel')==='v2'){planResult();return;}saveProfile();planLoading();return;}
   var q=QUIZ_QS[QUIZ_STEP];
   var prog=Math.round((QUIZ_STEP/QUIZ_QS.length)*100);
   var isLast=QUIZ_STEP===QUIZ_QS.length-1;
@@ -1554,6 +1658,18 @@ document.addEventListener("click",function(e){
     }catch(e){}
     return;
   }
+  if(a==="onboard-next"){
+    var nm=(document.getElementById('quizName')||{}).value||"";
+    nm=String(nm).trim();
+    if(nm.length<2){toast(L("Enter your name or skip it — you can add it later in Profile.","Введите имя или пропустите — добавите позже в профиле.","Ismingizni kiriting yoki o‘tkazib yuboring."));return;}
+    MINI.name=nm;MINI.answers={};miniSaveState('ready');renderMiniReady();return;
+  }
+  if(a==="onboard-skip"){MINI.name="";MINI.answers={};miniSaveState('ready');renderMiniReady();return;}
+  if(a==="mini-start"){MINI.answers={};MINI.startedAt=Date.now();miniSaveState('mock');renderMiniMock();return;}
+  if(a==="mini-skip"){finishOnboarding();page="home";location.hash="home";render();return;}
+  if(a==="mini-play"){miniPlayToggle();return;}
+  if(a==="mini-ans"){var mq=Number(b.dataset.q);MINI.answers[mq]=Number(b.dataset.index);miniSaveState('mock');document.querySelectorAll(".pq-opt[data-q=\""+mq+"\"]").forEach(function(x){x.classList.toggle("chosen",x===b);});miniUpdateCount();return;}
+  if(a==="mini-submit"){finishMini();return;}
   if(a==="welcome-go"){modalRoot.innerHTML="";nav(b.dataset.page);return;}
   if(a==="recover-render"){page="home";location.hash="home";render();return;}
   if(a==="oauth-apple"){startApple();return;}
@@ -1601,6 +1717,7 @@ document.addEventListener("keydown",function(e){
   if(e.key==="Enter"&&(e.target.id==="quizName"||e.target.id==="quizEmail")){e.preventDefault();quizNext();return;}
 });
 document.addEventListener("input",function(e){
+  if(e.target.classList&&e.target.classList.contains("pq-blank")&&e.target.dataset.miniQ!==undefined){MINI.answers[Number(e.target.dataset.miniQ)]=e.target.value;miniSaveState('mock');miniUpdateCount();return;}
   if(e.target.classList&&e.target.classList.contains("fill-answer")&&run){var qf=Number(e.target.dataset.q);run.answers[qf]=e.target.value;saveMockDraft();var df=document.querySelectorAll(".mini-map-dots .question-dot")[qf];if(df)df.classList.toggle("answered",String(e.target.value).trim()!=="");updateAnsweredCount();return;}
   if(e.target.id==="essay"&&wp){var d=S.drafts[wp.id]||{text:""};d.text=e.target.value;d.updated=new Date().toISOString();S.drafts[wp.id]=d;clearTimeout(essaySaveT);essaySaveT=setTimeout(save,600);var x=document.getElementById("wordCount");if(x)x.textContent=wc(d.text);updateWritePace();}
   if(e.target.id==="writeSearch"||e.target.id==="cueSearch"){
@@ -1941,7 +2058,7 @@ async function init(){
   }catch(e){server=false;}
     var startFresh=/[?&]start=1(?:&|$)/.test(location.search);
   if(startFresh){
-    try{localStorage.removeItem('fp.funnel');localStorage.removeItem('fp.stage');localStorage.removeItem('fp.quizState');}catch(e){}
+    try{localStorage.removeItem('fp.funnel');localStorage.removeItem('fp.stage');localStorage.removeItem('fp.quizState');localStorage.removeItem('fp.miniState');}catch(e){}
     QUIZ_STEP=0;QUIZ_ANS={};wheelSpinning=false;page="home";
     try{if(location.hash&&location.hash.length>1)sessionStorage.setItem('fp.returnTo',location.hash);}catch(e){}
     try{history.replaceState(null,"",location.pathname);}catch(e){}
