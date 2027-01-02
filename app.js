@@ -110,7 +110,7 @@ var EXTRA6={"en":{"hub":{"fullMocks":"full mocks","prompts":"prompts","cueCards"
 Object.keys(EXTRA6).forEach(function(lang){Object.keys(EXTRA6[lang]).forEach(function(g){TR[lang][g]=Object.assign(TR[lang][g]||{},EXTRA6[lang][g]);});});
 var EXTRA7={"en":{"syncUI":{"syncing":"Saving…","synced":"Synced","local":"Local only","offline":"Offline · saved locally","conflict":"Sync conflict","error":"Sync error","keepLocal":"Keep this device","useServer":"Use server version","conflictText":"This device and the server both changed since the last sync. Choose which copy to keep — attempts from both are merged either way.","diag":"Download diagnostics"}},"ru":{"syncUI":{"syncing":"Сохраняем…","synced":"Синхронизировано","local":"Только локально","offline":"Офлайн · сохранено локально","conflict":"Конфликт синхронизации","error":"Ошибка синхронизации","keepLocal":"Оставить этот прибор","useServer":"Взять серверную версию","conflictText":"Это устройство и сервер менялись с последней синхронизации. Выберите копию — попытки с обоих устройств всё равно объединятся.","diag":"Скачать диагностику"}},"uz":{"syncUI":{"syncing":"Saqlanmoqda…","synced":"Sinxronlangan","local":"Faqat lokal","offline":"Oflayn · lokal saqlandi","conflict":"Sinxron ziddiyati","error":"Sinxron xatosi","keepLocal":"Shu qurilmani qoldirish","useServer":"Server versiyasini olish","conflictText":"Bu qurilma va server oxirgi sinxrondan beri o‘zgardi. Qaysi nusxani saqlashni tanlang — urinishlar baribir birlashadi.","diag":"Diagnostikani yuklash"}}};
 Object.keys(EXTRA7).forEach(function(lang){Object.keys(EXTRA7[lang]).forEach(function(g){TR[lang][g]=Object.assign(TR[lang][g]||{},EXTRA7[lang][g]);});});
-var BUILD_ID="2027.01.02-2";
+var BUILD_ID="2027.01.02-3";
 var EXTRA8={"en":{"mvp":{"preliminary":"Preliminary estimate","preliminaryShort":"Preliminary","vsPrevious":"vs previous"}},"ru":{"mvp":{"preliminary":"Предварительная оценка","preliminaryShort":"Предварительно","vsPrevious":"к предыдущей"}},"uz":{"mvp":{"preliminary":"Dastlabki baho","preliminaryShort":"Dastlabki","vsPrevious":"oldingisiga nisbatan"}}};
 Object.keys(EXTRA8).forEach(function(lang){Object.keys(EXTRA8[lang]).forEach(function(g){TR[lang][g]=Object.assign(TR[lang][g]||{},EXTRA8[lang][g]);});});
 var CURRENT_LANG = localStorage.getItem('fp.lang') || 'en';
@@ -798,10 +798,20 @@ function miniPlayToggle(){
 function miniPlayNext(){
   if(!miniAudio.playing)return;
   if(miniAudio.idx>=miniAudio.files.length){miniStopAudio();return;}
-  var a=new Audio('audio/'+miniAudio.files[miniAudio.idx]);miniAudio.audio=a;
+  if(audioBase===null){
+    if(!miniAudio.probing){miniAudio.probing=true;var pf=String(miniAudio.files[miniAudio.idx]).replace(/^audio\//,"");fetch("audio/"+pf,{method:"HEAD",cache:"no-store"}).then(function(r){audioBase=r.ok?"audio/":"";miniAudio.probing=false;miniPlayNext();}).catch(function(){audioBase="";miniAudio.probing=false;miniPlayNext();});}
+    return;
+  }
+  var file=String(miniAudio.files[miniAudio.idx]).replace(/^audio\//,"");
+  var a=new Audio((audioBase||"")+file);miniAudio.audio=a;miniAudio.alt=false;
+  var stage=0;
+  function fail(){
+    if(stage===0){stage=1;miniAudio.alt=true;a.src=(audioBase==="audio/")?file:"audio/"+file;try{a.load();}catch(e){}var pr=a.play();if(pr&&pr.catch)pr.catch(function(){if(stage===1){stage=2;miniAudio.idx++;setTimeout(miniPlayNext,180);}});return;}
+    if(stage===1){stage=2;miniAudio.idx++;setTimeout(miniPlayNext,180);}
+  }
   a.onended=function(){miniAudio.idx++;setTimeout(miniPlayNext,180);};
-  a.onerror=function(){miniAudio.idx++;setTimeout(miniPlayNext,180);};
-  a.play().catch(function(){miniAudio.idx++;setTimeout(miniPlayNext,180);});
+  a.onerror=fail;
+  a.play().catch(fail);
 }
 function miniStopAudio(){
   miniAudio.playing=false;
@@ -1915,7 +1925,7 @@ async function serverAuthSubmit(form,isGate){
     save();modalRoot.innerHTML="";toast(L("Welcome! Account created \u2713","\u0414\u043e\u0431\u0440\u043e \u043f\u043e\u0436\u0430\u043b\u043e\u0432\u0430\u0442\u044c! \u0410\u043a\u043a\u0430\u0443\u043d\u0442 \u0441\u043e\u0437\u0434\u0430\u043d \u2713","Xush kelibsiz! Hisob yaratildi \u2713"));render();
   }catch(e){toast(e.message||"Could not connect to server.");if(b)b.disabled=false;}
 }
-var audioPlaying=false, audioSeq=0, audioIdx=0, audioFiles=[], audioTimer=null, audioObj=null, audioMidTimer=null, audioPreTimer=null, audioOnEnd=null, audioStatusFn=null;
+var audioPlaying=false, audioSeq=0, audioIdx=0, audioFiles=[], audioBase=null, audioTimer=null, audioObj=null, audioMidTimer=null, audioPreTimer=null, audioOnEnd=null, audioStatusFn=null;
 function sectionAudioFiles(s2){
   if(!s2)return [];
   if(s2.audioFiles){
@@ -1956,6 +1966,7 @@ function playAudio(i,tOverride){
   audioPlaying=true;
   audioFiles=sectionAudioFiles(s2);
   audioIdx=0;
+  if(audioBase===null&&audioFiles.length){var probeF=audioFiles[0].replace(/^audio\//,"");audioBase="";try{fetch("audio/"+probeF,{method:"HEAD",cache:"no-store"}).then(function(r){audioBase=r.ok?"audio/":"";}).catch(function(){});}catch(e){}}
   if(audioTimer)clearTimeout(audioTimer);
   if(audioMidTimer)clearTimeout(audioMidTimer);
   if(audioPreTimer)clearTimeout(audioPreTimer);
@@ -1996,7 +2007,8 @@ function playAudio(i,tOverride){
         fin();
       }
     };
-    a.onerror=fin;
+    var triedAlt=false;
+    a.onerror=function(){if(!triedAlt&&f.indexOf("audio/")!==0){triedAlt=true;a.src=f;try{a.load();}catch(e){fin();}return;}fin();};
     a.oncanplaythrough=function(){
       if(!audioPlaying||mySeq!==audioSeq){fin();return;}
       try{
@@ -2006,7 +2018,7 @@ function playAudio(i,tOverride){
       var est=(a.duration&&isFinite(a.duration)?a.duration*1000+1500:9000);
       setTimeout(fin,est);
     };
-    a.src=f.indexOf("audio/")===0?f:"audio/"+f;
+    a.src=f.indexOf("audio/")===0?f:((audioBase||"")+f);
     try{a.load();}catch(e){fin();}
     setTimeout(function(){
       if(done)return;
