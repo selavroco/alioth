@@ -79,6 +79,11 @@ for (const key of skills) {
     for (const u of mustLink) if (!html.includes('href="' + u + '"')) problems.push('missing link ' + u);
     if (!html.includes(SITE + '/#mocks') && !html.includes(SITE + '/#writing') && !html.includes(SITE + '/#speaking')) problems.push('missing app practice CTA');
     if (!html.includes('<script type="application/ld+json">')) problems.push('no JSON-LD');
+    if (html.includes('<span>Practice →</span>') || html.includes('<span>Практика →</span>') || html.includes('<span>Mashq →</span>')) problems.push('duplicated Practice span in skill card');
+    if (key === 'writing' || key === 'speaking') {
+      const kw = { en: 'server-side AI evaluation', ru: 'серверная AI-проверка', uz: 'server AI tekshiruvi' }[lang];
+      if (!html.includes(kw)) problems.push('missing server-evaluation disclaimer: ' + kw);
+    }
 
     if (problems.length) check(false, label, problems.join('; '));
     else { pagesOk++; console.log('PASS', label, '| title:', title.slice(0, 60), '| text chars:', textLen); }

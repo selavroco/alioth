@@ -31,7 +31,15 @@ const reading = tests.filter(t => t.skill === 'Reading');
 const listening = tests.filter(t => t.skill === 'Listening');
 check(tests.length === 11, 'claimed 11 mock tests == data tests', 'data=' + tests.length);
 check(reading.length === 6 && listening.length === 5, 'skill split 6 Reading / 5 Listening', reading.length + '/' + listening.length);
-check(app.includes('tests.length'), 'home hero claim uses dynamic tests.length (no hardcoded count)');
+check(!app.includes('tests.length'), 'hero trust row prints no mock-count numeral');
+{
+  const declIdx = app.indexOf('wheelTick=null,wheelSpinning=false');
+  const assignIdx = app.indexOf('wheelSpinning=false;page=');
+  check(declIdx >= 0 && assignIdx > declIdx, 'wheelSpinning declared before startFresh assignment (no ReferenceError on ?start=1)');
+  const indexHtml = fs.readFileSync(baseDir + 'index.html', 'utf8');
+  check(!indexHtml.includes('id="mockCount"'), 'sidebar nav shows no hardcoded mock count');
+  check(!app.includes('All 11 full mocks') && !app.includes('Все 11 полных'), 'pricing Free copy has no "11 mocks" numeral');
+}
 const totalQExpected = tests.reduce((n, t) => n + (t.questions || []).length, 0);
 check(tests.every(t => (t.questions || []).length === 40), 'every mock has exactly 40 questions', 'total=' + totalQExpected);
 
