@@ -28,5 +28,6 @@ const brandBad = /Fluentpath/i.test((html.match(/<title>[^<]*<\/title>/) || ['']
 if (brandBad) { failed = true; console.log('FAIL brand title/og contains Fluentpath'); } else console.log('PASS brand title/og');
 if (!html.includes('rel="manifest"')) { failed = true; console.log('FAIL manifest link'); } else console.log('PASS manifest link');
 run('node', ['scripts/check-learning.mjs'], 'learning scenarios (data, scoring, persistence, wiring)');
+run('node', ['scripts/check-seo.mjs'], 'SEO pages (canonical, hreflang, sitemap, robots)');
 console.log(failed ? 'RESULT: FAIL' : 'RESULT: PASS');
 process.exit(failed ? 1 : 0);
